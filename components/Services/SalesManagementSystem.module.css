@@ -284,13 +284,12 @@
     margin-left: 10px;
   }
 
-  h1,
-  h2 {
+  .container h1, .container h2 {
     font-size: 1.5rem;
     text-align: center;
   }
 
-  p 
+  .container p 
   {
     font-size: 1rem;
     line-height: 1.5;
@@ -306,7 +305,7 @@
     padding-right: 150px;
   }
 
-  img {
+  .container img {
     width: 100%;
     height: auto;
     margin-bottom: 15px;

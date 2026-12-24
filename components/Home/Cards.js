@@ -209,6 +209,7 @@ const Cards = () => {
             alt={card.title}
             className={styles.cardImage}
             loading="lazy"
+            decoding="async"
           />
           <div className={styles.cardContent}>
             <h2>{card.title}</h2>
