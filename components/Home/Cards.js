@@ -2,6 +2,9 @@
 import Link from "next/link";
 import styles from "./Cards.module.css";
 import Button from "@mui/material/Button";
+import companyGif from "../images/compnay gif.gif";
+import studyPointGif from "../images/study-point-gif.gif";
+import attendanceGif from "../images/attandancegif.gif";
 
 const Cards = () => {
   const cardData = [
@@ -39,8 +42,7 @@ const Cards = () => {
       title: "Company Management Software",
       description:
         "Our Company Management Software is an all-in-one digital solution designed to simplify and automate every aspect of business administration.",
-      imageUrl:
-        "https://nexozia.com/assets/images/services-details/event-website-development.gif",
+      imageUrl: companyGif,
       link: "/company-management-system",
     },
 
@@ -71,8 +73,7 @@ const Cards = () => {
       title: "StudyPoint Management System",
       description:
         "Empower learning, track progress, and manage resources with our advanced Study Point Management System.",
-      imageUrl:
-        "https://topwebpro.co.uk/wp-content/uploads/2023/02/inventory-management.gif",
+      imageUrl: studyPointGif,
       link: "/study-point-management-system",
     },
     {
@@ -135,8 +136,7 @@ const Cards = () => {
       title: "Attendance Management System",
       description:
         "An Attendance Management System automates and streamlines attendance tracking in educational institutions and organizations.",
-      imageUrl:
-        "https://www.qhrm.io/wp-content/uploads/2023/03/qhrm-hr-software-attendance-time.gif",
+      imageUrl: attendanceGif,
       link: "/attendance-management-system",
     },
     {
@@ -205,7 +205,7 @@ const Cards = () => {
       {cardData.map((card) => (
         <div key={card.title} className={styles.card}>
           <img
-            src={card.imageUrl}
+            src={card.imageUrl?.src || card.imageUrl}
             alt={card.title}
             className={styles.cardImage}
             loading="lazy"

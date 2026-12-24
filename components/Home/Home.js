@@ -261,6 +261,7 @@ export default function Home() {
             fontWeight="800"
             variant="h3"
             align="center"
+            color="#171717"
             gutterBottom
           >
             Our Milestones{" "}

@@ -1,5 +1,6 @@
 // ScrollToTopButton.js
 import React, { useState, useEffect } from 'react';
+import ChatbotWidget from './Chatbot/Chatbot';
 import './ScrollToTopButton.css'; // Import the CSS file for styling
 
 function ScrollToTopButton() {
@@ -20,16 +21,10 @@ function ScrollToTopButton() {
     });
   };
 
-   // Open chatbot in new tab
-  const openChatbot = () => {
-    window.open('https://pjsofttech.in/chatbot/');
-  };
-
   // OPEN WHATSAPP CHAT
   const openWhatsApp = () => {
     window.open("https://wa.me/7020615206", "_blank");
   };
-
 
   useEffect(() => {
     window.addEventListener('scroll', toggleVisibility);
@@ -39,18 +34,15 @@ function ScrollToTopButton() {
   }, []);
 
   return (
-     <div className="scroll-to-top">
-        {/* Chatbot */}
-        <iframe
-          src="https://pjsofttech.com/chatbot/"
-          title="AI Chatbot"
-          className="chatbot-frame"
-        />
-
-      {/* WhatsApp Button */}
+    <>
+      <ChatbotWidget />
       {isVisible && (
-        <>
-          <button onClick={openWhatsApp} className="whatsapp-btn">
+        <div className="scroll-to-top">
+          <button
+            onClick={openWhatsApp}
+            className="whatsapp-btn"
+            aria-label="Chat on WhatsApp"
+          >
             <img
               src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
               alt="WhatsApp"
@@ -58,13 +50,16 @@ function ScrollToTopButton() {
             />
           </button>
 
-          <button onClick={scrollToTop} className="scroll-to-top-button">
+          <button
+            onClick={scrollToTop}
+            className="scroll-to-top-button"
+            aria-label="Scroll to top"
+          >
             &#8679; {/* Up arrow icon */}
-          </button>   
-              
-        </>
+          </button>
+        </div>
       )}
-    </div>
+    </>
   );
 }
 export default ScrollToTopButton;

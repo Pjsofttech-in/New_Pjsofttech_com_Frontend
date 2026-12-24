@@ -78,6 +78,7 @@
 .heading {
   font-size: 2.5rem;
   font-weight: 700;
+  font-family: "Poppins", sans-serif;
   color: #1a1a1a;
   margin-bottom: 60px;
 }
@@ -138,12 +139,14 @@
 .cardTitle {
   font-size: 1.2rem;
   font-weight: 600;
+  font-family: "Poppins", sans-serif;
   color: #222;
   margin-bottom: 10px;
 }
 
 .cardText {
   color: #555;
+  font-family: "Raleway", sans-serif;
   line-height: 1.6;
   font-size: 0.95rem;
 }
