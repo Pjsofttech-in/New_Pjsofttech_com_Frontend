@@ -21,9 +21,9 @@ const Slideshow1 = () => {
 
   return (
     <section className={styles.slideshow} aria-labelledby="clients-heading">
-      <h1 id="clients-heading" className={styles.heading}>
+      <h2 id="clients-heading" className={styles.heading}>
         Our Respected Clients
-      </h1>
+      </h2>
 
       <div className={styles.logos}>
         {/* First set */}
@@ -33,6 +33,10 @@ const Slideshow1 = () => {
               key={`client-first-${index}`}
               src={imageSource(src)}
               alt={`Client ${index + 1}`}
+              width={120}
+              height={100}
+              loading="lazy"
+              decoding="async"
               className={styles.image}
             />
           ))}
@@ -45,6 +49,10 @@ const Slideshow1 = () => {
               key={`client-second-${index}`}
               src={imageSource(src)}
               alt=""
+              width={120}
+              height={100}
+              loading="lazy"
+              decoding="async"
               aria-hidden="true"
               className={styles.image}
             />

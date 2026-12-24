@@ -1,3 +1,4 @@
+"use client";
 import React from 'react'
 import CreatedAccountForm from "../CreateAccountPlans/CreateAccount";
 

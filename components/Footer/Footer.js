@@ -1,4 +1,4 @@
-﻿import React from "react";
+import React from "react";
 import { Link } from "../../router-compat";
 import styles from "./Footer.module.css";
 import Telegram from "../images/Telegram11.png";
@@ -921,7 +921,8 @@ const Footer = () => {
 
       <div className={styles["footer-copyright-container"]}>
         <p className={styles["footer-copyright"]}>
-          &copy; 2025 PJSoftTech. All rights reserved.
+          &copy; 2025 PJSoftTech. All rights reserved. &middot; Last updated:{" "}
+          <time dateTime="2026-12-24">24 Dec 2026</time>
         </p>
       </div>
     </>

@@ -3,7 +3,6 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import styles from "./SlideShow.module.css";
-import pjimg4 from "../images/crm banner images.jpg"
 import logo from "../images/logoPj.png";
 
 const Slideshow = () => {
@@ -27,7 +26,7 @@ const Slideshow = () => {
   };
 
   const slides = [
-    { src: pjimg4, alt: "Slide 4", url: "/income-expenses-management-system" }, // Fixed URL
+    { src: "/images/hero-banner.jpg", alt: "PJSoftTech ERP and CRM Software Pune", url: "/income-expenses-management-system" },
   ];
 
 
@@ -41,6 +40,7 @@ const Slideshow = () => {
               alt={slide.alt}
               className={styles.size}
               loading="eager"
+              fetchPriority="high"
             />
             <div className={styles.gradientOverlay}></div>
             <button

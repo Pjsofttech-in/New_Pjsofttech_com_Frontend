@@ -1,16 +1,16 @@
-﻿import React from "react";
+import React from "react";
 import Link from "next/link";
 import styles from "./Cards.module.css";
 import Button from "@mui/material/Button";
-import academyGif from "../images/academy.gif";
-import instituteGif from "../images/institute new.gif";
-import companyGif from "../images/compnay gif.gif";
-import studyPointGif from "../images/study-point-gif.gif";
-import shipmentGif from "../images/shipment-gif.gif";
+import academyGif from "../images/cards/academy.webp";
+import instituteGif from "../images/cards/institute.webp";
+import companyGif from "../images/cards/company.webp";
+import studyPointGif from "../images/cards/studypoint.webp";
+import shipmentGif from "../images/cards/shipment.webp";
 import payrollGif from "../images/payrollsystem.gif";
-import attendanceGif from "../images/attandancegif.gif";
-import salesGif from "../images/Esalesgif.gif";
-import hrGif from "../images/hrsystem.gif";
+import attendanceGif from "../images/cards/attendance.webp";
+import salesGif from "../images/cards/sales.webp";
+import hrGif from "../images/cards/hr.webp";
 import ecommerceGif from "../images/ecommerce.gif";
 
 const Cards = () => {

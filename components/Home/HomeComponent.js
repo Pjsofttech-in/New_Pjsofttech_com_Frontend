@@ -1,4 +1,4 @@
-﻿import Link from "next/link";
+import Link from "next/link";
 import "./Cards.module.css";
 
 export default function HomeComponent({ title, description, imageUrl, link }) {

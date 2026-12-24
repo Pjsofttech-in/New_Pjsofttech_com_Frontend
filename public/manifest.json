@@ -1,0 +1,16 @@
+{
+  "name": "PJSoftTech - ERP, CRM & School Management Software",
+  "short_name": "PJSoftTech",
+  "description": "PJSoftTech provides ERP, CRM, HRMS, and School, College & Academy Management Software in Pune.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#269DD7",
+  "icons": [
+    {
+      "src": "/logoPj.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

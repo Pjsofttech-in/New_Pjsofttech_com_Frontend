@@ -1,0 +1,20 @@
+# PJSoftTech Pvt. Ltd.
+> PJSoftTech provides ERP, CRM, HRMS, and educational institution management software for schools, colleges, academies, universities, and businesses in Pune, India.
+
+## Key Pages
+- [Home](https://www.pjsofttech.com/): Overview of ERP and CRM software modules, milestones, client testimonials, and FAQs.
+- [Solutions](https://www.pjsofttech.com/solutions): Custom software development, web, mobile app, CRM, and ERP solutions.
+- [School Management System](https://www.pjsofttech.com/school-new-management-system): Centralized school ERP for admissions, attendance, fees, classrooms, and parent communication.
+- [College Management Software](https://www.pjsofttech.com/college-management-software): Admissions, academic records, fees, and administration for colleges.
+- [Academy Management Software](https://www.pjsofttech.com/academy-management-software): Course, batch, student, and fee operations for coaching academies.
+- [University Management System](https://www.pjsofttech.com/institute-management-software): Multi-department university ERP and analytics.
+- [Pricing & Plans](https://www.pjsofttech.com/pricing): Subscription plans and modules.
+- [About Us](https://www.pjsofttech.com/about): Company overview, values, and brochure.
+- [Contact Us](https://www.pjsofttech.com/contact-us): Request a free demo or reach support.
+- [Privacy Policy](https://www.pjsofttech.com/privacy-policy): Data privacy and protection practices.
+
+## Contact
+- Email: info@pjsofttech.com | sales@pjsofttech.com
+- Phone: (+91) 7020615206 / (+91) 9923570901
+- Head Office: 203, 2nd floor, Mangalmurti Complex, behind ABIL Tower, Hirabagh Chowk, Tilak Road, Shukrawar Peth, Pune-411002, India
+- Branch Office: 2nd floor, White House, Oppo. Tilak Smarak Mandir, Tilak Rd, Perugate, Sadashiv Peth, Pune, Maharashtra 411030, India

@@ -73,3 +73,40 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 9999;
+  background: #0083b9;
+  color: #ffffff;
+  padding: 10px 16px;
+  font-weight: 600;
+  border-radius: 0 0 6px 0;
+}
+
+.skip-link:focus {
+  left: 8px;
+  top: 8px;
+}
+
+img,
+video,
+iframe,
+table {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 768px) {
+  .slick-prev {
+    left: 8px !important;
+    z-index: 5;
+  }
+
+  .slick-next {
+    right: 8px !important;
+    z-index: 5;
+  }
+}

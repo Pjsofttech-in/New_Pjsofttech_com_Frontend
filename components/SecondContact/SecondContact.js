@@ -1,3 +1,4 @@
+"use client";
 // import React, { useState, useEffect } from "react";
 // import "./SecondContact.css";
 // import callCenterImage from "../images/SECONDCONTACT.png";

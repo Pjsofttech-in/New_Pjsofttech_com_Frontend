@@ -1,3 +1,29 @@
-"use client";
 import Page from "../../components/Modules/Modules";
-export default function ModulesPage() { return <Page />; }
+
+export const metadata = {
+  title: {
+    absolute: 'ERP Modules & Web/Mobile Portals | PJSoftTech',
+  },
+  description: 'Browse all 24 PJSoftTech ERP modules, student and staff web portals, and Android/iOS mobile applications.',
+  alternates: {
+    canonical: '/modules',
+  },
+  openGraph: {
+    type: "website",
+    siteName: "PJSoftTech",
+    title: 'ERP Modules & Web/Mobile Portals | PJSoftTech',
+    description: 'Browse all 24 PJSoftTech ERP modules, student and staff web portals, and Android/iOS mobile applications.',
+    url: 'https://www.pjsofttech.com/modules',
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: 'ERP Modules & Web/Mobile Portals | PJSoftTech' }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: 'ERP Modules & Web/Mobile Portals | PJSoftTech',
+    description: 'Browse all 24 PJSoftTech ERP modules, student and staff web portals, and Android/iOS mobile applications.',
+    images: ["/og-image.jpg"],
+  },
+};
+
+export default function ModulesPage() {
+  return <Page />;
+}

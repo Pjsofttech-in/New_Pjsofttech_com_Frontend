@@ -64,10 +64,20 @@ function FAQ() {
 
   return (
     <>
+      <h2
+        style={{
+          textAlign: "center",
+          color: "#0083B9",
+          fontWeight: 700,
+          marginBottom: "20px",
+        }}
+      >
+        Frequently Asked Questions
+      </h2>
       <div className={styles.centeredImageContainer}>
         <img
           src="https://img.freepik.com/free-vector/tiny-people-sitting-standing-near-giant-faq_74855-7879.jpg"
-          alt="image"
+          alt="Frequently Asked Questions illustration"
           className={styles.faq_img}
         />
       </div>
@@ -79,7 +89,9 @@ function FAQ() {
                 className={styles.question}
                 onClick={() => handleQuestionClick(index)}
               >
-                {item.question}
+                <h3 style={{ fontSize: "inherit", fontWeight: "inherit", margin: 0 }}>
+                  {item.question}
+                </h3>
                 <span className={styles.toggleIcon}>
                   {activeIndex === index ? "−" : "+"}
                 </span>
@@ -97,7 +109,9 @@ function FAQ() {
                 className={styles.question}
                 onClick={() => handleQuestionClick(index + 3)}
               >
-                {item.question}
+                <h3 style={{ fontSize: "inherit", fontWeight: "inherit", margin: 0 }}>
+                  {item.question}
+                </h3>
                 <span className={styles.toggleIcon}>
                   {activeIndex === index + 3 ? "−" : "+"}
                 </span>

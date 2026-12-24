@@ -1,24 +1,17 @@
-import React, { useEffect, useRef, Suspense, lazy, useState } from "react";
+"use client";
+import React, { useEffect, useRef, useState } from "react";
 import styles from "./Home.module.css";
-import {
-  Typography,
-  Grid,
-} from "@mui/material";
+import { Typography } from "@mui/material";
 import { motion } from "framer-motion";
 import { FaSchool, FaUniversity, FaBookReader, FaChalkboardTeacher, FaBuilding } from 
 "react-icons/fa";
 import { useInView } from "react-intersection-observer";
 import SlideShow from "./SlideShow";
-const Cards = lazy(() => import("./Cards"));
-const Slideshow1 = lazy(() => import("./Slideshow1"));
-const WhyChoosePJSoft = lazy(() => import("./WhyChoosePJSoftTech"));
-const FAQ = lazy(() => import("./FAQ"));
-const Testimonials = lazy(() => import("./Testimonials"))
-const Loading = () => (
-  <div className={styles.loading}>
-    <div className={styles.loader}></div>
-  </div>
-);
+import Cards from "./Cards";
+import Slideshow1 from "./Slideshow1";
+import WhyChoosePJSoft from "./WhyChoosePJSoftTech";
+import FAQ from "./FAQ";
+import Testimonials from "./Testimonials";
 
 const cards = [
   {
@@ -222,14 +215,14 @@ export default function Home() {
 
       <div className={styles.softwareSection} ref={cardsRef}>
         <div className={styles.textArea}>
-          <motion.h1
+          <motion.h2
             initial={{ opacity: 0, y: -30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
             className={styles.title}
           >
             Our Best CRM & ERP Software
-          </motion.h1>
+          </motion.h2>
 
           <motion.p
             initial={{ opacity: 0 }}
@@ -247,16 +240,15 @@ export default function Home() {
           </motion.p>
         </div>
 
-        <Suspense fallback={<Loading />}>
-          {showCards ? <Cards /> : <Loading />}
-        </Suspense>
+        <Cards />
       </div>
 
-      <div className="py-2">
-        <div className="containerclient">
+      <div className="py-2" style={{ maxWidth: "100%", overflowX: "hidden", padding: "0 12px" }}>
+        <div className="containerclient" style={{ maxWidth: "1200px", margin: "0 auto" }}>
           <Typography
             fontWeight="800"
             variant="h3"
+            component="h2"
             align="center"
             color="#171717"
             gutterBottom
@@ -270,9 +262,10 @@ export default function Home() {
               display: "flex",
               justifyContent: "center",
               alignItems: "center",
-              gap: "48px",
+              gap: "24px 40px",
               flexWrap: "wrap",
               marginTop: "50px",
+              maxWidth: "100%",
             }}
           >
             {[
@@ -299,30 +292,25 @@ export default function Home() {
 
 
       <div className={styles.hidden}>
-        <Suspense fallback={<Loading />}>
-          <Slideshow1 />
-        </Suspense>
+        <Slideshow1 />
       </div>
 
       <div className={styles.hidden}>
-        <Suspense fallback={<Loading />}>
-          <WhyChoosePJSoft />
-        </Suspense>
+        <WhyChoosePJSoft />
       </div>
 
       <div className={`${styles.hidden} faq-section`}>
-        <Suspense fallback={<Loading />}>
-          <FAQ />
-          <br />
-          <Typography
-            variant="h3"
-            align="center"
-            className={styles.testimonials}
-          >
-            <div className={styles.span}>What Our Client Says</div>
-          </Typography>
-          <Testimonials />
-        </Suspense>
+        <FAQ />
+        <br />
+        <Typography
+          variant="h3"
+          component="h2"
+          align="center"
+          className={styles.testimonials}
+        >
+          <div className={styles.span}>What Our Client Says</div>
+        </Typography>
+        <Testimonials />
       </div>
 
     </>

@@ -1,3 +1,3 @@
 export default function Loading() {
-  return <main className="migration-shell">Loading...</main>;
+  return <section className="migration-shell">Loading...</section>;
 }

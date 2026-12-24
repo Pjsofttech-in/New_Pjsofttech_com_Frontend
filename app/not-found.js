@@ -1,8 +1,8 @@
 export default function NotFound() {
   return (
-    <main className="migration-shell">
+    <section className="migration-shell" style={{ padding: "80px 20px", textAlign: "center" }}>
       <h1>Page not found</h1>
       <p>The requested PJSoftTech page does not exist.</p>
-    </main>
+    </section>
   );
 }

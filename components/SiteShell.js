@@ -12,9 +12,14 @@ export default function SiteShell({ children }) {
 
 	return (
 		<>
+			<a href="#main" className="skip-link">
+				Skip to content
+			</a>
 			<ScrollToTop />
 			{!hideChrome && <Navbar />}
-			<div style={{ minHeight: "calc(100vh - 100px)" }}>{children}</div>
+			<main id="main" style={{ minHeight: "calc(100vh - 100px)" }}>
+				{children}
+			</main>
 			{!hideChrome && <Footer />}
 			<ScrollToTopButton />
 		</>

@@ -1,4 +1,5 @@
-﻿import React, { useState } from "react";
+"use client";
+import React, { useState } from "react";
 import { useNavigate, useLocation } from "../../router-compat";
 import "./PlanInfo.css";
 import {
