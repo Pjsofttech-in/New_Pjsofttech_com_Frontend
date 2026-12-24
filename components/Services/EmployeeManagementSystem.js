@@ -1067,7 +1067,8 @@ const EmployeeManagementSystem = () => {
                   alt="Employee Management Mobile"
                   data-aos="fade-right"
                   style={{
-                    With: "530px",
+                    width: "100%",
+                    maxWidth: "530px",
                     height: "600px",
                     objectFit: "contain",
                   }}

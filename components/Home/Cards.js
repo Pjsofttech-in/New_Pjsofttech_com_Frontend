@@ -2,9 +2,16 @@
 import Link from "next/link";
 import styles from "./Cards.module.css";
 import Button from "@mui/material/Button";
+import academyGif from "../images/academy.gif";
+import instituteGif from "../images/institute new.gif";
 import companyGif from "../images/compnay gif.gif";
 import studyPointGif from "../images/study-point-gif.gif";
+import shipmentGif from "../images/shipment-gif.gif";
+import payrollGif from "../images/payrollsystem.gif";
 import attendanceGif from "../images/attandancegif.gif";
+import salesGif from "../images/Esalesgif.gif";
+import hrGif from "../images/hrsystem.gif";
+import ecommerceGif from "../images/ecommerce.gif";
 
 const Cards = () => {
   const cardData = [
@@ -12,8 +19,7 @@ const Cards = () => {
       title: "School Management Software",
       description:
         "The SMS module centralizes student data, including personal details, academic records, attendance, and behavior.",
-      imageUrl:
-        "https://www.pjsofttech.com/static/media/academy.69b57ad082c0345765ad.gif",
+      imageUrl: academyGif,
       link: "/school-new-management-system",
     },
     {
@@ -34,8 +40,7 @@ const Cards = () => {
       title: "University Management Software",
       description:
         "Our University Management Software is a comprehensive, all-in-one digital solution designed to simplify and automate every aspect of university operations.",
-      imageUrl:
-        "https://www.pjsofttech.com/static/media/institute%20new.cabe38874daf56786175.gif",
+      imageUrl: instituteGif,
       link: "/institute-management-software",
     },
     {
@@ -96,16 +101,14 @@ const Cards = () => {
       title: "Shipment Management System",
       description:
         "Shipment Management Software is a comprehensive digital solution designed to streamline and automate the entire shipping and logistics process for businesses.",
-      imageUrl:
-        "https://www.pjsofttech.com/static/media/shipment-gif.455439f62651d2dc73a5.gif",
+      imageUrl: shipmentGif,
       link: "/Shippment-management-software",
     },
     {
       title: "Payroll Management System",
       description:
         "Payroll Management Software is a comprehensive solution designed to simplify and automate the process of managing employee salaries, wages, bonuses, deductions, and compliance.",
-      imageUrl:
-        "https://www.pjsofttech.com/static/media/payrollsystem.2bc64c67522d6f21b0cc.gif",
+      imageUrl: payrollGif,
       link: "/payroll-management-system",
     },
     {
@@ -151,8 +154,7 @@ const Cards = () => {
       title: "Sales Management System",
       description:
         "Sales Management Software is an all-in-one digital solution designed to streamline your sales operations, improve team productivity, and boost overall business revenue.",
-      imageUrl:
-        "https://www.pjsofttech.com/static/media/Esalesgif.20fedc49b10936e5a8dd.gif",
+      imageUrl: salesGif,
       link: "/sales-management-system",
     },
     {
@@ -167,8 +169,7 @@ const Cards = () => {
       title: "TestSeries Management System",
       description:
         "Our Test Series Management Software is a comprehensive platform designed to help educational institutions, coaching centers, and training academies efficiently create, manage, and evaluate test series online or offline.",
-      imageUrl:
-        "https://www.pjsofttech.com/static/media/hrsystem.796608e361909e848f16.gif",
+      imageUrl: hrGif,
       link: "/test-series-management-system",
     },
 
@@ -176,8 +177,7 @@ const Cards = () => {
       title: "Ecommerce Management System",
       description:
         "Our Ecommerce Management Software is a comprehensive solution designed to simplify and automate every aspect of your online business.",
-      imageUrl:
-        "https://www.pjsofttech.com/static/media/ecommerce.a75019ea601c2ef17c92.gif",
+      imageUrl: ecommerceGif,
       link: "/ecommerce-management-system",
     },
 

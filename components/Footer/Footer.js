@@ -267,7 +267,7 @@ const Footer = () => {
                         </li>
                         <li>
                           <Link
-                            href="/Organization"
+                            href="/organization"
                             style={{ color: "white", textDecoration: "none" }}
                           >
                             Organization
@@ -275,7 +275,7 @@ const Footer = () => {
                         </li>
                         <li>
                           <Link
-                            href="/Terms-and-Conditions"
+                            href="/terms-and-conditions"
                             style={{ color: "white", textDecoration: "none" }}
                           >
                             Terms and Conditions
@@ -283,7 +283,7 @@ const Footer = () => {
                         </li>
                         <li>
                           <Link
-                            href="/Copyright-Policy"
+                            href="/copyright-policy"
                             style={{ color: "white", textDecoration: "none" }}
                           >
                             Copyright Policy
@@ -338,7 +338,7 @@ const Footer = () => {
                           <div className={styles.contactItem}>
                             <div className="text-start">
                               <a
-                                href="mailto:pjsofttech@gmail.com"
+                                href="mailto:sales@pjsofttech.com"
                                 style={{
                                   color: "white",
                                   textDecoration: "none",
@@ -353,7 +353,7 @@ const Footer = () => {
                           <div className={styles.contactItem}>
                             <div>
                               <a
-                                href="tel:+919923570901"
+                                href="tel:+917020615206"
                                 style={{
                                   color: "white",
                                   textDecoration: "none",
@@ -380,7 +380,7 @@ const Footer = () => {
                             2nd floor, White House, Oppo. Tilak Smarak Mandir,{" "}
                             <br />
                             Tilak Rd, Perugate, Sadashiv Peth, Pune,
-                            MaharashtraÂ 411030, India
+                            Maharashtra 411030, India
                           </a>
                         </div>
                       </div>
@@ -389,7 +389,7 @@ const Footer = () => {
                       <div className={styles.contactItem}>
                         <div className="text-start">
                           <a
-                            href="mailto:pjsofttech@gmail.com"
+                            href="mailto:info@pjsofttech.com"
                             style={{ color: "white", textDecoration: "none" }}
                           >
                             info@pjsofttech.com
@@ -422,7 +422,7 @@ const Footer = () => {
               {/* Logo Section */}
               <div className="s1 d-flex align-items-center mb-3 mb-lg-0 pt-2">
                 <img
-                  src="https://www.pjsofttech.com/logoPj.png"
+                  src={logoPj.src || logoPj}
                   width="70px"
                   alt="Logo"
                 />
@@ -584,7 +584,7 @@ const Footer = () => {
                   text: "Online Admission System",
                 },
                 {
-                  href: "/school-management-software",
+                  href: "/school-new-management-system",
                   text: "School Management System",
                 },
                 {
@@ -597,7 +597,7 @@ const Footer = () => {
                   text: "Attendance Education System",
                 },
                 {
-                  href: "/income-expenses-management-system",
+                  href: "/enquiry-management-software",
                   text: "Enquiry Management System",
                 },
                 {
@@ -617,7 +617,7 @@ const Footer = () => {
                   text: "Online Examination System",
                 },
                 {
-                  href: "/Income-Expenses-Management-System",
+                  href: "/income-expenses-management-system",
                   text: "Income & Expenses Management",
                 },
               ].map((item, index) => (
@@ -626,7 +626,7 @@ const Footer = () => {
                   className="d-flex align-items-center justify-content-center list-group-item"
                   style={{ width: "100%", padding: "4px", lineHeight: "20px" }}
                 >
-                  <a
+                  <Link
                     href={item.href}
                     style={{
                       color: "white",
@@ -638,7 +638,7 @@ const Footer = () => {
                     }}
                   >
                     {item.text}
-                  </a>
+                  </Link>
                 </div>
               ))}
             </div>
@@ -647,14 +647,12 @@ const Footer = () => {
           <div className="col-md-4 text-center mt-4">
             <ul className="text-center">
               <h2 className="nav-item text-center">
-                <a
+                <span
                   className="nav-link active text-white fw-bold text-center fs-1"
                   style={{ textDecoration: "none" }}
-                  aria-current="page"
-                  href="/your-link"
                 >
                   Links
-                </a>
+                </span>
               </h2>
             </ul>
 
@@ -664,7 +662,7 @@ const Footer = () => {
                 { href: "/contact-page", text: "Contact" },
                 { href: "/privacy-policy", text: "Privacy Policy" },
                 { href: "/organization", text: "Organization" },
-                { href: "/Terms-and-Conditions", text: "Terms and Conditions" },
+                { href: "/terms-and-conditions", text: "Terms and Conditions" },
                 { href: "/copyright-policy", text: "Copyright Policy" },
                 { href: "/data", text: "Data Protection Addendum" },
                 { href: "/refund", text: "Refund Policy" },
@@ -674,7 +672,7 @@ const Footer = () => {
                   className="d-flex align-items-center justify-content-center"
                   style={{ width: "100%", padding: "4px", lineHeight: "20px" }}
                 >
-                  <a
+                  <Link
                     href={item.href}
                     style={{
                       color: "white",
@@ -686,7 +684,7 @@ const Footer = () => {
                     }}
                   >
                     {item.text}
-                  </a>
+                  </Link>
                 </div>
               ))}
             </div>
@@ -696,13 +694,13 @@ const Footer = () => {
           <div className="col-md-4 mt-4">
             <ul className="text-center">
               <h2 className="nav-item text-center">
-                <a
+                <Link
                   className="nav-link active text-white fw-bold text-center fs-1"
                   aria-current="page"
-                  href="/your-link"
+                  href="/contact-us"
                 >
                   Contact Us
-                </a>
+                </Link>
               </h2>
             </ul>
 
@@ -738,7 +736,7 @@ const Footer = () => {
                 >
                   <h4 className="fw-bold">Branch Office:-</h4>
                   2nd floor, White House, Oppo. Tilak Smarak Mandir, <br />
-                  Tilak Rd, Perugate, Sadashiv Peth, Pune, MaharashtraÂ 411030,
+                  Tilak Rd, Perugate, Sadashiv Peth, Pune, Maharashtra 411030,
                   India
                 </a>
               </li>
@@ -786,7 +784,7 @@ const Footer = () => {
           <div className="col-md-4">
             <div className="text-center mb-3">
               <img
-                src="https://www.pjsofttech.com/logoPj.png"
+                src={logoPj.src || logoPj}
                 className="img-fluid"
                 style={{ width: "80px", height: "auto" }}
                 alt="Logo"

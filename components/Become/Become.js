@@ -1,5 +1,5 @@
 "use client";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import "./Become.css";
 import Slider from "react-slick";
 import imgImplementation from "../images/Become img/Implementation Partner.webp";
@@ -27,7 +27,6 @@ import { Modal, Button } from "react-bootstrap";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import "bootstrap/dist/css/bootstrap.min.css";
-import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
 const Become = () => {
   const [formData, setFormData] = useState({
@@ -466,7 +465,7 @@ const Become = () => {
           <div className="row">
             <div className="col-lg-6 text-center">
               <img
-                src={activeImage}
+                src={activeImage?.src || activeImage}
                 className="img-fluid desktop-headimg"
                 alt="Selected partner program"
               />
@@ -590,7 +589,7 @@ const Become = () => {
             ].map((partner, index) => (
               <div className="item client-logo" key={index}>
                 <img
-                  src={partner.img}
+                  src={partner.img?.src || partner.img}
                   alt={`${partner.alt} using PJSOFTTECH `}
                   className="logo1_logo splide_img"
                 />
@@ -622,13 +621,13 @@ const Become = () => {
                 <div className="steps-image-arrow-container">
                   <div className="steps-image">
                     <img
-                      src={signup} // Using imported image
+                      src={signup.src || signup} // Using imported image
                       className="img-fluid imgaro"
                       alt="become our esteemed channel partner"
                     />
                   </div>
                   <span className="arrowIcon">
-                    <img src={arrowImage} alt="Arrow Icon" />{" "}
+                    <img src={arrowImage.src || arrowImage} alt="Arrow Icon" />{" "}
                     {/* Using imported arrow image */}
                   </span>
                 </div>
@@ -645,13 +644,13 @@ const Become = () => {
                 <div className="steps-image-arrow-container">
                   <div className="steps-image">
                     <img
-                      src={getonboard} // Using imported image
+                      src={getonboard.src || getonboard} // Using imported image
                       className="img-fluid imgaro"
                       alt="Implementation Partner or a Referral Partner"
                     />
                   </div>
                   <span className="arrowIcon">
-                    <img src={arrowImage} alt="Arrow Icon" />{" "}
+                    <img src={arrowImage.src || arrowImage} alt="Arrow Icon" />{" "}
                     {/* Using imported arrow image */}
                   </span>
                 </div>
@@ -668,13 +667,13 @@ const Become = () => {
                 <div className="steps-image-arrow-container">
                   <div className="steps-image">
                     <img
-                      src={recivetraning} // Using imported image
+                      src={recivetraning.src || recivetraning} // Using imported image
                       className="img-fluid imgaro"
                       alt="best resell software partner program"
                     />
                   </div>
                   <span className="arrowIcon">
-                    <img src={arrowImage} alt="Arrow Icon" />{" "}
+                    <img src={arrowImage.src || arrowImage} alt="Arrow Icon" />{" "}
                     {/* Using imported arrow image */}
                   </span>
                 </div>
@@ -691,7 +690,7 @@ const Become = () => {
                 <div className="steps-image-arrow-container">
                   <div className="steps-image">
                     <img
-                      src={beginEarningImage} // Using imported image
+                      src={beginEarningImage.src || beginEarningImage} // Using imported image
                       className="img-fluid imgaro "
                       alt="earn commissions from resell software partner program"
                     />

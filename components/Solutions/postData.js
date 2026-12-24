@@ -5,8 +5,8 @@ import mahastudy from "../images/mahastudynew.png"
 import hostel from "../images/hostel.avif"
 import school from "../images/school-management-software.png"
 import emp from "../images/emp.png"
+import dashboardShipment from "../images/dashboard-shipment.png"
 import style from "./Solutions.module.css"
-import { Dashboard } from "@mui/icons-material"
 export const blogPosts = [
     {
       title: "Software Development",
@@ -49,7 +49,7 @@ export const blogPosts = [
     },
     {
       title: "Logo Design",
-      image: "https://www.pjsofttech.com/logoPj.png",
+      image: "/logoPj.png",
       content: "At PJSoftTech, we offer comprehensive web development services to bring your digital vision to life. Our team combines cutting-edge technologies, industry best practices, and creative innovation to deliver exceptional websites and web applications tailored to your needs. Our front-end developers specialize in crafting engaging user interfaces and seamless user experiences using HTML, CSS, and JavaScript. With a keen eye for design and usability, we ensure that your website or web application not only looks stunning but also delivers intuitive navigation and interaction.",
     },
 
@@ -78,7 +78,7 @@ export const blogPosts = [
   
     {
       title: "Shipment System",
-      image:Dashboard,
+      image:dashboardShipment,
       content: "A 'Shipping System' is a computerized system that provides information about due date commitments, schedules carriers, generates packing slips and shipping labels, tracks shipping information, estimates shipment cube and weight, and automates customs and dangerous goods documents.",
     },
 

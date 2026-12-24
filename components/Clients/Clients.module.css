@@ -137,6 +137,7 @@
   z-index: 999;
 }
 .modalBox {
+  position: relative;
   background:#fff;
   padding:18px;
   border-radius:8px;

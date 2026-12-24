@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/Services/StudyPointManagementSystem"), { ssr: false });
+import Page from "../../components/Services/StudyPointManagementSystem";
 export default function StudyPointManagementSystemPage() { return <Page />; }

@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/Services/PayrollManagementSystem"), { ssr: false });
+import Page from "../../components/Services/PayrollManagementSystem";
 export default function PayrollManagementSystemPage() { return <Page />; }

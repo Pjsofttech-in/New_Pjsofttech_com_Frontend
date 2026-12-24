@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import AOS from "aos";
 import "swiper/css";
 import "swiper/css/navigation";
@@ -973,6 +974,7 @@ const subfeatures = [
 ];
 
 const EnquiryManagementSystem = () => {
+  const router = useRouter();
   const [selectedGroup, setSelectedGroup] = useState("Dashboard");
 
 
@@ -994,7 +996,7 @@ const EnquiryManagementSystem = () => {
         sx={{
           py: { xs: 8, md: 12 },
           color: "#fff",
-          backgroundImage: `linear-gradient(90deg, rgba(3,6,25,0.75) 0%, rgba(3,6,25,0.5) 60%), url(${heroBg})`,
+          backgroundImage: `linear-gradient(90deg, rgba(3,6,25,0.75) 0%, rgba(3,6,25,0.5) 60%), url(${heroBg.src || heroBg})`,
           backgroundSize: "cover",
           backgroundPosition: { xs: "center center", md: "right center" },
           backgroundRepeat: "no-repeat",
@@ -1057,10 +1059,7 @@ const EnquiryManagementSystem = () => {
                     boxShadow: "0 0 25px rgba(255,191,0,0.8)",
                   },
                 }}
-                onClick={() => {
-                  // Example action: open demo page or modal
-                  window.location.href = "/contact-us";
-                }}
+                onClick={() => router.push("/contact-us")}
               >
                 REQUEST FOR FREE DEMO
               </Button>

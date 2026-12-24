@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/Become/Become"), { ssr: false });
+import Page from "../../components/Become/Become";
 export default function BecomePage() { return <Page />; }

@@ -478,12 +478,20 @@ const Career = () => {
   const filteredIndustryCards = industryTab === "IT Jobs" ? itJobs : nonItJobs;
 
   const getVisibleCount = () => {
+    if (typeof window === "undefined") return 4;
     if (window.innerWidth < 600) return 1;
     if (window.innerWidth < 900) return 2;
     return 4;
   };
 
-  const [visibleCount, setVisibleCount] = useState(getVisibleCount());
+  const [visibleCount, setVisibleCount] = useState(4);
+
+  useEffect(() => {
+    const updateVisibleCount = () => setVisibleCount(getVisibleCount());
+    updateVisibleCount();
+    window.addEventListener("resize", updateVisibleCount);
+    return () => window.removeEventListener("resize", updateVisibleCount);
+  }, []);
 
   const handlePrevIndustry = () => {
     sliderRefIndustry.current.scrollBy({
@@ -577,7 +585,7 @@ const Career = () => {
   const [services, setServices] = useState(0);
 
   useEffect(() => {
-    fetch("Jobs.json")
+    fetch("/Jobs.json")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Network response was not ok");
@@ -797,7 +805,7 @@ const Career = () => {
                 }}
               >
                 <Avatar
-                  src={t.image}
+                  src={t.image?.src || t.image}
                   alt={t.name}
                   sx={{
                     width: 110,
@@ -888,7 +896,7 @@ const Career = () => {
                 transition={{ duration: 0.8 }}
               >
                 <img
-                  src={whyimage} // Replace with actual image path
+                  src={whyimage.src || whyimage} // Replace with actual image path
                   alt="Handshake"
                   style={{ width: "88%", borderRadius: "10px" }}
                 />
@@ -909,7 +917,7 @@ const Career = () => {
                     fontWeight: "bold",
                     color: "#2874A6",
                     mb: 2,
-                    letterSspacing: 1,
+                    letterSpacing: 1,
                   }}
                 >
                   Why to choose{" "}
@@ -994,7 +1002,7 @@ const Career = () => {
                 transition={{ duration: 0.8 }}
               >
                 <img
-                  src={whyimage1} // Replace with actual image path
+                  src={whyimage1.src || whyimage1} // Replace with actual image path
                   alt="Handshake"
                   style={{ width: "88%", borderRadius: "10px" }}
                 />
@@ -1053,7 +1061,7 @@ const Career = () => {
                 }}
               >
                 <img
-                  src={client.logo}
+                  src={client.logo?.src || client.logo}
                   alt={client.name}
                   style={{
                     width: "160px",
@@ -1200,7 +1208,7 @@ const Career = () => {
         <Typography
           variant="h6"
           sx={{
-            fontWeight: "bsold",
+            fontWeight: "bold",
             textAlign: "center",
             mb: 4,
             letterSpacing: 1,
@@ -1208,9 +1216,7 @@ const Career = () => {
         >
           Job Types
         </Typography>
-        <Grid container spacing={3} justifyC
-
-          ontent="center">
+        <Grid container spacing={3} justifyContent="center">
           {/* On-site Jobs */}
           <Grid item xs={12} sm={6} md={3}>
             <Paper
@@ -1349,7 +1355,7 @@ const Career = () => {
                 <Chip
                   label="Flexible"
                   size="small"
-                  sx={{ bacskground: "#f5f5f5" }}
+                  sx={{ background: "#f5f5f5" }}
                 />
               </Box>
             </Paper>
@@ -1546,7 +1552,7 @@ const Career = () => {
                 }}
               >
                 <img
-                  src={mapimg} // <-- replace with your image path or URL
+                  src={mapimg.src || mapimg} // <-- replace with your image path or URL
                   alt=""
                   style={{
                     width: 40,
@@ -1624,7 +1630,7 @@ const Career = () => {
                 }}
               >
                 <img
-                  src={mapimg} // <-- replace with your image path or URL
+                  src={mapimg.src || mapimg} // <-- replace with your image path or URL
                   alt=""
                   style={{
                     width: 40,
@@ -1702,7 +1708,7 @@ const Career = () => {
                 }}
               >
                 <img
-                  src={mapimg} // <-- replace with your image path or URL
+                  src={mapimg.src || mapimg} // <-- replace with your image path or URL
                   alt=""
                   style={{
                     width: 40,
@@ -1780,7 +1786,7 @@ const Career = () => {
                 }}
               >
                 <img
-                  src={mapimg} // <-- replace with your image path or URL
+                  src={mapimg.src || mapimg} // <-- replace with your image path or URL
                   alt=""
                   style={{
                     width: 40,

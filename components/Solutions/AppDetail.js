@@ -3,9 +3,8 @@ import { useParams } from "../../router-compat";
 import { Card, CardContent, CardMedia, Typography, Grid } from "@mui/material";
 import image from "../images/yashoda.png";
 import mahastudy from "../images/mahastudynew.png";
-// import shipment from "../images/shipment.png";
+import dashboardShipment from "../images/dashboard-shipment.png";
 import styles from "./Solutions.module.css";
-import { Dashboard } from "@mui/icons-material";
 
 export const appdevelopementPosts = [
   {
@@ -24,7 +23,7 @@ export const appdevelopementPosts = [
 
   {
     title: "Shipment System",
-    image: Dashboard,
+    image: dashboardShipment,
     content:
       "A 'Shipping System' is a computerized system that provides information about due date commitments, schedules carriers, generates packing slips and shipping labels, tracks shipping information, estimates shipment cube and weight, and automates customs and dangerous goods documents.",
   },
@@ -48,7 +47,7 @@ const AppDetail = () => {
                   alt={post.title}
                   height="350"
                   image={post.image.src || post.image}
-                  class="card"
+                  className="card"
                 />
                 <CardContent className={styles.cardContent}>
                   <Typography gutterBottom variant="h5" component="div">

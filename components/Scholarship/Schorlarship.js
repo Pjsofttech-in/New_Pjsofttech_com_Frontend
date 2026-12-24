@@ -162,10 +162,11 @@ export default function Schorlarship() {
               <label className={styles.field}>
                 <span className={styles.label}>Medium *</span>
                 <select name="medium" value={form.medium} onChange={handleChange}>
-                  <option>Marathi</option>
-                  <option>English</option>
-                  <option>Hindi</option>
-                  <option>Other</option>
+                  <option value="">Select Medium</option>
+                  <option value="Marathi">Marathi</option>
+                  <option value="English">English</option>
+                  <option value="Hindi">Hindi</option>
+                  <option value="Other">Other</option>
                 </select>
                   {errors.medium && <div className={styles.err}>{errors.medium}</div>}
               </label>
@@ -173,10 +174,11 @@ export default function Schorlarship() {
               <label className={styles.field}>
                 <span className={styles.label}>Board *</span>
                 <select name="board" value={form.board} onChange={handleChange}>
-                  <option>CBSE</option>
-                  <option>ICSE</option>
-                  <option>State</option>
-                  <option>Other</option>
+                  <option value="">Select Board</option>
+                  <option value="CBSE">CBSE</option>
+                  <option value="ICSE">ICSE</option>
+                  <option value="State">State</option>
+                  <option value="Other">Other</option>
                 </select>
                  {errors.board && <div className={styles.err}>{errors.board}</div>}
               </label>
@@ -237,12 +239,13 @@ export default function Schorlarship() {
               <label className={styles.field}>
                 <span className={styles.label}>Scholarship Exam *</span>
                 <select name="scholarshipExam" value={form.scholarshipExam} onChange={handleChange}>
-                  <option>NMMS</option>
-                  <option>State Scholarship</option>
-                  <option>Manthan Exam</option>
-                  <option>Olympiad Exam</option>
-                  <option>Javahar Navoday Exam</option>
-                  <option>Other</option>
+                  <option value="">Select Exam</option>
+                  <option value="NMMS">NMMS</option>
+                  <option value="State Scholarship">State Scholarship</option>
+                  <option value="Manthan Exam">Manthan Exam</option>
+                  <option value="Olympiad Exam">Olympiad Exam</option>
+                  <option value="Javahar Navoday Exam">Javahar Navoday Exam</option>
+                  <option value="Other">Other</option>
                 </select>
                  {errors.scholarshipExam && <div className={styles.err}>{errors.scholarshipExam}</div>}
               </label>

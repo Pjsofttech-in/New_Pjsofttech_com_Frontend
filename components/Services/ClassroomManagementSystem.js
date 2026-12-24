@@ -304,7 +304,7 @@ const blogs = [
     id: 38,
     title: <span style={{ fontSize: "16px" }}>Event Management</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/imag es?q=tbn:ANd9GcT-XkKY1omYBTJBcJbBSe-sOT8i7TP6ydkSgQ&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-XkKY1omYBTJBcJbBSe-sOT8i7TP6ydkSgQ&s",
     group: "Scheduling",
   },
   {

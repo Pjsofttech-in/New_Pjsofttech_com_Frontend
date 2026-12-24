@@ -111,7 +111,7 @@ export default function ContactPage() {
             {offices.map((o) => (
               <motion.div
                 className={styles.officeCard}
-                key={o.id}
+                key={o.title}
                 initial={{ opacity: 0, y: 10 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

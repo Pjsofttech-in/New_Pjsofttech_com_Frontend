@@ -1,4 +1,5 @@
 import React from 'react'
+import Link from 'next/link';
 import './Login.css';
 
 const Login = () => {
@@ -9,9 +10,9 @@ const Login = () => {
   <div className="cta-container">
 
   <div className="cta-btn-content">
-      <a className="cta-btn" href="/faculty-management-software">
+      <Link className="cta-btn" href="/employee-management-system">
          Show
-      </a>
+      </Link>
     </div>
 
     <div className="cta-desc-content">

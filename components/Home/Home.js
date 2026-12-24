@@ -8,7 +8,7 @@ import { motion } from "framer-motion";
 import { FaSchool, FaUniversity, FaBookReader, FaChalkboardTeacher, FaBuilding } from 
 "react-icons/fa";
 import { useInView } from "react-intersection-observer";
-const SlideShow = lazy(() => import("./SlideShow"));
+import SlideShow from "./SlideShow";
 const Cards = lazy(() => import("./Cards"));
 const Slideshow1 = lazy(() => import("./Slideshow1"));
 const WhyChoosePJSoft = lazy(() => import("./WhyChoosePJSoftTech"));
@@ -173,10 +173,7 @@ export default function Home() {
 
   return (
     <>
-
-      <Suspense fallback={<Loading />}>
-        <SlideShow />
-      </Suspense>
+      <SlideShow />
 
       <section className={styles.section}>
         <div className={styles.container}>
@@ -195,7 +192,7 @@ export default function Home() {
             transition={{ delay: 0.3 }}
            className={styles.subText}
            >
-          PJSOFTTECH provides powerful <strong>ERP and CRM software solutions</strong>
+          PJSOFTTECH provides powerful <strong>ERP and CRM software solutions</strong>{" "}
           for <strong>schools, colleges, academies, universities, and businesses</strong>.
           Manage operations, student data, admissions, fees, communication, customer
           information, and daily business processes efficiently.
@@ -265,7 +262,7 @@ export default function Home() {
             gutterBottom
           >
             Our Milestones{" "}
-            <span style={{ color: "#269DD7" }}> We've got it Covered</span>
+            <span style={{ color: "#269DD7" }}> We&apos;ve got it Covered</span>
           </Typography>
 
           <div
@@ -273,8 +270,8 @@ export default function Home() {
               display: "flex",
               justifyContent: "center",
               alignItems: "center",
-              gap: "60px",
-              flexWrap: "nowrap", // makes all items stay in one line
+              gap: "48px",
+              flexWrap: "wrap",
               marginTop: "50px",
             }}
           >
@@ -331,11 +328,3 @@ export default function Home() {
     </>
   );
 }
-<style>
-  {`
-@keyframes chatbot-float {
-  0% { transform: translateY(0);}
-  100% { transform: translateY(-8px);}
-}
-`}
-</style>;

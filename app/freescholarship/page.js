@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/Scholarship/Schorlarship"), { ssr: false });
+import Page from "../../components/Scholarship/Schorlarship";
 export default function FreeScholarshipPage() { return <Page />; }

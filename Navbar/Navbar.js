@@ -1,6 +1,6 @@
 ﻿"use client";
 
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 import {
   AppBar,
   Toolbar,
@@ -60,7 +60,8 @@ const Navbar = () => {
   const [companyDropdownOpen, setCompanyDropdownOpen] = useState(false);
   const [isHovered] = useState(false);
 
-  let softwareTimeout, companyTimeout;
+  const softwareTimeout = useRef(null);
+  const companyTimeout = useRef(null);
 
   const toggleMobileMenu = () => {
     setMobileOpen(!mobileOpen);
@@ -77,23 +78,23 @@ const Navbar = () => {
   };
 
   const handleMouseEnterSoftware = () => {
-    clearTimeout(softwareTimeout);
+    clearTimeout(softwareTimeout.current);
     setSoftwareDropdownOpen(true);
   };
 
   const handleMouseLeaveSoftware = () => {
-    softwareTimeout = setTimeout(() => {
+    softwareTimeout.current = setTimeout(() => {
       setSoftwareDropdownOpen(false);
     }, 300);
   };
 
   const handleMouseEnterCompany = () => {
-    clearTimeout(companyTimeout);
+    clearTimeout(companyTimeout.current);
     setCompanyDropdownOpen(true);
   };
 
   const handleMouseLeaveCompany = () => {
-    companyTimeout = setTimeout(() => {
+    companyTimeout.current = setTimeout(() => {
       setCompanyDropdownOpen(false);
     }, 300);
   };
@@ -120,7 +121,7 @@ const Navbar = () => {
       path: "/institute-management-software",
     },
     {
-      name: "Compnay Management System",
+      name: "Company Management System",
       icon: <FaBuilding />,
       path: "/company-management-system",
     },
@@ -359,24 +360,6 @@ const Navbar = () => {
                       href={service.path}
                       onClick={handleSoftwareDropdownToggle}
                       className="dropdown-item-with-icon"
-                      sx={{
-                        borderRadius: "8px",
-                        textTransform: "none",
-                        fontSize: "16px",
-                        backgroundColor: "transparent",
-                        display: "flex",
-                        alignItems: "center",
-                        gap: "2px",
-                        padding: "12px 18px",
-                        transition:
-                          "background 0.18s, color 0.18s, box-shadow 0.18s",
-                        "&:hover": {
-                          backgroundColor: "#e3f6ff",
-                          color: "#0083b9",
-                          boxShadow: "0 2px 8px rgba(0,131,185,0.08)",
-                          transform: "translateY(-2px) scale(1.03)",
-                        },
-                      }}
                     >
                       <span
                         className="dropdown-icon"
@@ -1028,8 +1011,10 @@ const Navbar = () => {
               </Button>
 
               <Button
-                component={Link}
+                component="a"
                 href="https://pjsofttech.in/"
+                target="_blank"
+                rel="noopener noreferrer"
                 variant="outlined"
                 sx={{
                   backgroundColor: "rgb(232, 186, 48)",

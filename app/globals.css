@@ -50,13 +50,6 @@ select:focus {
   transform: translateY(-2px);
 }
 
-.slick-slide {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-}
-
 @media (max-width: 768px) {
   h1,
   h2 {
@@ -67,12 +60,6 @@ select:focus {
   p {
     font-size: 1rem;
     line-height: 1.5;
-  }
-
-  img {
-    width: 100%;
-    height: auto;
-    margin-bottom: 15px;
   }
 }
 

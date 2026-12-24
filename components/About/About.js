@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import styles from "./About.module.css";
 import heroImg from "../images/GIF IMAGES/about us gif'.gif";
@@ -174,14 +175,14 @@ const About = () => {
                 Download Brochure
               </a>
 
-              <a className={styles.ctaBtn} href="https://pjsofttech.com/contact-us">
+              <Link className={styles.ctaBtn} href="/contact-us">
                 Request For Free Demo
-              </a>
+              </Link>
             </div>
           </div>
           <div className={styles.bannerMedia}>
             <motion.img
-              src={heroImg}
+              src={heroImg.src || heroImg}
               alt="About banner"
               className={styles.bannerImage}
               initial={{ scale: 0.99 }}

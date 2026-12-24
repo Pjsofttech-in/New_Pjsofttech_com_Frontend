@@ -153,7 +153,7 @@ const Logo = styled("img")`
   height: 80px;
   margin-bottom:20px;
   border-radius:10px;
-  backgroundColor: 'hsl(218, 41%, 15%)',
+  background-color: hsl(218, 41%, 15%);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
   animation: ${fadeIn} 1s ease-in-out;
 `;
@@ -334,9 +334,9 @@ function LoginPage({ onLogin }) {
       label: "ESales App",
     },
 
-    { icon: <MenuBookIcon />, link: "/loginPage", label: "Accountant" },
+    { icon: <MenuBookIcon />, link: "/login-page", label: "Accountant" },
 
-    { icon: <DriveEtaIcon />, link: "/loginPage", label: "Driver" },
+    { icon: <DriveEtaIcon />, link: "/login-page", label: "Driver" },
     {
       icon: <WorkIcon />,
       link: "https://pjsofttech.in/manager",
@@ -399,7 +399,7 @@ function LoginPage({ onLogin }) {
           sx={{
             fontSize: "40px",
             fontWeight: "bold",
-            color: "white",
+            color: "#0b2239",
             marginTop: "10px",
             marginBottom: "-60px",
             background: "white", // fixed typo from "whit e"
@@ -502,7 +502,7 @@ function LoginPage({ onLogin }) {
 
               <LoginContainer>
                 <LoginPaper elevation={6}>
-                  <Logo src={logo} alt="Logo" />
+                  <Logo src={logo.src || logo} alt="Logo" />
                   <LoginHeader variant="h5">PJSOFTTECH LOGIN</LoginHeader>
                   <CustomForm onSubmit={handleSubmit}>
                     <FormGroup>
@@ -630,7 +630,7 @@ function LoginPage({ onLogin }) {
               {/* Form after circles */}
               <LoginContainer>
                 <LoginPaper elevation={6}>
-                  <Logo src={logo} alt="Logo" />
+                  <Logo src={logo.src || logo} alt="Logo" />
                   <LoginHeader variant="h5">PJSOFTTECH LOGIN</LoginHeader>
                   <CustomForm onSubmit={handleSubmit}>
                     <FormGroup>

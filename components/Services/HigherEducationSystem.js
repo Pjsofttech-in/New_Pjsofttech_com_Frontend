@@ -158,7 +158,7 @@ const HigherEducationSystem = () => {
       {/* Phone Mockup */}
       <div className="phone-mockup">
         
-        <img className="img22" data-aos="fade-right" src="https://classonapp.com/frontend-assets/Graphics%20for%20Pages/School%20ERP%20Software/Benefits%20of%20School%20Management%20Software.png"></img>
+        <img className="img22" data-aos="fade-right" src="https://classonapp.com/frontend-assets/Graphics%20for%20Pages/School%20ERP%20Software/Benefits%20of%20School%20Management%20Software.png" alt="Benefits of Higher Education Software" />
       </div>
 
       {/* Benefits Section */}
@@ -167,7 +167,7 @@ const HigherEducationSystem = () => {
           Benefits of <span className="highlight">Higher Education Software</span>
         </h1>
         <p className="pp fs-4 fw-bold" >With PJSOFTTECH, you get:</p>
-        <ul style={{ fontSize: '0.500rem', lineHeight: '1' }} className="">
+        <ul style={{ fontSize: '1rem', lineHeight: '1.6' }} className="">
   <li><b>Centralized Data Management:</b> Consolidates all student, faculty, and course information into one accessible platform.</li>
   <li><b>Course and Program Management:</b> Easily manage course schedules, academic programs, and curriculum details for better organization.</li>
   <li><b>Student Lifecycle Management:</b> Tracks students from admission through graduation, ensuring seamless transitions at each stage.</li>
@@ -187,7 +187,7 @@ const HigherEducationSystem = () => {
         <div className={styles.container}>
         <div className={styles.div3}>
         <div className="row">
-          <div className="col sub">
+        <div className={styles.sub ? `col ${styles.sub}` : "col"}>
           <p>The library administration platform serves as a centralized hub for managing diverse resources, including books, journals, multimedia materials, and digital assets. Through intuitive cataloging tools and metadata management capabilities, librarians can efficiently organize and classify resources, making them easily searchable and accessible to patrons.<br/> <br/>Streamlined Circulation Processes: Simplify circulation processes with automated check-in, check-out, and renewal functionalities. Patrons can conveniently browse the catalog, place holds, and manage their borrowing history through the user-friendly interface, enhancing overall user satisfaction and engagement.<br/> <br/> Enhanced Patron Services: Empower patrons with self-service options, such as online reservations, renewals, and resource recommendations. Integrated communication features facilitate real-time notifications, overdue reminders, and personalized updates, ensuring seamless interaction between library staff and patrons.</p>
           </div>
           <div className="col">
@@ -205,7 +205,7 @@ const HigherEducationSystem = () => {
           <h1 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Financial</span> Management Platform</h1>
           <img className={styles.Img1} data-aos="flip-left" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1GpNCBuW9jRQ8zkWJlzL8w63LSgUP556IQuJ9I5B2Bg&s" alt="img"></img>
           </div>
-          <div className="col sub">
+        <div className={styles.sub ? `col ${styles.sub}` : "col"}>
           <p>Efficient Budgeting and Forecasting: The financial management platform provides tools for creating and managing budgets, enabling organizations to allocate resources effectively and plan for future expenses. <br/><br/> Advanced forecasting capabilities help anticipExpense Tracking and Management: Streamline expense tracking and management processes with automated workflows for expense approval, reimbursement, and reporting. Integrations with bank accounts and credit cards allow for seamless data synchronization, ensuring accurate and up-to-date financial records.<br/> <br/>Invoicing and Revenue Management: Simplify invoicing processes and improve cash flow management with customizable invoice templates, automated payment reminders, and online payment options. The platform supports multiple payment methods and currencies, facilitating transactions with clients and vendors worldwide.</p>
           </div>
         </div>
@@ -214,7 +214,7 @@ const HigherEducationSystem = () => {
 
       <div className={styles.div5}>
         <div className="row">
-          <div className="col sub">
+        <div className={styles.sub ? `col ${styles.sub}` : "col"}>
           <p>
             Comprehensive Inventory Management: The inventory control platform provides robust tools for managing all aspects of inventory, including stock levels, item details, and supplier information. Users can easily track inventory movements, monitor stock levels in real-time, and streamline replenishment processes to ensure optimal inventory levels and minimize stockouts.<br/> <br/> Procurement and Supplier Management: Streamline procurement processes with automated workflows for purchase requisitions, approvals, and order generation. The platform facilitates seamless communication with suppliers, allowing users to compare quotes, negotiate terms, and track delivery schedules efficiently.<br/> <br/>Order Fulfillment and Customer Service: Improve order fulfillment processes with advanced order management features, including order processing, picking, packing, and shipping. Integration with customer relationship management (CRM) systems enables seamless order tracking and delivery notifications, enhancing the overall customer experience.
             </p>

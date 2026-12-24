@@ -711,20 +711,19 @@ const InstituteManagementSoftware = () => {
                 <Chip
                   label="Campus Managment"
                   color="primary"
-                  sx={{ color: "white", textDecoration: "bold" }}
+                  sx={{ color: "white", fontWeight: "bold" }}
                 />
                 <Chip
                   label="Alumni Management"
-                  color="secondary"
-                  sx={{ color: "white", textDecoration: "bold" }}
+                  sx={{ backgroundColor: "#8e44ad", color: "white", fontWeight: "bold" }}
                 />
                 <Chip
                   label="Scholorship Management"
-                  sx={{ background: "#e1bee7", color: "white", textDecoration: "bold" }}
+                  sx={{ background: "#e1bee7", color: "#4a148c", fontWeight: "bold" }}
                 />
                 <Chip
                   label="NAAc Based System"
-                  sx={{ background: "lightblue", color: "white", textDecoration: "bold", textAlign: "center" }}
+                  sx={{ background: "lightblue", color: "#0b2239", fontWeight: "bold", textAlign: "center" }}
                 />
               </Box>
             </Grid>
@@ -732,7 +731,7 @@ const InstituteManagementSoftware = () => {
             {/* Right Image */}
             <Grid item xs={12} md={6} data-aos="fade-left">
               <motion.img
-                src={institutenew} // 👉 Replace with your university illustration/image
+                src={institutenew.src || institutenew} // 👉 Replace with your university illustration/image
                 alt="Institute / University Management"
                 style={{
                   width: "100%",

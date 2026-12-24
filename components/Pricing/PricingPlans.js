@@ -1,4 +1,4 @@
-﻿import React, { useState } from "react";
+import React, { useState } from "react";
 import {
   Container,
   Grid,
@@ -20,7 +20,7 @@ const plansData = {
   monthly: [
     {
       name: "Free",
-      price: "â‚¹0",
+      price: "₹0",
       features: [
         "Income / Expense",
         "Cloud Storing",
@@ -43,8 +43,8 @@ const plansData = {
     {
       name: "Basic",
       title: "For small businesses and influencers.",
-      price: "â‚¹1,000/month",
-      oldPrice: "â‚¹400",
+      price: "₹1,000/month",
+      oldPrice: "₹400",
       features: [
         "Income / Expense",
         "Cloud Storing",
@@ -68,8 +68,8 @@ const plansData = {
     {
       name: "Premium",
       title: "For medium businesses and influencers.",
-      price: "â‚¹2,000/month",
-      oldPrice: "â‚¹500",
+      price: "₹2,000/month",
+      oldPrice: "₹500",
       features: [
         "Cloud Storing",
         "Sub Admin",
@@ -97,8 +97,8 @@ const plansData = {
     {
       name: "Business",
       title: "For large businesses and influencers.",
-      price: "â‚¹10,000/month",
-      oldPrice: "â‚¹1,399",
+      price: "₹10,000/month",
+      oldPrice: "₹1,399",
       features: [
         "Unlimited Entries (Yearly)",
         "Income / Expense",
@@ -124,7 +124,7 @@ const plansData = {
   yearly: [
     {
       name: "Free",
-      price: "â‚¹0",
+      price: "₹0",
       features: [
         "Income / Expense",
         "Cloud Storing",
@@ -147,8 +147,8 @@ const plansData = {
     {
       name: "Basic",
       title: "For small businesses and influencers.",
-      price: "â‚¹5,000/year",
-      oldPrice: "â‚¹1,399",
+      price: "₹5,000/year",
+      oldPrice: "₹1,399",
       features: [
         "Income / Expense",
         "Cloud Storing",
@@ -170,8 +170,8 @@ const plansData = {
     {
       name: "Premium",
       title: "For medium businesses and influencers.",
-      price: "â‚¹10,000/year",
-      oldPrice: "â‚¹1,499",
+      price: "₹10,000/year",
+      oldPrice: "₹1,499",
       features: [
         "Cloud Storing",
         "Sub Admin",
@@ -194,8 +194,8 @@ const plansData = {
     {
       name: "Business",
       title: "For large businesses and influencers.",
-      price: "â‚¹50,000",
-      oldPrice: "â‚¹14,000",
+      price: "₹50,000",
+      oldPrice: "₹14,000",
       features: [
         "10 Online Stores",
         "20 Staff Accounts",
@@ -281,8 +281,8 @@ const PricingPlans = () => {
                 fontWeight: "bold",
                 fontFamily: "Poppins, sans-serif",
                 backgroundColor:
-                  billingCycle === "monthly" ? "#1565c0" : "transparent",
-                color: billingCycle === "Yearly" ? "yellow" : "inherit",
+                  billingCycle === "yearly" ? "#1565c0" : "transparent",
+                color: billingCycle === "yearly" ? "#fff" : "inherit",
                 "&:hover": { backgroundColor: "#1565c0", color: "#fff" },
               }}
             >
@@ -333,7 +333,7 @@ const PricingPlans = () => {
                   fontWeight: "bold",
                   fontFamily: "Poppins, sans-serif",
                   backgroundColor:
-                    selectedPlan === plan.name ? "#e8ba30" : "#e8ba30",
+                    selectedPlan === plan.name ? "#d9a922" : "#e8ba30",
                 }}
                 onClick={() => handlePlanClick(plan.name)}
               >
@@ -412,7 +412,7 @@ const PricingPlans = () => {
                   fontWeight="bold"
                   fontFamily="Poppins, sans-serif"
                 >
-                  Whatâ€™s included:
+                  What’s included:
                 </Typography>
                 {plan.features
                   .slice(
@@ -426,7 +426,7 @@ const PricingPlans = () => {
                       color="textSecondary"
                       fontFamily="Poppins, sans-serif"
                     >
-                      â€¢ {feature}
+                      • {feature}
                     </Typography>
                   ))}
                 <Link

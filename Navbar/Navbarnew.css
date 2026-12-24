@@ -58,7 +58,7 @@ body {
   top: 134%;
   padding: 1rem;
   /* border: 2px solid red; */
-  box-shadow: 80px 80px 80px #f7eae9f9 (0, 0, 0, 8.8);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
   margin-top: 15px;
 }
 
@@ -74,7 +74,7 @@ body {
   margin-top: 12px; /* Adjust the space as needed */
   background-color: white; /* or any bg you want */
   border: none;
-  padding: 10;
+  padding: 10px;
   margin-left: -46%;
 }
 

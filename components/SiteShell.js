@@ -1,29 +1,14 @@
 "use client";
 
-import { useEffect } from "react";
 import { usePathname } from "next/navigation";
-import dynamic from "next/dynamic";
-
-const Navbar = dynamic(() => import("../Navbar/Navbar"), { ssr: false });
-const Footer = dynamic(() => import("./Footer/Footer"), { ssr: false });
-const ScrollToTop = dynamic(() => import("./ScrollToTop"), { ssr: false });
-const ScrollToTopButton = dynamic(() => import("./ScrollToTopButton"), { ssr: false });
+import Navbar from "../Navbar/Navbar";
+import Footer from "./Footer/Footer";
+import ScrollToTop from "./ScrollToTop";
+import ScrollToTopButton from "./ScrollToTopButton";
 
 export default function SiteShell({ children }) {
 	const pathname = usePathname();
 	const hideChrome = pathname === "/login-page";
-
-	useEffect(() => {
-		const handleImageError = (event) => {
-			const image = event.target;
-			if (image instanceof HTMLImageElement && !image.src.endsWith("/images/bot.png")) {
-				image.src = "/images/bot.png";
-			}
-		};
-
-		document.addEventListener("error", handleImageError, true);
-		return () => document.removeEventListener("error", handleImageError, true);
-	}, []);
 
 	return (
 		<>

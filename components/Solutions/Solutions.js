@@ -14,7 +14,7 @@ import mahastudy from "../images/mahastudynew.png";
 // import shipment from "../images/shipment.png";
 import styles from "./Solutions.module.css";
 
-const servicesData = [
+export const servicesData = [
   {
     title: "Software Developement",
     image:
@@ -335,11 +335,10 @@ const Solutions = () => {
                   alt={service.title}
                   height="350"
                   image={service.image.src || service.image}
-                  className={service.card}
                 />
 
                 <CardContent
-                  className={styles.CardContent}
+                  className={styles.cardContent}
                   sx={{
                     display: "flex",
                     flexDirection: "column",

@@ -16,7 +16,13 @@ import numToWords from "num-to-words";
 const PlanInfo = () => {
   const navigate = useNavigate();
   const { state } = useLocation();
-  const { plan, section } = state;
+  const plan = state?.plan || {
+    name: "Basic",
+    price: 6999,
+    originalPrice: 9999,
+    features: [],
+  };
+  const section = state?.section || "Institute / Academy";
 
   const [years, setYears] = useState(1);
   const [range, setRange] = useState("200"); // Default value for student/employee range
@@ -53,7 +59,7 @@ const PlanInfo = () => {
           basePrice = 1; // Default for unknown plans
       }
     } else if (section === "School / College") {
-     
+      basePrice = plan.price || 1;
     } else {
       basePrice = 1; // Default for other sections
     }
@@ -164,16 +170,16 @@ const PlanInfo = () => {
             <ul>
               {plan.originalPrice && (
                 <li className="original-price">
-                  Original Price: <s>â‚¹{plan.originalPrice}</s>
+                  Original Price: <s>₹{plan.originalPrice}</s>
                 </li>
               )}
               {/* {plan.price && (
                 <li>
-                  Current Price: <strong>â‚¹{plan.price}</strong>
+                  Current Price: <strong>₹{plan.price}</strong>
                 </li>
               )} */}
               <li>
-                Base Price: <strong>â‚¹{basePrice.toFixed(2)} / Month</strong>
+                Base Price: <strong>₹{basePrice.toFixed(2)} / Month</strong>
               </li>
               <li>
                 Total Year(s)<strong>{years} Year(s)</strong>{" "}
@@ -195,7 +201,7 @@ const PlanInfo = () => {
                     backgroundColor: "#f2f2f2",
                   }}
                 >
-                  <h3>Optional Add-Ons (â‚¹500 each)</h3>
+                  <h3>Optional Add-Ons (₹500 each)</h3>
                   <div className="add-ons-grid">
                     {["Ebook", "Payroll", "Shipment", "Project Management"].map(
                       (addOn, index) => (
@@ -217,14 +223,14 @@ const PlanInfo = () => {
               </div>
 
               <li>
-                Add-Ons Total: <strong>â‚¹{addOnsTotal.toFixed(2)}</strong>
+                Add-Ons Total: <strong>₹{addOnsTotal.toFixed(2)}</strong>
               </li>
               <li>
                 Total Price (Excluding GST):
-                <strong> â‚¹{yearlyPrice.toFixed(2)}</strong>
+                <strong> ₹{yearlyPrice.toFixed(2)}</strong>
               </li>
               <li>
-                GST (18%):<strong> â‚¹{gstAmount.toFixed(2)}</strong>
+                GST (18%):<strong> ₹{gstAmount.toFixed(2)}</strong>
               </li>
 
               <Divider
@@ -232,7 +238,7 @@ const PlanInfo = () => {
               />
               <li>
                 Total Payable Amount (Including GST):{" "}
-                <strong>â‚¹{total.toFixed(2)}</strong>
+                <strong>₹{total.toFixed(2)}</strong>
               </li>
               <li>
                 Total in Words: <strong>{numToWords(total)} rupees only</strong>

@@ -56,9 +56,9 @@ const Payments = () => {
               {feature.icon}
             </Avatar>
             <Box sx={{ ml: 2 }}>
-              <Typography fontWeight="bold" fontFamily="popins sans-serif">{feature.title}</Typography>
+              <Typography fontWeight="bold" fontFamily="Poppins, sans-serif">{feature.title}</Typography>
               {feature.description && (
-                <Typography variant="body2" color="textSecondary" fontFamily="popins sans-serif">
+                <Typography variant="body2" color="textSecondary" fontFamily="Poppins, sans-serif">
                   {feature.description}
                 </Typography>
               )}

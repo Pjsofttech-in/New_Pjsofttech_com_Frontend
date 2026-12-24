@@ -96,7 +96,7 @@ const OnlineAdmissionSystem = () => {
           <div className="col div1 pt-5">
             <h1 className={styles.h1} style={{ width: '900px', height: '200px' }}>
               <div className="h1-content fw-bold fs-3">
-                <span className={styles.span}>O</span>nline dmission &< br />
+                <span className={styles.span}>O</span>nline Admission &amp;< br />
                 <span className={styles.span}>E</span>nrollment<br />
                 <span className={styles.span}>M</span>anagement<br />
               </div>

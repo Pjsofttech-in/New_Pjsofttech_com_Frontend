@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
 import styles from "./Module.module.css";
 import { FaArrowRight } from "react-icons/fa"; 
@@ -13,7 +14,7 @@ const modules = [
     { title: "Lead Management System", icon: "lead", link: "/enquiry-management-software", category: "Modules" },
     { title: "Inventory Management System", icon: "inventory", link: "/income-expenses-management-system", category: "Modules" },
     { title: "Employee Management System", icon: "employee", link: "/employee-management-system", category: "Modules" },
-    { title: "StudyPoint Management System", icon: "studypiont", link: "/study-point-management-system", category: "Modules" },
+    { title: "StudyPoint Management System", icon: "studypoint", link: "/study-point-management-system", category: "Modules" },
     { title: "Student Management System", icon: "student", link: "/student-information-system", category: "Modules" },
     { title: "HR Management System", icon: "hr", link: "/hr-management-system", category: "Modules" },
     { title: "Shipment Management System", icon: "shipment", link: "/Shippment-management-software", category: "Modules" },
@@ -66,7 +67,7 @@ const modules = [
     { title: "Sales Super Manager App", icon: "sales", link: "", category: "Android App" },
     { title: "Sales Manager App", icon: "manager", link: "", category: "Android App" },
     { title: "Sales Excutive App", icon: "sales", link: "", category: "Android App" },
-    { title: "Visitor Management App", icon: "admin", link: "", category: "Android Ap/p" },
+    { title: "Visitor Management App", icon: "admin", link: "", category: "Android App" },
 
 
 //IOS APP
@@ -288,6 +289,7 @@ const Icon = ({ name }) => {
 
 
 const Modules = () => {
+    const router = useRouter();
     const [filter, setFilter] = useState("Modules");
     const filteredModules = modules.filter((m) => filter === "All" || m.category === filter);
     const [copiedMap, setCopiedMap] = useState({});
@@ -366,7 +368,14 @@ const Modules = () => {
                             <div className={styles.middleTitle}>{m.title}</div>
                             <div
                                 className={styles.rightIcon}
-                                onClick={() => window.open(m.link || "#", "_blank")}
+                                onClick={() => {
+                                    if (!m.link || m.link === "#") return;
+                                    if (m.link.startsWith("http")) {
+                                        window.open(m.link, "_blank", "noopener,noreferrer");
+                                    } else {
+                                        router.push(m.link);
+                                    }
+                                }}
                             >
                                 <FaArrowRight />
                             </div>

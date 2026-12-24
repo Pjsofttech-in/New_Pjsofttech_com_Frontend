@@ -1,6 +1,6 @@
 import image from "../images/yashoda.png"
 import mahastudy from "../images/mahastudynew.png"
-import shipment from "../images/shipment.png" 
+import shipment from "../images/shipment-gif.gif" 
 
 export const appdevelopementPosts = [
     {

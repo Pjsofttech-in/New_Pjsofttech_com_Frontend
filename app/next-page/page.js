@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/CreateAccountPlans/CreateAccountForm"), { ssr: false });
+import Page from "../../components/CreateAccountPlans/CreateAccountForm";
 export default function NextPage() { return <Page />; }

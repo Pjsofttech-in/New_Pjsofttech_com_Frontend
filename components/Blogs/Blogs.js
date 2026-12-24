@@ -108,7 +108,7 @@ export default function Blogs() {
                 {/* --- Blog Image --- */}
                 <CardMedia
                   component="img"
-                  image={post.uploadImage || "/placeholder.jpg"}
+                  image={post.uploadImage || "/logoPj.png"}
                   alt={post.title}
                   sx={{
                     width: "100%",

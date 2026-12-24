@@ -240,7 +240,7 @@ export default function BlogContent() {
                     </Stack>
 
                     <Typography variant="body2" color="text.secondary">
-                      â€¢
+                      •
                     </Typography>
 
                     {/* Author Info */}
@@ -250,8 +250,8 @@ export default function BlogContent() {
                       </Avatar>
 
                       <Typography variant="body2" color="text.secondary">
-                        {post.author || "PJSoftTech"} â€¢{" "}
-                        {new Date(post.date || Date.now()).toLocaleDateString()} â€¢{" "}
+                        {post.author || "PJSoftTech"} •{" "}
+                        {new Date(post.date || Date.now()).toLocaleDateString()} •{" "}
                         {readingTime(post.content)}
                       </Typography>
                     </Stack>
@@ -327,7 +327,7 @@ export default function BlogContent() {
               {post.tags && Array.isArray(post.tags) && (
                 <Stack direction="row" spacing={1} sx={{ mt: 3, flexWrap: "wrap" }}>
                   {post.tags.map((t, i) => (
-                    <Chip key={i} labtel={t} size="small" />
+                    <Chip key={i} label={t} size="small" />
                   ))}
                 </Stack>
               )}

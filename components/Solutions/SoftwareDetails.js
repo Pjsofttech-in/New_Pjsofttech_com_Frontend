@@ -383,10 +383,11 @@
 
 // export default SoftwareDetails;
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import { useLocation, useParams } from "../../router-compat";
 import { Box, Typography, Paper, Tooltip } from "@mui/material";
 import { School, Book, AccountTree } from "@mui/icons-material";
+import { servicesData } from "./Solutions";
 // Assuming your service.detailedData has: { id, title, icon, content, ... }
 
 const getIcon = (title) => {
@@ -403,9 +404,12 @@ const getIcon = (title) => {
 };
 
 const SoftwareDetails = () => {
-  const { link } = useParams();
+  const { title } = useParams();
   const location = useLocation();
-  const service = location.state?.service;
+  const decodedTitle = title ? decodeURIComponent(title) : "";
+  const service =
+    location.state?.service ||
+    servicesData.find((item) => item.title === decodedTitle);
 
   const [isCollapsed, setIsCollapsed] = useState(true);
   const [hoveredItem, setHoveredItem] = useState(null);
@@ -413,13 +417,6 @@ const SoftwareDetails = () => {
   const [selectedComponent, setSelectedComponent] = useState(
     service?.detailedData?.[0] || null
   );
-
-  useEffect(() => {
-    // Ensure the first item is selected when the page loads
-    if (service?.detailedData?.length > 0) {
-      setSelectedComponent(service.detailedData[0]);
-    }
-  }, [service]);
 
   if (!service) {
     return <Typography variant="h5">Service details not found!</Typography>;
@@ -451,7 +448,7 @@ const SoftwareDetails = () => {
         // onMouseLeave={() => setIsCollapsed(true)}
       >
         {service.detailedData.map((item) => (
-          <Tooltip key={item.id} title={item.label} placement="right">
+          <Tooltip key={item.id || item.title} title={item.label || item.title} placement="right">
             <Typography
               variant="h6"
               sx={{
@@ -460,19 +457,19 @@ const SoftwareDetails = () => {
                 gap: "0px",
                 cursor: "pointer",
                 padding: "10px",
-                color: selectedComponent?.id === item.id ? "black" : "white",
+                color: selectedComponent?.title === item.title ? "black" : "white",
                 fontWeight:
-                  selectedComponent?.id === item.id ? "bold" : "normal",
+                  selectedComponent?.title === item.title ? "bold" : "normal",
                 borderRadius: "50px",
                 backgroundColor:
-                  selectedComponent?.id === item.id ? "white" : "normal",
+                  selectedComponent?.title === item.title ? "white" : "transparent",
                 fontSize: "13px",
                 transition: "all 0.3s ease",
                 whiteSpace: "nowrap",
                 marginBottom: "10px",
                 boxShadow:
-                  selectedComponent?.id === item.id
-                    ? "0px- 4px 10px rgb(0, 0, 0, 0.2)"
+                  selectedComponent?.title === item.title
+                    ? "0px 4px 10px rgba(0, 0, 0, 0.2)"
                     : "none",
               }}
               onClick={() => setSelectedComponent(item)}
@@ -563,7 +560,7 @@ const SoftwareDetails = () => {
                 }}
               >
                 <img
-                  src={selectedComponent.image}
+                  src={selectedComponent.image?.src || selectedComponent.image}
                   alt={selectedComponent.title}
                   style={{
                     width: "100%",

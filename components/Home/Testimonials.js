@@ -39,7 +39,7 @@ const Testimonials = () => {
                 sx={{ width: '100%', height: 180, objectFit: 'contain' }}
               />
               <CardContent>
-                <Typography variant="h6 font-pop fw-bold fs-6 text-center p-2" component="div" gutterBottom>
+                <Typography variant="h6" className="font-pop fw-bold fs-6 text-center p-2" component="div" gutterBottom>
                   {testimonial.name}
                 </Typography>
                 <Typography variant="body2" color="textSecondary">

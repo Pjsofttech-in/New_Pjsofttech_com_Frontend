@@ -22,7 +22,7 @@ const HeroSection = () => {
           <Typography
             variant="h4"
             fontWeight="bold"
-            fontFamily="popins sans-serif"
+            fontFamily="Poppins, sans-serif"
           >
             <LocalMallIcon
               style={{
@@ -38,14 +38,14 @@ const HeroSection = () => {
         <Typography
           variant="h4"
           fontWeight="bold"
-          fontFamily="popins sans-serif"
+          fontFamily="Poppins, sans-serif"
           gutterBottom
         >
           Chase your dreams. <br /> Start your online store.
         </Typography>
         <Typography
           variant="body1"
-          sx={{ color: "#333", mb: 3, fontFamily: "popins sans-serif" }}
+          sx={{ color: "#333", mb: 3, fontFamily: "Poppins, sans-serif" }}
         >
           Take your business online with Pjsofttech. Get your free online store
           in 30 seconds.
@@ -57,7 +57,7 @@ const HeroSection = () => {
             color: "#fff",
             padding: "10px 20px",
             fontWeight: "bold",
-            fontFamily: "popins sans-serif",
+            fontFamily: "Poppins, sans-serif",
             "&:hover": { backgroundColor: "#333" },
           }}
         >

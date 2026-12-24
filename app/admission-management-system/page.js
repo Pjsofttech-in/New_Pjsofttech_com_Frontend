@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/Services/AdmissionManagementSystem"), { ssr: false });
+import Page from "../../components/Services/AdmissionManagementSystem";
 export default function AdmissionManagementSystemPage() { return <Page />; }

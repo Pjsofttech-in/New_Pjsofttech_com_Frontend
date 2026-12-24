@@ -1,3 +1,4 @@
+import { useRouter } from "next/navigation";
 import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -6,6 +7,7 @@ import pjimg4 from "../images/crm banner images.jpg"
 import logo from "../images/logoPj.png";
 
 const Slideshow = () => {
+  const router = useRouter();
   const settings = {
     dots: false,
     infinite: true,
@@ -21,7 +23,7 @@ const Slideshow = () => {
   };
 
   const handleButtonClick = (url) => {
-    window.location.href = url;
+    router.push(url);
   };
 
   const slides = [

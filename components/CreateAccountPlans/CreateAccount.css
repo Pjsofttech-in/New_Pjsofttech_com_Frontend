@@ -24,10 +24,9 @@ background-color: #0c1c45;
   overflow-x: hidden;
 }
 
-h2 {
+.create-account h2 {
   font-size: 24px;
-  
-  margin-top: 20px; 
+  margin-top: 20px;
   color: white;
 }
 

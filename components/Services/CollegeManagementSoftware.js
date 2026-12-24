@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import {
@@ -1067,6 +1068,7 @@ const faqData = [
 
 
 const CollegeManagementSoftware = () => {
+  const router = useRouter();
   const [selectedGroup, setSelectedGroup] = useState("Dashboard");
 
   useEffect(() => {
@@ -1130,8 +1132,8 @@ const CollegeManagementSoftware = () => {
 
                   {/* Download Brochure */}
                   <a
-                    href="/brochure software.pdf"
-                    download
+                    href="/PJSOFTTECH_Brochure.pdf"
+                    download="PJSOFTTECH_Brochure.pdf"
                     style={{ textDecoration: "none" }}
                   >
                     <Button
@@ -1157,9 +1159,7 @@ const CollegeManagementSoftware = () => {
                   {/* Get Free Account */}
                   <Button
                     variant="outlined"
-                    onClick={() =>
-                      window.open("https://www.pjsofttech.com/contact-page", "_blank")
-                    }
+                    onClick={() => router.push("/contact-page")}
                     sx={{
                       borderColor: "#F7C948",
                       color: "#7D6608",
@@ -1171,7 +1171,7 @@ const CollegeManagementSoftware = () => {
                       textTransform: "none",
                       "&:hover": {
                         background: "linear-gradient(45deg, #F7C948, #F9E79F)",
-                        color: "#fff",
+                        color: "#3e2f00",
                         boxShadow: "0 6px 18px rgba(247,201,72,0.45)",
                       },
                     }}
@@ -1513,9 +1513,7 @@ const CollegeManagementSoftware = () => {
             >
               <Button
                 variant="contained"
-                onClick={() =>
-                  window.open("https://www.pjsofttech.com", "_blank")
-                }
+                onClick={() => router.push("/")}
                 sx={{
                   backgroundColor: "#fff",
                   color: "#3498DB",
@@ -1535,9 +1533,7 @@ const CollegeManagementSoftware = () => {
 
               <Button
                 variant="outlined"
-                onClick={() =>
-                  window.open("https://www.pjsofttech.com/contact-page", "_blank")
-                }
+                onClick={() => router.push("/contact-page")}
                 sx={{
                   borderColor: "#fff",
                   color: "#fff",
@@ -1974,9 +1970,7 @@ const CollegeManagementSoftware = () => {
                     boxShadow: "0 8px 20px rgba(245,158,11,0.35)",
                   },
                 }}
-                onClick={() =>
-                  window.location.href = "/contact-page"
-                }
+                onClick={() => router.push("/contact-page")}
               >
                 Get Free Demo Account
               </Button>

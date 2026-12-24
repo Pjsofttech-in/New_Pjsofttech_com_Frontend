@@ -1,8 +1,5 @@
 "use client";
-import dynamic from "next/dynamic";
-
-const Page = dynamic(() => import("../../../components/Solutions/PostDetails"), { ssr: false });
-
+import Page from "../../../components/Solutions/PostDetails";
 export default function PostDetailsPage() {
   return <Page />;
 }

@@ -1,7 +1,9 @@
 import React, { useState } from "react";
+import { useRouter } from "next/navigation";
 import styles from "./CareerPost.module.css";
 
 const JobsPage = () => {
+  const router = useRouter();
   const [showPopup, setShowPopup] = useState(false);
   const [selectedJob, setSelectedJob] = useState(null);
 
@@ -259,9 +261,7 @@ const JobsPage = () => {
               </button>
               <button
                 className={styles.btnOutline}
-                onClick={() => {
-                  window.location.href = "/contact-us";
-                }}
+                onClick={() => router.push("/contact-us")}
               >
                 Learn More
               </button>

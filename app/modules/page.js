@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/Modules/Modules"), { ssr: false });
+import Page from "../../components/Modules/Modules";
 export default function ModulesPage() { return <Page />; }

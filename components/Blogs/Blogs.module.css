@@ -109,7 +109,7 @@
   flex-direction: column;
   justify-content: space-between;
   transition: transform 0.2s ease-in-out;
-  height: 300;
+  height: 300px;
 }
 
 .facilityCard:hover {

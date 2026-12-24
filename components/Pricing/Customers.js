@@ -49,10 +49,10 @@ const Customers = () => {
   return (
     <Box sx={{ backgroundColor: "#FFFAF0", textAlign: "center", py: 6, px: 2 }}>
       <FormatQuoteIcon sx={{ fontSize: 60, color: "black" }} />
-      <Typography variant="h5" fontWeight="bold" fontFamily="popins sans-serif" sx={{ mt: 1}}>
+      <Typography variant="h5" fontWeight="bold" fontFamily="Poppins, sans-serif" sx={{ mt: 1}}>
         Hear from our satisfied Client's
       </Typography>
-      <Typography variant="body1" color="textSecondary" fontFamily="popins sans-serif" sx={{ mt: 1, mb: 4 }}>
+      <Typography variant="body1" color="textSecondary" fontFamily="Poppins, sans-serif" sx={{ mt: 1, mb: 4 }}>
         From beginners to enterprise brands, everyone loves Pjsofttech!
       </Typography>
 

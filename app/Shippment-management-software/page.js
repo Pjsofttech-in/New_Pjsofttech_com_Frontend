@@ -1,4 +1,3 @@
 "use client";
-import dynamic from "next/dynamic";
-const Page = dynamic(() => import("../../components/Services/ShippmentManagementSystem"), { ssr: false });
+import Page from "../../components/Services/ShippmentManagementSystem";
 export default function ShippmentManagementSoftwarePage() { return <Page />; }

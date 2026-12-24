@@ -1912,6 +1912,7 @@
 
 
 import React, { useEffect, useState, useRef } from "react";
+import { useRouter } from "next/navigation";
 import AOS from "aos";
 import "swiper/css";
 import "swiper/css/navigation";
@@ -3558,6 +3559,7 @@ const featureSection = {
 };
 
 const SchoolManagementSystem = () => {
+    const router = useRouter();
     const [selectedGroup, setSelectedGroup] = useState("Dashboard");
     const [activeTab, setActiveTab] = useState("ERP");
     const tabs = ["CRM", "ERP", "LMS", "COMMUNICATION"];
@@ -3615,8 +3617,8 @@ const SchoolManagementSystem = () => {
                             {/* Chips */}
                             <Box sx={{ display: "flex", gap: 2, flexWrap: "wrap", mb: 3 }}>
                                 <Chip label="Centralized Data" color="primary" sx={{ color: "white", fontWeight: "bold" }} />
-                                <Chip label="Parent Portal" color="secondary" sx={{ color: "white", fontWeight: "bold" }} />
-                                <Chip label="24x7 Support" sx={{ background: "#e1bee7", color: "white", fontWeight: "bold" }} />
+                                <Chip label="Parent Portal" sx={{ backgroundColor: "#8e44ad", color: "white", fontWeight: "bold" }} />
+                                <Chip label="24x7 Support" sx={{ background: "#e1bee7", color: "#4a148c", fontWeight: "bold" }} />
                             </Box>
 
                             {/* BUTTONS */}
@@ -3624,8 +3626,8 @@ const SchoolManagementSystem = () => {
 
                                 {/* Download Brochure */}
                                 <a
-                                    href="/brochure software.pdf"
-                                    download
+                                    href="/PJSOFTTECH_Brochure.pdf"
+                                    download="PJSOFTTECH_Brochure.pdf"
                                     style={{ textDecoration: "none" }}
                                 >
                                     <Button
@@ -3651,9 +3653,7 @@ const SchoolManagementSystem = () => {
                                 {/* Get Free Account */}
                                 <Button
                                     variant="outlined"
-                                    onClick={() =>
-                                        window.open("https://www.pjsofttech.com/contact-page", "_blank")
-                                    }
+                                    onClick={() => router.push("/contact-page")}
                                     sx={{
                                         borderColor: "#F7C948",
                                         color: "#7D6608",
@@ -3665,7 +3665,7 @@ const SchoolManagementSystem = () => {
                                         textTransform: "none",
                                         "&:hover": {
                                             background: "linear-gradient(45deg, #F7C948, #F9E79F)",
-                                            color: "#fff",
+                                            color: "#3e2f00",
                                             boxShadow: "0 6px 18px rgba(247,201,72,0.45)",
                                         },
                                     }}
@@ -4065,9 +4065,7 @@ const SchoolManagementSystem = () => {
                     >
                         <Button
                             variant="contained"
-                            onClick={() =>
-                                window.open("https://www.pjsofttech.com", "_blank")
-                            }
+                            onClick={() => router.push("/")}
                             sx={{
                                 backgroundColor: "#fff",
                                 color: "#3498DB",
@@ -4087,9 +4085,7 @@ const SchoolManagementSystem = () => {
 
                         <Button
                             variant="outlined"
-                            onClick={() =>
-                                window.open("https://www.pjsofttech.com/contact-page", "_blank")
-                            }
+                            onClick={() => router.push("/contact-page")}
                             sx={{
                                 borderColor: "#fff",
                                 color: "#fff",
@@ -4523,9 +4519,7 @@ const SchoolManagementSystem = () => {
                                     boxShadow: "0 8px 20px rgba(245,158,11,0.35)",
                                 },
                             }}
-                            onClick={() =>
-                                window.location.href = "/contact-page"
-                            }
+                            onClick={() => router.push("/contact-page")}
                         >
                             Get Free Demo Account
                         </Button>
