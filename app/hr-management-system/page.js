@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Streamline recruitment, onboarding, attendance, leave management, payroll, and appraisals with PJSoftTech HR Management System.',
   alternates: {
     canonical: '/hr-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/hr-management-system',
+      en: 'https://www.pjsofttech.com/hr-management-system',
+      "x-default": 'https://www.pjsofttech.com/hr-management-system',
+    },
   },
   openGraph: {
     type: "website",

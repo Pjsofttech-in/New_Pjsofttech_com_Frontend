@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Conduct secure online exams, MCQ tests, instant grading, proctoring, and result analytics for schools and coaching centers.',
   alternates: {
     canonical: '/online-examination-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/online-examination-system',
+      en: 'https://www.pjsofttech.com/online-examination-system',
+      "x-default": 'https://www.pjsofttech.com/online-examination-system',
+    },
   },
   openGraph: {
     type: "website",

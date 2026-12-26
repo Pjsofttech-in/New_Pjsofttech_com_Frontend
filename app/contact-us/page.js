@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Schedule a free live demo or request custom ERP and CRM software pricing from the PJSoftTech team in Pune.',
   alternates: {
     canonical: '/contact-us',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/contact-us',
+      en: 'https://www.pjsofttech.com/contact-us',
+      "x-default": 'https://www.pjsofttech.com/contact-us',
+    },
   },
   openGraph: {
     type: "website",

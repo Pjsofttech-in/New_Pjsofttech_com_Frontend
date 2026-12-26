@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Automate monthly salary calculation, attendance sync, deductions, payslips, and compliance with PJSoftTech Payroll Software.',
   alternates: {
     canonical: '/payroll-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/payroll-management-system',
+      en: 'https://www.pjsofttech.com/payroll-management-system',
+      "x-default": 'https://www.pjsofttech.com/payroll-management-system',
+    },
   },
   openGraph: {
     type: "website",

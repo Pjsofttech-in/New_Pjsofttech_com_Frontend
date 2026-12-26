@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Launch and manage online stores, product catalogs, orders, payments, shipping, and inventory with PJSoftTech Ecommerce Management System.',
   alternates: {
     canonical: '/ecommerce-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/ecommerce-management-system',
+      en: 'https://www.pjsofttech.com/ecommerce-management-system',
+      "x-default": 'https://www.pjsofttech.com/ecommerce-management-system',
+    },
   },
   openGraph: {
     type: "website",

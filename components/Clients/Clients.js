@@ -115,7 +115,7 @@ export default function Clients() {
   return (
     <section className={styles.wrap}>
       <div className={styles.inner}>
-        <h3 className={styles.kicker}>PJSOFTTECH Valuable Clients</h3>
+        <h1 className={styles.kicker}>PJSOFTTECH Valuable Clients</h1>
         <div className={styles.divider} aria-hidden />
         <p className={styles.lead}>
           We are proud to share some of the clients and institutions we have had the pleasure of partnering with across the education, government and private sectors. At PJSOFTTECH we focus on long‑term relationships built on trust, transparency and measurable results. Our team delivers tailored ERP, CRM, payroll and mobile solutions designed to the unique workflows of schools, colleges, universities and organisations — improving operational efficiency, reporting clarity and stakeholder engagement. We work closely with our clients to understand their challenges and co‑create solutions that drive digital transformation, compliance and better outcomes. Below is a selection of organisations that trust PJSOFTTECH — we continue to add many more as we grow together.

@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Explore affordable monthly and yearly pricing plans for schools, coaching institutes, bookstores, and businesses.',
   alternates: {
     canonical: '/pricing',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/pricing',
+      en: 'https://www.pjsofttech.com/pricing',
+      "x-default": 'https://www.pjsofttech.com/pricing',
+    },
   },
   openGraph: {
     type: "website",

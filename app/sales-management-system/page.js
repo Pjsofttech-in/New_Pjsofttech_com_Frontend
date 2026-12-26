@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Track leads, quotations, sales targets, team performance, and revenue pipelines with PJSoftTech Sales Management System.',
   alternates: {
     canonical: '/sales-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/sales-management-system',
+      en: 'https://www.pjsofttech.com/sales-management-system',
+      "x-default": 'https://www.pjsofttech.com/sales-management-system',
+    },
   },
   openGraph: {
     type: "website",

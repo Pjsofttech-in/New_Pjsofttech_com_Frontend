@@ -1,8 +1,8 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
-  --bs-font-sans-serif: "Poppins", sans-serif;
-  --bs-body-font-family: "Poppins", sans-serif;
+  --bs-font-sans-serif: var(--font-poppins), "Poppins", sans-serif;
+  --bs-body-font-family: var(--font-poppins), "Poppins", sans-serif;
 }
 
 html {
@@ -15,13 +15,18 @@ body {
   overflow-x: hidden;
 }
 
+main {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
   min-height: 100%;
   display: flex;
   flex-direction: column;
   color: var(--foreground);
   background: var(--background);
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-poppins), "Poppins", sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

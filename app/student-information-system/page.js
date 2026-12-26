@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Maintain complete student profiles, academic records, attendance, discipline logs, and certificates in one Student ERP.',
   alternates: {
     canonical: '/student-information-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/student-information-system',
+      en: 'https://www.pjsofttech.com/student-information-system',
+      "x-default": 'https://www.pjsofttech.com/student-information-system',
+    },
   },
   openGraph: {
     type: "website",

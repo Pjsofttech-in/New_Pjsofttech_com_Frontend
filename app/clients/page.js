@@ -7,6 +7,11 @@ export const metadata = {
   description: 'See schools, colleges, coaching academies, universities, and businesses across India using PJSoftTech ERP and CRM software.',
   alternates: {
     canonical: '/clients',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/clients',
+      en: 'https://www.pjsofttech.com/clients',
+      "x-default": 'https://www.pjsofttech.com/clients',
+    },
   },
   openGraph: {
     type: "website",

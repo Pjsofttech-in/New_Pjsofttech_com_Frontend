@@ -95,12 +95,12 @@ const OnlineAdmissionSystem = () => {
             />
           </div>
           <div className="col div1 pt-5">
-            <h1 className={styles.h1} style={{ width: '900px', height: '200px' }}>
-              <div className="h1-content fw-bold fs-3">
+            <h1 className={styles.h1} style={{ maxWidth: '900px', width: '100%', minHeight: '200px' }}>
+              <span className="h1-content fw-bold fs-3" style={{ display: 'block' }}>
                 <span className={styles.span}>O</span>nline Admission &amp;< br />
                 <span className={styles.span}>E</span>nrollment<br />
                 <span className={styles.span}>M</span>anagement<br />
-              </div>
+              </span>
             </h1>
             <p className={styles.top_text}>
               Simplified Admission Process: Manages the entire admission lifecycle, from inquiries to enrollment, on a single platform. Online Application Handling: Allows students to apply online, reducing paperwork and streamlining data collection.Real-Time Inquiry Tracking: Tracks and manages inquiries efficiently, ensuring no leads are missed.
@@ -179,10 +179,10 @@ const OnlineAdmissionSystem = () => {
             transition={{ duration: 0.7, ease: "easeOut" }}
             viewport={{ once: true, amount: 0.3 }}
           >
-            <h1 className={styles.heading}>
+            <h2 className={styles.heading}>
               Benefits of{" "}
               <span className={styles.highlight}>Online Admission Software</span>
-            </h1>
+            </h2>
             <p className={styles.subheading}>With PJSOFTTECH, you get:</p>
 
             <ul className={styles.benefitList}>
@@ -238,7 +238,7 @@ const OnlineAdmissionSystem = () => {
                 The Online Admission System revolutionizes every facet of the institution's admission process through a robust software infrastructure. It efficiently oversees a comprehensive student database, eligibility criteria, merit lists, fee structures, and institutional announcements. Furthermore, it ensures secure access control, granting authorities tailored access based on their roles and responsibilities within the organization. <br /> <br /> With seamless automation, the software streamlines institutional operations, eliminating the need for manual intervention. By transitioning all activities online, the admission management system significantly reduces paperwork. It effortlessly generates merit lists and allocates colleges to students based on their academic achievements and preferences. <br /> <br /> Conducting the entire admission process virtually, the system empowers students to monitor their application status through a dedicated online portal. Additionally, it fosters integration with various systems and devices, ensuring a seamless workflow and reducing human intervention to a minimum.
               </div>
               <div className="col">
-                <h1 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Automating</span> the Admission Workflow</h1>
+                <h2 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Automating</span> the Admission Workflow</h2>
                 <img className={styles.Img1} data-aos="flip-left" src="https://www.paatham.in/assets/images/img/adm.png" alt="img"></img>
               </div>
             </div>
@@ -249,7 +249,7 @@ const OnlineAdmissionSystem = () => {
         <div className={styles.div4}>
           <div className="row">
             <div className="col">
-              <h1 className=" pb-2 text-center fw-bold"><span className={styles.span}> Online</span> Application Filling</h1>
+              <h2 className=" pb-2 text-center fw-bold"><span className={styles.span}> Online</span> Application Filling</h2>
               <img className={styles.Img1} data-aos="flip-left" src="https://www.edusys.co/images/online-admission-software.png" alt="img"></img>
             </div>
             <div className="col sub">
@@ -265,7 +265,7 @@ const OnlineAdmissionSystem = () => {
               The online admission software continually generates extensive data for admissions, encompassing applications, fee transactions, student inquiries, and more. This data is securely stored on a centralized cloud platform, ensuring safe processing and accessibility for future utilization. Utilizing the admission management system, the software dynamically produces tailored reports based on user preferences. <br /> <br /> These reports can be customized to cover specific timeframes, including daily, monthly, or periodic intervals. Additionally, the software generates reports in various formats, including Doc, PDF, and Word, catering to diverse institutional needs such as accreditation requirements. <br /> <br /> Furthermore, the generated reports prioritize readability and accuracy, eliminating any potential for data redundancy or gaps. This streamlined approach minimizes the need for file merging and simplifies data processing, enhancing overall operational efficiency.
             </div>
             <div className="col">
-              <h1 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Report</span> Generation</h1>
+              <h2 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Report</span> Generation</h2>
               <img className={styles.Img1} data-aos="flip-left" src="https://educloud.app/lms/src/admission-workflow/Investment%20data-pana.png" alt="img"></img>
             </div>
           </div>
@@ -275,7 +275,7 @@ const OnlineAdmissionSystem = () => {
         <div className={styles.div6}>
           <div className="row div4">
             <div className="col">
-              <h1 className="pt-3 pb-2 text-center fw-bold"><span className={styles.span}> Data</span> Analysis</h1>
+              <h2 className="pt-3 pb-2 text-center fw-bold"><span className={styles.span}> Data</span> Analysis</h2>
               <img className={styles.Img1} data-aos="flip-left" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkFVI6-ooMeBQ4DIiUmXSsE6wQ-K1DphklSg&s" alt="img"></img>
             </div>
             <div className="col sub">

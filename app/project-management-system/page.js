@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Plan projects, assign tasks, track milestones, monitor team productivity, and hit deadlines with PJSoftTech Project Management.',
   alternates: {
     canonical: '/project-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/project-management-system',
+      en: 'https://www.pjsofttech.com/project-management-system',
+      "x-default": 'https://www.pjsofttech.com/project-management-system',
+    },
   },
   openGraph: {
     type: "website",

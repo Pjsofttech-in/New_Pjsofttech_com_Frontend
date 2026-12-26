@@ -81,7 +81,7 @@ export default function Blogs() {
 
   return (
     <Container maxWidth="xl" sx={{ py: 6 }}>
-      <Typography variant="h4" align="center" sx={{ fontWeight: 700, mb: 2, color: "#2f9bff" }}>
+      <Typography variant="h4" component="h1" align="center" sx={{ fontWeight: 700, mb: 2, color: "#2f9bff" }}>
         Latest Blogs
       </Typography>
       <Typography align="center" sx={{ color: "#556", mb: 4, maxWidth: 920, mx: "auto" }}>

@@ -8,6 +8,11 @@ export const metadata = {
     "PJSoftTech provides ERP, CRM, and School, College & Academy Management Software in Pune. Simplify Admissions, Fees, HR, and Data. Book your free demo today.",
   alternates: {
     canonical: "/",
+    languages: {
+      "en-IN": "https://www.pjsofttech.com/",
+      en: "https://www.pjsofttech.com/",
+      "x-default": "https://www.pjsofttech.com/",
+    },
   },
 };
 
@@ -20,6 +25,7 @@ const homeSchema = {
       applicationCategory: "BusinessApplication",
       operatingSystem: "Web, Android, iOS",
       url: "https://www.pjsofttech.com/",
+      screenshot: "https://www.pjsofttech.com/images/hero-banner.webp",
       dateModified: "2026-12-24",
       publisher: {
         "@type": "Organization",
@@ -36,6 +42,7 @@ const homeSchema = {
     {
       "@type": "Product",
       name: "PJSoftTech ERP, CRM & School Management Software",
+      sku: "PJSOFTTECH-ERP-SUITE",
       image: "https://www.pjsofttech.com/og-image.jpg",
       description:
         "Integrated ERP, CRM, HRMS, and School, College, Academy & University Management Software in Pune.",
@@ -113,7 +120,7 @@ export default function HomePage() {
       <link
         rel="preload"
         as="image"
-        href="/images/hero-banner.jpg"
+        href="/images/hero-banner.webp"
         fetchPriority="high"
       />
       <script

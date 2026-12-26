@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Centralize multi-department academics, exams, research, hostels, HR, and finance in PJSoftTech University ERP.',
   alternates: {
     canonical: '/institute-management-software',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/institute-management-software',
+      en: 'https://www.pjsofttech.com/institute-management-software',
+      "x-default": 'https://www.pjsofttech.com/institute-management-software',
+    },
   },
   openGraph: {
     type: "website",

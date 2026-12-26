@@ -125,9 +125,9 @@ const Become = () => {
       <div className="container-fluid pt-5">
         <div className="container partner-section1 pt-5">
           <div className="info pt-5">
-            <h2>
+            <h1>
               Become a Part of <span>Official Channel Partner</span>
-            </h2>
+            </h1>
             <p className="text-white fw-bold">
               Achieve Boundless Growth, Endless Profits, <br />
               and Partnership Opportunities with PJSOFTTECH.
@@ -508,7 +508,6 @@ const Become = () => {
       </section>
 
       {/* cards section 0 ***************************************************************/}
-      <main id="main">
         <section className="head-features pt-5" id="keybenefits">
           <div className="container">
             <div className="row">
@@ -549,7 +548,6 @@ const Become = () => {
             </div>
           </div>
         </section>
-      </main>
 
       {/* Valued Partners Carousel Section 3********************************************************************/}
       <section className="valued-partners" id="partners">

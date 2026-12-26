@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Apply online for PJSoftTech student scholarship programs across Maharashtra schools, classes, and competitive exam categories.',
   alternates: {
     canonical: '/freescholarship',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/freescholarship',
+      en: 'https://www.pjsofttech.com/freescholarship',
+      "x-default": 'https://www.pjsofttech.com/freescholarship',
+    },
   },
   openGraph: {
     type: "website",

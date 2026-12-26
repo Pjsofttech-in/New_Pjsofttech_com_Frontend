@@ -6,6 +6,7 @@ export async function generateMetadata({ params }) {
   const cleanTitle = rawTitle.replace(/-/g, " ").trim();
   const fullTitle = cleanTitle.length <= 44 ? `${cleanTitle} | PJSoftTech` : cleanTitle.slice(0, 59);
   const canonical = `/app-details/${resolved?.title || ""}`;
+  const fullUrl = `https://www.pjsofttech.com${canonical}`;
   return {
     title: {
       absolute: fullTitle,
@@ -13,13 +14,18 @@ export async function generateMetadata({ params }) {
     description: 'Explore PJSoftTech custom mobile and web application case studies built for publishing, education, and logistics.',
     alternates: {
       canonical,
+      languages: {
+        "en-IN": fullUrl,
+        en: fullUrl,
+        "x-default": fullUrl,
+      },
     },
     openGraph: {
       type: "article",
       siteName: "PJSoftTech",
       title: fullTitle,
       description: 'Explore PJSoftTech custom mobile and web application case studies built for publishing, education, and logistics.',
-      url: `https://www.pjsofttech.com${canonical}`,
+      url: fullUrl,
       images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: fullTitle }],
     },
     twitter: {

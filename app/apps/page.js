@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Explore PJSoftTech Android and iOS apps for students, teachers, parents, employees, and administrators to manage daily ERP workflows on mobile.',
   alternates: {
     canonical: '/apps',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/apps',
+      en: 'https://www.pjsofttech.com/apps',
+      "x-default": 'https://www.pjsofttech.com/apps',
+    },
   },
   openGraph: {
     type: "website",

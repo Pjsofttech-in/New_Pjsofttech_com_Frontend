@@ -102,9 +102,9 @@ const PlanInfo = () => {
       <div className="plan-content-wide">
         {/* Left Side: Features */}
         <div className="features-container">
-          <h2>
+          <h1>
             {section} Plan ({plan.name})
-          </h2>
+          </h1>
           <div className="features-grid">
             {plan.features.map((feature, index) => (
               <div key={index} className="feature-item">

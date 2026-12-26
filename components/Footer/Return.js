@@ -6,7 +6,7 @@ import "./Data.css";
 function Return() {
   return (
     <div style={{ padding: "20px", fontFamily: '"Poppins", sans-serif', lineHeight: "1.6" }}>
-      <h3>Return Policy</h3>
+      <h1>Return Policy</h1>
       <p>
         At PJSofttech Pvt. Ltd., we aim to provide high-quality software solutions. However, if you are not satisfied with your purchase, we offer the following refund policy.
       </p>

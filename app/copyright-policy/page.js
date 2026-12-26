@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Read the official copyright and intellectual property policy for PJSoftTech software products, website content, and trademarks.',
   alternates: {
     canonical: '/copyright-policy',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/copyright-policy',
+      en: 'https://www.pjsofttech.com/copyright-policy',
+      "x-default": 'https://www.pjsofttech.com/copyright-policy',
+    },
   },
   openGraph: {
     type: "website",

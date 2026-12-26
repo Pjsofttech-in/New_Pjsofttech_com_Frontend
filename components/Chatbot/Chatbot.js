@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from "react";
 import styles from "./Chatbot.module.css";
 
 const API_URL = "https://pjsofttech.com/chatbot/api/message";
-const LOGO_SRC = "/images/pj-chatbot-logo.png";
+const LOGO_SRC = "/images/pj-chatbot-logo.webp";
 
 const MAIN_MENU_OPTIONS = [
   "Software Solutions",
@@ -203,7 +203,14 @@ export default function ChatbotWidget() {
           onClick={() => setOpen(true)}
           aria-label="Open PJSoftTech AI Assistant"
         >
-          <img src={LOGO_SRC} alt="Chatbot" />
+          <img
+            src={LOGO_SRC}
+            alt="PJSoftTech AI Assistant"
+            width={60}
+            height={60}
+            loading="lazy"
+            decoding="async"
+          />
         </button>
       )}
 
@@ -211,7 +218,14 @@ export default function ChatbotWidget() {
         <div id="chatbot" className={styles.chatbot}>
           <div className={styles.header}>
             <div className={styles.headerLogo}>
-              <img width={30} height={30} src={LOGO_SRC} alt="Chatbot" />
+              <img
+                width={30}
+                height={30}
+                loading="lazy"
+                decoding="async"
+                src={LOGO_SRC}
+                alt="PJSoftTech AI Assistant"
+              />
               <span>PJSoftTech AI Assistant</span>
             </div>
             <button

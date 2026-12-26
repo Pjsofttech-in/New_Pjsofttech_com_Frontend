@@ -94,12 +94,12 @@ const HigherEducationSystem = () => {
         />
     </div>
     <div className="col div1">
-        <h1 className={styles.h1} style={{width:'900px',height:'140px'}}>
-            <div className="h1-content fw-bold fs-3">
+        <h1 className={styles.h1} style={{maxWidth:'900px',width:'100%',minHeight:'140px'}}>
+            <span className="h1-content fw-bold fs-3" style={{display:'block'}}>
                 <span className={styles.span}>H</span>igher Education< br/>
                 
                 <span className={styles.span}>S</span>ystem <br />
-            </div>
+            </span>
         </h1>
         <p className={styles.top_text}>
         Higher education systems encompass a broad array of institutions, policies, and practices that facilitate post-secondary learning and academic pursuits. These systems typically include universities, colleges, vocational schools, and other educational institutions offering advanced degrees, certifications, and specialized training programs. At the core of higher education systems are academic institutions that provide diverse educational opportunities across various fields of study, including arts, sciences, engineering, humanities, business, and technology.
@@ -164,9 +164,9 @@ const HigherEducationSystem = () => {
 
       {/* Benefits Section */}
       <div className="benefits-section " data-aos="fade-left">
-        <h1 className="pp fw-bold">
+        <h2 className="pp fw-bold">
           Benefits of <span className="highlight">Higher Education Software</span>
-        </h1>
+        </h2>
         <p className="pp fs-4 fw-bold" >With PJSOFTTECH, you get:</p>
         <ul style={{ fontSize: '1rem', lineHeight: '1.6' }} className="">
   <li><b>Centralized Data Management:</b> Consolidates all student, faculty, and course information into one accessible platform.</li>
@@ -192,7 +192,7 @@ const HigherEducationSystem = () => {
           <p>The library administration platform serves as a centralized hub for managing diverse resources, including books, journals, multimedia materials, and digital assets. Through intuitive cataloging tools and metadata management capabilities, librarians can efficiently organize and classify resources, making them easily searchable and accessible to patrons.<br/> <br/>Streamlined Circulation Processes: Simplify circulation processes with automated check-in, check-out, and renewal functionalities. Patrons can conveniently browse the catalog, place holds, and manage their borrowing history through the user-friendly interface, enhancing overall user satisfaction and engagement.<br/> <br/> Enhanced Patron Services: Empower patrons with self-service options, such as online reservations, renewals, and resource recommendations. Integrated communication features facilitate real-time notifications, overdue reminders, and personalized updates, ensuring seamless interaction between library staff and patrons.</p>
           </div>
           <div className="col">
-          <h1 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Library</span> Administration Platform</h1>
+          <h2 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Library</span> Administration Platform</h2>
           <img className={styles.Img1} data-aos="flip-left" src="https://5.imimg.com/data5/SELLER/Default/2023/7/324516612/KS/ON/IF/192802247/library-administration-software-500x500.png" alt="img"></img>
           </div>
         </div>
@@ -203,7 +203,7 @@ const HigherEducationSystem = () => {
       <div className={styles.div4}>
         <div className="row">
         <div className="col">
-          <h1 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Financial</span> Management Platform</h1>
+          <h2 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Financial</span> Management Platform</h2>
           <img className={styles.Img1} data-aos="flip-left" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1GpNCBuW9jRQ8zkWJlzL8w63LSgUP556IQuJ9I5B2Bg&s" alt="img"></img>
           </div>
         <div className={styles.sub ? `col ${styles.sub}` : "col"}>
@@ -221,7 +221,7 @@ const HigherEducationSystem = () => {
             </p>
           </div>
           <div className="col">
-          <h1 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Inventory</span> Control Platform</h1>
+          <h2 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Inventory</span> Control Platform</h2>
           <img className={styles.Img1} data-aos="flip-left" src="https://www.koops.in/image/imsTopImage.png" alt="img"></img>
           </div>
         </div>

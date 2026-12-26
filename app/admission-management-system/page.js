@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Automate student enquiries, online applications, document verification, merit lists, and fee collection with PJSoftTech Admission Management System.',
   alternates: {
     canonical: '/admission-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/admission-management-system',
+      en: 'https://www.pjsofttech.com/admission-management-system',
+      "x-default": 'https://www.pjsofttech.com/admission-management-system',
+    },
   },
   openGraph: {
     type: "website",

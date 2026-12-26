@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Learn about PJSoftTech Pvt. Ltd. in Pune—our mission, team, and ERP, CRM, and education management software built for schools, colleges, and businesses.',
   alternates: {
     canonical: '/about',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/about',
+      en: 'https://www.pjsofttech.com/about',
+      "x-default": 'https://www.pjsofttech.com/about',
+    },
   },
   openGraph: {
     type: "website",

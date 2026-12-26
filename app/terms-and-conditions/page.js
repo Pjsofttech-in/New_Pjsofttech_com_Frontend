@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Review the official terms and conditions governing use of PJSoftTech websites, ERP platforms, and software services.',
   alternates: {
     canonical: '/terms-and-conditions',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/terms-and-conditions',
+      en: 'https://www.pjsofttech.com/terms-and-conditions',
+      "x-default": 'https://www.pjsofttech.com/terms-and-conditions',
+    },
   },
   openGraph: {
     type: "website",

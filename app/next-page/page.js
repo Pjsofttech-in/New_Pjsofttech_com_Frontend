@@ -5,8 +5,14 @@ export const metadata = {
     absolute: 'Create Your Organization Account | PJSoftTech',
   },
   description: 'Complete organization registration and setup for your selected PJSoftTech ERP subscription plan.',
+  robots: { index: false, follow: true },
   alternates: {
     canonical: '/next-page',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/next-page',
+      en: 'https://www.pjsofttech.com/next-page',
+      "x-default": 'https://www.pjsofttech.com/next-page',
+    },
   },
   openGraph: {
     type: "website",

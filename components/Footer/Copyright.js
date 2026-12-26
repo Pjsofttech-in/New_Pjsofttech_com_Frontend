@@ -5,7 +5,7 @@ import './Copyright.css';
 const Copyright = () => {
   return (
     <div className="copyright-container">
-      <h2>Copyright Policy</h2>
+      <h1>Copyright Policy</h1>
       <p>
         PJSofttech Pvt. Ltd. ("PJSofttech") is a leading software company established in 2020, dedicated to delivering cutting-edge software solutions that empower businesses and individuals to thrive in the digital era.
       </p>

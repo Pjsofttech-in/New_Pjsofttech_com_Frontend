@@ -1,13 +1,13 @@
 import React from "react";
 import { Link } from "../../router-compat";
 import styles from "./Footer.module.css";
-import Telegram from "../images/Telegram11.png";
+import Telegram from "../images/Telegram11.webp";
 import Youtube from "../images/youtube11.svg";
 import Facebook from "../images/facebook11.svg";
 import Linkedin from "../images/indeed11.svg";
 import Instagram from "../images/instagram11.svg";
-import Whatsapp from "../images/Whatsapp11.png";
-import logoPj from "../images/logoPj.png";
+import Whatsapp from "../images/Whatsapp11.webp";
+import logoPj from "../images/logoPj.webp";
 
 const Footer = () => {
   return (
@@ -423,8 +423,11 @@ const Footer = () => {
               <div className="s1 d-flex align-items-center mb-3 mb-lg-0 pt-2">
                 <img
                   src={logoPj.src || logoPj}
-                  width="70px"
-                  alt="Logo"
+                  width={70}
+                  height={53}
+                  loading="lazy"
+                  decoding="async"
+                  alt="PJSoftTech Logo"
                 />
                 <h4 className="ms-2 mt-1 fw-bold text-white fs-4">
                   PJSOFTTECH
@@ -438,13 +441,19 @@ const Footer = () => {
                 <a
                   href="https://www.linkedin.com/company/pjsofttech/"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PJSoftTech on LinkedIn"
                   style={{ margin: "0 18px" }}
                 >
                   <img
                     src={Linkedin.src || Linkedin}
                     className="iconimg"
+                    width={30}
+                    height={30}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: "30px", height: "30px" }}
-                    alt="indeed"
+                    alt="LinkedIn"
                   />
                 </a>
 
@@ -452,13 +461,19 @@ const Footer = () => {
                 <a
                   href="https://www.facebook.com/profile.php?id=61552852447856"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PJSoftTech on Facebook"
                   style={{ margin: "0 18px" }}
                 >
                   <img
                     src={Facebook.src || Facebook}
                     className="iconimg"
+                    width={30}
+                    height={30}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: "30px", height: "30px" }}
-                    alt="facebook"
+                    alt="Facebook"
                   />
                 </a>
 
@@ -466,27 +481,39 @@ const Footer = () => {
                 <a
                   href="https://www.youtube.com/@PJsofttech"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PJSoftTech on YouTube"
                   style={{ margin: "0 18px" }}
                 >
                   <img
                     src={Youtube.src || Youtube}
                     className="iconimg"
+                    width={30}
+                    height={30}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: "30px", height: "30px" }}
-                    alt="youtube"
+                    alt="YouTube"
                   />
                 </a>
 
                 {/* Whatsapp */}
                 <a
-                  href="https://wa.me/9923570901"
+                  href="https://wa.me/919923570901"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Chat with PJSoftTech on WhatsApp"
                   style={{ margin: "0 18px" }}
                 >
                   <img
                     src={Whatsapp.src || Whatsapp}
                     className="iconimg"
+                    width={30}
+                    height={30}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: "30px", height: "30px" }}
-                    alt="Whatsapp"
+                    alt="WhatsApp"
                   />
                 </a>
 
@@ -494,11 +521,17 @@ const Footer = () => {
                 <a
                   href="https://t.me/pjsofttech"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PJSoftTech on Telegram"
                   style={{ margin: "0 18px" }}
                 >
                   <img
                     src={Telegram.src || Telegram}
                     className="iconimg"
+                    width={30}
+                    height={30}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: "30px", height: "30px" }}
                     alt="Telegram"
                   />
@@ -508,13 +541,19 @@ const Footer = () => {
                 <a
                   href="https://www.instagram.com/pjsofttech/profilecard/?igsh=MWJua3BqbGVvMmY2NA=="
                   target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="PJSoftTech on Instagram"
                   style={{ margin: "0 18px" }}
                 >
                   <img
                     src={Instagram.src || Instagram}
                     className="iconimg"
+                    width={30}
+                    height={30}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: "30px", height: "30px" }}
-                    alt="instagram"
+                    alt="Instagram"
                   />
                 </a>
               </div>
@@ -525,6 +564,7 @@ const Footer = () => {
                   href="https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Get PJSoftTech app on Google Play"
                 >
                   <img
                     src="https://proctur.com/assets/img/playstore.png"
@@ -532,15 +572,18 @@ const Footer = () => {
                       event.currentTarget.onerror = null;
                       event.currentTarget.src = logoPj.src;
                     }}
-                    width="auto"
-                    height="40px"
-                    alt="Playstore 1"
+                    width={135}
+                    height={40}
+                    loading="lazy"
+                    decoding="async"
+                    alt="Get it on Google Play"
                   />
                 </a>
                 <a
                   href="https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Download PJSoftTech app on App Store"
                 >
                   <img
                     src="https://proctur.com/assets/img/applestore.png"
@@ -548,9 +591,11 @@ const Footer = () => {
                       event.currentTarget.onerror = null;
                       event.currentTarget.src = logoPj.src;
                     }}
-                    width="auto"
-                    height="40px"
-                    alt="Playstore 2"
+                    width={135}
+                    height={40}
+                    loading="lazy"
+                    decoding="async"
+                    alt="Download on the App Store"
                     className="ms-3"
                   />
                 </a>
@@ -786,8 +831,12 @@ const Footer = () => {
               <img
                 src={logoPj.src || logoPj}
                 className="img-fluid"
+                width={80}
+                height={61}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "80px", height: "auto" }}
-                alt="Logo"
+                alt="PJSoftTech Logo"
               />
               <h4 className="fw-bold text-white">PJSOFTTECH</h4>
             </div>
@@ -796,15 +845,21 @@ const Footer = () => {
           <div className="col-md-4 mb-3">
             {/* indeed */}
             <a
-              href="https://www.linkedin.com/company/101497456/admin/dashboard/"
+              href="https://www.linkedin.com/company/pjsofttech/"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="PJSoftTech on LinkedIn"
               style={{ margin: "0 18px" }}
             >
               <img
                 src={Linkedin.src || Linkedin}
                 className="iconimg"
+                width={30}
+                height={30}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "30px", height: "30px" }}
-                alt="indeed"
+                alt="LinkedIn"
               />
             </a>
 
@@ -812,13 +867,19 @@ const Footer = () => {
             <a
               href="https://www.facebook.com/profile.php?id=61552852447856"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="PJSoftTech on Facebook"
               style={{ margin: "0 18px" }}
             >
               <img
                 src={Facebook.src || Facebook}
                 className="iconimg"
+                width={30}
+                height={30}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "30px", height: "30px" }}
-                alt="facebook"
+                alt="Facebook"
               />
             </a>
 
@@ -826,27 +887,39 @@ const Footer = () => {
             <a
               href="https://www.youtube.com/@PJsofttech"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="PJSoftTech on YouTube"
               style={{ margin: "0 18px" }}
             >
               <img
                 src={Youtube.src || Youtube}
                 className="iconimg"
+                width={30}
+                height={30}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "30px", height: "30px" }}
-                alt="youtube"
+                alt="YouTube"
               />
             </a>
 
             {/* Whatsapp */}
             <a
-              href="https://wa.me/9923570901"
+              href="https://wa.me/919923570901"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Chat with PJSoftTech on WhatsApp"
               style={{ margin: "0 18px" }}
             >
               <img
                 src={Whatsapp.src || Whatsapp}
                 className="iconimg"
+                width={30}
+                height={30}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "30px", height: "30px" }}
-                alt="Whatsapp"
+                alt="WhatsApp"
               />
             </a>
 
@@ -854,11 +927,17 @@ const Footer = () => {
             <a
               href="https://t.me/pjsofttech"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="PJSoftTech on Telegram"
               style={{ margin: "0 18px" }}
             >
               <img
                 src={Telegram.src || Telegram}
                 className="iconimg"
+                width={30}
+                height={30}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "30px", height: "30px" }}
                 alt="Telegram"
               />
@@ -868,13 +947,19 @@ const Footer = () => {
             <a
               href="https://www.instagram.com/pjsofttech/"
               target="_blank"
+              rel="noopener noreferrer"
+              aria-label="PJSoftTech on Instagram"
               style={{ margin: "0 18px" }}
             >
               <img
                 src={Instagram.src || Instagram}
                 className="iconimg"
+                width={30}
+                height={30}
+                loading="lazy"
+                decoding="async"
                 style={{ width: "30px", height: "30px" }}
-                alt="instagram"
+                alt="Instagram"
               />
             </a>
           </div>
@@ -885,6 +970,7 @@ const Footer = () => {
                 href="https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Get PJSoftTech app on Google Play"
               >
                 <img
                   src="https://proctur.com/assets/img/playstore.png"
@@ -892,15 +978,18 @@ const Footer = () => {
                     event.currentTarget.onerror = null;
                     event.currentTarget.src = logoPj.src;
                   }}
-                  width="auto"
-                  height="40px"
-                  alt="Playstore 1"
+                  width={135}
+                  height={40}
+                  loading="lazy"
+                  decoding="async"
+                  alt="Get it on Google Play"
                 />
               </a>
               <a
                 href="https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Download PJSoftTech app on App Store"
               >
                 <img
                   src="https://proctur.com/assets/img/applestore.png"
@@ -908,9 +997,11 @@ const Footer = () => {
                     event.currentTarget.onerror = null;
                     event.currentTarget.src = logoPj.src;
                   }}
-                  width="auto"
-                  height="40px"
-                  alt="Playstore 2"
+                  width={135}
+                  height={40}
+                  loading="lazy"
+                  decoding="async"
+                  alt="Download on the App Store"
                   className=""
                 />
               </a>

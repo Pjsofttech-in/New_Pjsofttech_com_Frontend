@@ -810,6 +810,7 @@ const EmployeeManagementSystem = () => {
               <Grid item xs={12} md={6} data-aos="fade-right">
                 <Typography
                   variant="h2"
+                  component="h1"
                   sx={{
                     fontWeight: "bold",
                     color: "#3498DB",

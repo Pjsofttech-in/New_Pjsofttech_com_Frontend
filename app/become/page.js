@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Join PJSoftTech as an Implementation, Authorized, or Referral Partner in India. Resell proven ERP and CRM software and grow recurring revenue.',
   alternates: {
     canonical: '/become',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/become',
+      en: 'https://www.pjsofttech.com/become',
+      "x-default": 'https://www.pjsofttech.com/become',
+    },
   },
   openGraph: {
     type: "website",

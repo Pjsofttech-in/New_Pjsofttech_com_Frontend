@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Track student and staff attendance automatically with biometric, RFID, mobile app, and real-time parent SMS alerts using PJSoftTech software.',
   alternates: {
     canonical: '/attendance-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/attendance-management-system',
+      en: 'https://www.pjsofttech.com/attendance-management-system',
+      "x-default": 'https://www.pjsofttech.com/attendance-management-system',
+    },
   },
   openGraph: {
     type: "website",

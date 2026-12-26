@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Browse all 24 PJSoftTech ERP modules, student and staff web portals, and Android/iOS mobile applications.',
   alternates: {
     canonical: '/modules',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/modules',
+      en: 'https://www.pjsofttech.com/modules',
+      "x-default": 'https://www.pjsofttech.com/modules',
+    },
   },
   openGraph: {
     type: "website",

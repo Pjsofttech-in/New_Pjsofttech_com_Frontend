@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Meet the founders, managers, and software engineers behind PJSoftTech ERP and CRM solutions in Pune.',
   alternates: {
     canonical: '/team',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/team',
+      en: 'https://www.pjsofttech.com/team',
+      "x-default": 'https://www.pjsofttech.com/team',
+    },
   },
   openGraph: {
     type: "website",

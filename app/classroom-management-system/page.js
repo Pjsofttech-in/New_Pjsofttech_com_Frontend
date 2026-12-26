@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Organize timetables, digital study material, assignments, attendance, and teacher-student collaboration with PJSoftTech Classroom Management.',
   alternates: {
     canonical: '/classroom-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/classroom-management-system',
+      en: 'https://www.pjsofttech.com/classroom-management-system',
+      "x-default": 'https://www.pjsofttech.com/classroom-management-system',
+    },
   },
   openGraph: {
     type: "website",

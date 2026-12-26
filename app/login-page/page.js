@@ -5,8 +5,14 @@ export const metadata = {
     absolute: 'Organization & Portal Login | PJSoftTech ERP',
   },
   description: 'Sign in to your PJSoftTech ERP, School, College, Academy, or Employee portal using your Organization ID and credentials.',
+  robots: { index: false, follow: true },
   alternates: {
     canonical: '/login-page',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/login-page',
+      en: 'https://www.pjsofttech.com/login-page',
+      "x-default": 'https://www.pjsofttech.com/login-page',
+    },
   },
   openGraph: {
     type: "website",

@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Streamline coaching institute admissions, batches, attendance, fees, tests, and student communication with PJSoftTech Academy Management Software.',
   alternates: {
     canonical: '/academy-management-software',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/academy-management-software',
+      en: 'https://www.pjsofttech.com/academy-management-software',
+      "x-default": 'https://www.pjsofttech.com/academy-management-software',
+    },
   },
   openGraph: {
     type: "website",

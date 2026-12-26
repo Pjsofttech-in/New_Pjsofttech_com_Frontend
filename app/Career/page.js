@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Explore software developer, React, Java, sales, and internship openings at PJSoftTech in Pune. Grow your career building ERP and CRM platforms.',
   alternates: {
     canonical: '/Career',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/Career',
+      en: 'https://www.pjsofttech.com/Career',
+      "x-default": 'https://www.pjsofttech.com/Career',
+    },
   },
   openGraph: {
     type: "website",

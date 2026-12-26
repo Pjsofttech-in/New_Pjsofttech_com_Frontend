@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Read articles, guides, and insights on school ERP, CRM automation, digital admissions, HRMS, and software development from PJSoftTech.',
   alternates: {
     canonical: '/blogs',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/blogs',
+      en: 'https://www.pjsofttech.com/blogs',
+      "x-default": 'https://www.pjsofttech.com/blogs',
+    },
   },
   openGraph: {
     type: "website",

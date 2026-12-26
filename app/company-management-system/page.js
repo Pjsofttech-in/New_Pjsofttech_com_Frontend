@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Unify CRM, HR, payroll, projects, leads, and accounts in one Company Management System tailored for growing enterprises.',
   alternates: {
     canonical: '/company-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/company-management-system',
+      en: 'https://www.pjsofttech.com/company-management-system',
+      "x-default": 'https://www.pjsofttech.com/company-management-system',
+    },
   },
   openGraph: {
     type: "website",

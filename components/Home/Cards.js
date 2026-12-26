@@ -207,6 +207,8 @@ const Cards = () => {
           <img
             src={card.imageUrl?.src || card.imageUrl}
             alt={card.title}
+            width={320}
+            height={200}
             className={styles.cardImage}
             loading="lazy"
             decoding="async"

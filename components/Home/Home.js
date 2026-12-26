@@ -49,7 +49,6 @@ const cards = [
 
 export default function Home() {
   const slideRef = useRef(null);
-  const [showCards, setShowCards] = useState(false);
   const [popupOpen, setPopupOpen] = useState(false);
 
   // Chatbot floating panel state
@@ -105,12 +104,6 @@ export default function Home() {
       animateCounter(0, targetAcademy, setAcademy, 2000);
       animateCounter(0, targetUniversity, setUniversity, 2000);
 
-    }
-  }, [cardsInView]);
-
-  useEffect(() => {
-    if (cardsInView) {
-      setShowCards(true);
     }
   }, [cardsInView]);
 
@@ -290,6 +283,48 @@ export default function Home() {
         </div>
       </div>
 
+      <section className={styles.highlightsSection} aria-labelledby="platform-overview-heading">
+        <div className={styles.container}>
+          <h2 id="platform-overview-heading" className={styles.title}>
+            Why Institutions Choose PJSoftTech ERP &amp; CRM
+          </h2>
+          <ul className={styles.highlightsList}>
+            <li>Centralized Student Information, Online Admissions, and automated Fee Collection with instant receipts.</li>
+            <li>Integrated HR, Payroll, Biometric Attendance, and Leave Management for schools, colleges, and companies.</li>
+            <li>Cloud and On-Premise deployment options with role-based access, mobile apps, and real-time analytics.</li>
+            <li>Automated WhatsApp, SMS, and parent-teacher communication tools tailored for Indian institutions.</li>
+          </ul>
+          <div className={styles.comparisonTableWrapper}>
+            <table className={styles.comparisonTable}>
+              <thead>
+                <tr>
+                  <th>Suite</th>
+                  <th>Designed For</th>
+                  <th>Core Modules</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>School &amp; Academy ERP</td>
+                  <td>K-12 Schools, Coaching Institutes</td>
+                  <td>Admissions, Fees, Attendance, Timetable, Exams, Transport</td>
+                </tr>
+                <tr>
+                  <td>College &amp; University ERP</td>
+                  <td>Colleges, Universities, Higher Education</td>
+                  <td>Course Enrollment, Results, Hostel, Library, Scholarship</td>
+                </tr>
+                <tr>
+                  <td>Business CRM &amp; HRMS</td>
+                  <td>Companies, Agencies, Bookshops, E-Commerce</td>
+                  <td>Lead Tracking, Sales Pipeline, Payroll, Projects, Inventory</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
 
       <div className={styles.hidden}>
         <Slideshow1 />
@@ -308,7 +343,7 @@ export default function Home() {
           align="center"
           className={styles.testimonials}
         >
-          <div className={styles.span}>What Our Client Says</div>
+          <span className={styles.span}>What Our Client Says</span>
         </Typography>
         <Testimonials />
       </div>

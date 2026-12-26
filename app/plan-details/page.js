@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Customize student/user limits, billing duration, and optional ERP add-ons with transparent GST pricing.',
   alternates: {
     canonical: '/plan-details',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/plan-details',
+      en: 'https://www.pjsofttech.com/plan-details',
+      "x-default": 'https://www.pjsofttech.com/plan-details',
+    },
   },
   openGraph: {
     type: "website",

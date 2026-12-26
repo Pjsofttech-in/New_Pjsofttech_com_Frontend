@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Discover PJSoftTech organizational structure, core values, engineering culture, and mission in Pune.',
   alternates: {
     canonical: '/organization',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/organization',
+      en: 'https://www.pjsofttech.com/organization',
+      "x-default": 'https://www.pjsofttech.com/organization',
+    },
   },
   openGraph: {
     type: "website",

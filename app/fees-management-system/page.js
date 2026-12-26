@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Automate fee structures, online payments, receipts, due reminders, scholarships, and financial reports for schools and colleges.',
   alternates: {
     canonical: '/fees-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/fees-management-system',
+      en: 'https://www.pjsofttech.com/fees-management-system',
+      "x-default": 'https://www.pjsofttech.com/fees-management-system',
+    },
   },
   openGraph: {
     type: "website",

@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Read how PJSoftTech collects, protects, and manages personal and institutional data across our ERP and web platforms.',
   alternates: {
     canonical: '/privacy-policy',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/privacy-policy',
+      en: 'https://www.pjsofttech.com/privacy-policy',
+      "x-default": 'https://www.pjsofttech.com/privacy-policy',
+    },
   },
   openGraph: {
     type: "website",

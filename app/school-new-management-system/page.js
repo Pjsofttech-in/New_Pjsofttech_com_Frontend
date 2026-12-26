@@ -7,6 +7,11 @@ export const metadata = {
   description: 'All-in-one School Management System for admissions, attendance, fees, timetables, exams, transport, and parent portals.',
   alternates: {
     canonical: '/school-new-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/school-new-management-system',
+      en: 'https://www.pjsofttech.com/school-new-management-system',
+      "x-default": 'https://www.pjsofttech.com/school-new-management-system',
+    },
   },
   openGraph: {
     type: "website",

@@ -10,9 +10,9 @@ const images = [
   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStoJ4KU3bWwa8rUOX0avBYBp3Q6w3Th-NOhA&s",
   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV_0xA9vP8oRDe-_cM8vG7UvMMkQft3CdSpQ&s",
   "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAaLNa_LcDRFFGsktLYu7JDsc7F9SadeeVsQ&s",
-  require("../images/ss1.jpg"),
-  require("../images/ss2.jpg"),
-  require("../images/ss3.jpg"),
+  require("../images/ss1.webp"),
+  require("../images/ss2.webp"),
+  require("../images/ss3.webp"),
 ];
 
 const Slideshow1 = () => {
@@ -48,7 +48,7 @@ const Slideshow1 = () => {
             <img
               key={`client-second-${index}`}
               src={imageSource(src)}
-              alt=""
+              alt={`Client partner logo ${index + 1}`}
               width={120}
               height={100}
               loading="lazy"

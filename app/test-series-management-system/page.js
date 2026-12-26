@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Create, schedule, and evaluate online or offline test series with instant rank cards for coaching academies and schools.',
   alternates: {
     canonical: '/test-series-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/test-series-management-system',
+      en: 'https://www.pjsofttech.com/test-series-management-system',
+      "x-default": 'https://www.pjsofttech.com/test-series-management-system',
+    },
   },
   openGraph: {
     type: "website",

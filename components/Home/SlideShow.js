@@ -3,7 +3,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import styles from "./SlideShow.module.css";
-import logo from "../images/logoPj.png";
+import logo from "../images/logoPj.webp";
 
 const Slideshow = () => {
   const router = useRouter();
@@ -26,7 +26,7 @@ const Slideshow = () => {
   };
 
   const slides = [
-    { src: "/images/hero-banner.jpg", alt: "PJSoftTech ERP and CRM Software Pune", url: "/income-expenses-management-system" },
+    { src: "/images/hero-banner.webp", alt: "PJSoftTech ERP and CRM Software Pune", url: "/income-expenses-management-system" },
   ];
 
 
@@ -38,6 +38,8 @@ const Slideshow = () => {
             <img
               src={slide.src.src || slide.src}
               alt={slide.alt}
+              width={642}
+              height={350}
               className={styles.size}
               loading="eager"
               fetchPriority="high"
@@ -53,7 +55,15 @@ const Slideshow = () => {
         ))}
       </Slider>
       {/* Logo in Bottom Right */}
-      <img src={logo.src || logo} alt="Logo" className={styles.bottomRightLogo} />
+      <img
+        src={logo.src || logo}
+        alt="PJSoftTech Logo"
+        width={80}
+        height={61}
+        loading="lazy"
+        decoding="async"
+        className={styles.bottomRightLogo}
+      />
     </div>
   );
 };

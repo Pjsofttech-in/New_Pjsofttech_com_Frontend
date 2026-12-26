@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Explore custom web development, mobile apps, CRM, ERP, and digital solutions crafted by PJSoftTech in Pune.',
   alternates: {
     canonical: '/solutions',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/solutions',
+      en: 'https://www.pjsofttech.com/solutions',
+      "x-default": 'https://www.pjsofttech.com/solutions',
+    },
   },
   openGraph: {
     type: "website",

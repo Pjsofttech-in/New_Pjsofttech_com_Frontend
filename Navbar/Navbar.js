@@ -272,9 +272,12 @@ const Navbar = () => {
 
         <Box sx={{ display: "flex", alignItems: "center" }}>
           <img
-            src="/logoPj.png"
-            alt="Logo"
-            style={{ width: "50px", marginRight: "10px" }}
+            src="/logoPj.webp"
+            alt="PJSoftTech Logo"
+            width={50}
+            height={38}
+            decoding="async"
+            style={{ width: "50px", height: "auto", marginRight: "10px" }}
           />
 
           <Typography
@@ -774,6 +777,7 @@ const Navbar = () => {
           <IconButton
             component={Link}
             href="/"
+            aria-label="Home"
             sx={{ color: "rgb(38,157,215)" }}
           >
             <FaHome size={24} />
@@ -782,6 +786,7 @@ const Navbar = () => {
           <IconButton
             component={Link}
             href="/solutions"
+            aria-label="Solutions"
             sx={{ color: "rgb(38,157,215)" }}
           >
             <AiOutlineSolution size={24} />
@@ -790,6 +795,7 @@ const Navbar = () => {
           <IconButton
             component={Link}
             href="/pricing"
+            aria-label="Pricing"
             sx={{ color: "rgb(38,157,215)" }}
           >
             <RiPriceTag2Line size={24} />
@@ -798,6 +804,7 @@ const Navbar = () => {
           <IconButton
             component={Link}
             href="/about"
+            aria-label="About"
             sx={{ color: "rgb(38,157,215)" }}
           >
             <FcAbout size={24} />
@@ -806,6 +813,7 @@ const Navbar = () => {
           <IconButton
             component={Link}
             href="/blogs"
+            aria-label="Blogs"
             sx={{ color: "rgb(38,157,215)" }}
           >
             <TbLogs size={24} />

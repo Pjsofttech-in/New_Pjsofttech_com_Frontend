@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Centralize employee profiles, attendance, leave requests, performance tracking, and HR documents in PJSoftTech Employee Management.',
   alternates: {
     canonical: '/employee-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/employee-management-system',
+      en: 'https://www.pjsofttech.com/employee-management-system',
+      "x-default": 'https://www.pjsofttech.com/employee-management-system',
+    },
   },
   openGraph: {
     type: "website",

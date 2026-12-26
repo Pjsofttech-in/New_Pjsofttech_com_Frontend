@@ -27,7 +27,7 @@ const testimonials = [
 
 const Testimonials = () => {
   return (
-    <Container className='pt-5'>
+    <Container className='pt-5' sx={{ overflowX: 'hidden' }}>
       <Grid container spacing={4}>
         {testimonials.map((testimonial, index) => (
           <Grid item xs={12} sm={6} md={3} key={index}>
@@ -36,6 +36,10 @@ const Testimonials = () => {
                 component="img"
                 image={testimonial.image}
                 alt={testimonial.name}
+                width={250}
+                height={180}
+                loading="lazy"
+                decoding="async"
                 sx={{ width: '100%', height: 180, objectFit: 'contain' }}
               />
               <CardContent>

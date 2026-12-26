@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Automate hostel room allocation, student check-in, mess billing, visitor logs, and hostel fee tracking with PJSoftTech.',
   alternates: {
     canonical: '/hostel-managment-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/hostel-managment-system',
+      en: 'https://www.pjsofttech.com/hostel-managment-system',
+      "x-default": 'https://www.pjsofttech.com/hostel-managment-system',
+    },
   },
   openGraph: {
     type: "website",

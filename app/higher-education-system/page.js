@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Manage universities and higher education campuses with unified admissions, academics, library, finance, and inventory modules.',
   alternates: {
     canonical: '/higher-education-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/higher-education-system',
+      en: 'https://www.pjsofttech.com/higher-education-system',
+      "x-default": 'https://www.pjsofttech.com/higher-education-system',
+    },
   },
   openGraph: {
     type: "website",

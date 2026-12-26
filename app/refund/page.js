@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Review PJSoftTech software subscription and service refund eligibility, timelines, and request procedures.',
   alternates: {
     canonical: '/refund',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/refund',
+      en: 'https://www.pjsofttech.com/refund',
+      "x-default": 'https://www.pjsofttech.com/refund',
+    },
   },
   openGraph: {
     type: "website",

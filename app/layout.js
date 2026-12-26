@@ -1,9 +1,4 @@
-import "@fontsource/poppins/latin-300.css";
-import "@fontsource/poppins/latin-400.css";
-import "@fontsource/poppins/latin-500.css";
-import "@fontsource/poppins/latin-600.css";
-import "@fontsource/poppins/latin-700.css";
-import "@fontsource/poppins/latin-800.css";
+import { Poppins, Raleway } from "next/font/google";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
@@ -17,6 +12,20 @@ import SiteShell from "../components/SiteShell";
 
 const SITE_URL = "https://www.pjsofttech.com";
 
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-poppins",
+});
+
+const raleway = Raleway({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+  variable: "--font-raleway",
+});
+
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
@@ -28,8 +37,9 @@ export const metadata = {
   alternates: {
     canonical: "./",
     languages: {
-      "en-IN": SITE_URL,
-      en: SITE_URL,
+      "en-IN": `${SITE_URL}/`,
+      en: `${SITE_URL}/`,
+      "x-default": `${SITE_URL}/`,
     },
   },
   manifest: "/manifest.json",
@@ -68,8 +78,20 @@ const organizationSchema = {
       name: "PJSoftTech Pvt. Ltd.",
       url: SITE_URL,
       logo: `${SITE_URL}/logoPj.png`,
+      description:
+        "PJSoftTech Pvt. Ltd. provides cloud and on-premise ERP, CRM, HRMS, and School, College, Academy & University Management Software from Pune, India.",
       email: "info@pjsofttech.com",
       telephone: "+91-7020615206",
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          telephone: "+91-7020615206",
+          contactType: "customer service",
+          email: "sales@pjsofttech.com",
+          areaServed: "IN",
+          availableLanguage: ["English", "Hindi", "Marathi"],
+        },
+      ],
       address: [
         {
           "@type": "PostalAddress",
@@ -99,10 +121,50 @@ const organizationSchema = {
       ],
     },
     {
+      "@type": "LocalBusiness",
+      "@id": `${SITE_URL}/#localbusiness`,
+      name: "PJSoftTech Pvt. Ltd.",
+      url: SITE_URL,
+      image: `${SITE_URL}/og-image.jpg`,
+      telephone: "+91-7020615206",
+      email: "info@pjsofttech.com",
+      priceRange: "$$",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress:
+          "203, 2nd floor, Mangalmurti Complex, behind ABIL Tower, Hirabagh Chowk, Tilak Road, Shukrawar Peth",
+        addressLocality: "Pune",
+        addressRegion: "Maharashtra",
+        postalCode: "411002",
+        addressCountry: "IN",
+      },
+      sameAs: [
+        "https://www.linkedin.com/company/pjsofttech/",
+        "https://www.facebook.com/profile.php?id=61552852447856",
+        "https://www.youtube.com/@PJsofttech",
+        "https://t.me/pjsofttech",
+        "https://www.instagram.com/pjsofttech/profilecard/?igsh=MWJua3BqbGVvMmY2NA==",
+      ],
+    },
+    {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       name: "PJSoftTech",
       url: SITE_URL,
+      description:
+        "Official website of PJSoftTech Pvt. Ltd. — ERP, CRM, HRMS, and education management software solutions in Pune.",
+      sameAs: [
+        "https://www.linkedin.com/company/pjsofttech/",
+        "https://www.facebook.com/profile.php?id=61552852447856",
+        "https://www.youtube.com/@PJsofttech",
+        "https://t.me/pjsofttech",
+        "https://www.instagram.com/pjsofttech/profilecard/?igsh=MWJua3BqbGVvMmY2NA==",
+      ],
+      potentialAction: {
+        "@type": "SearchAction",
+        target: `${SITE_URL}/solutions?q={search_term_string}`,
+        "query-input": "required name=search_term_string",
+      },
       publisher: { "@id": `${SITE_URL}/#organization` },
       inLanguage: "en-IN",
     },
@@ -111,14 +173,8 @@ const organizationSchema = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${poppins.variable} ${raleway.variable}`}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
         <link rel="dns-prefetch" href="https://pjsofttech.com" />
         <script
           type="application/ld+json"

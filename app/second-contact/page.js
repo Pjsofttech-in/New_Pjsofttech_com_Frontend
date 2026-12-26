@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Submit your institution or business details to request a personalized demo of PJSoftTech ERP and CRM software.',
   alternates: {
     canonical: '/second-contact',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/second-contact',
+      en: 'https://www.pjsofttech.com/second-contact',
+      "x-default": 'https://www.pjsofttech.com/second-contact',
+    },
   },
   openGraph: {
     type: "website",
@@ -25,5 +30,10 @@ export const metadata = {
 };
 
 export default function SecondContactPage() {
-  return <Page />;
+  return (
+    <>
+      <h1 style={{ fontSize: "2rem", color: "#0083B9", fontWeight: 700, textAlign: "center", paddingTop: "24px", marginBottom: 0 }}>Schedule a Software Demo</h1>
+      <Page />
+    </>
+  );
 }

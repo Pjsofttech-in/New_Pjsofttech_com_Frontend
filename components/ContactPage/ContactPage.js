@@ -70,7 +70,7 @@ export default function ContactPage() {
       </header>
       
 
-      <main className={styles.container}>
+      <div className={styles.container}>
         {/* Contact Cards Section */}
         <section className={styles.cardsWrap}>
           <motion.div
@@ -107,7 +107,7 @@ export default function ContactPage() {
 
         {/* Offices Section */}
         <section className={styles.officesWrap}>
-          <h2 className={styles.officesTitle}>Our Offices</h2>
+          <h1 className={styles.officesTitle}>Our Offices</h1>
           <div className={styles.officesGrid}>
             {offices.map((o) => (
               <motion.div
@@ -141,7 +141,7 @@ export default function ContactPage() {
           </div>
           
         </section>
-      </main>
+      </div>
        <SecondContact />
     </div>
   );

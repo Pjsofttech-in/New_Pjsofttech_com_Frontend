@@ -37,6 +37,7 @@ const HeroSection = () => {
         </Box>
         <Typography
           variant="h4"
+          component="h1"
           fontWeight="bold"
           fontFamily="Poppins, sans-serif"
           gutterBottom

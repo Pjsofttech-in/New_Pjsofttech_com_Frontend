@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Review PJSoftTech Data Protection Addendum detailing security controls, privacy compliance, and customer data handling standards.',
   alternates: {
     canonical: '/data',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/data',
+      en: 'https://www.pjsofttech.com/data',
+      "x-default": 'https://www.pjsofttech.com/data',
+    },
   },
   openGraph: {
     type: "website",

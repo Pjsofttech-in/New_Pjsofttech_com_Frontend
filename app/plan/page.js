@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Compare PJSoftTech subscription plans for schools, colleges, institutes, and businesses to get started quickly.',
   alternates: {
     canonical: '/plan',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/plan',
+      en: 'https://www.pjsofttech.com/plan',
+      "x-default": 'https://www.pjsofttech.com/plan',
+    },
   },
   openGraph: {
     type: "website",

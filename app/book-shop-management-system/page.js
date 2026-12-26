@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Manage bookstore inventory, ISBN cataloging, barcode billing, supplier orders, and online book sales with PJSoftTech Bookshop Management System.',
   alternates: {
     canonical: '/book-shop-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/book-shop-management-system',
+      en: 'https://www.pjsofttech.com/book-shop-management-system',
+      "x-default": 'https://www.pjsofttech.com/book-shop-management-system',
+    },
   },
   openGraph: {
     type: "website",

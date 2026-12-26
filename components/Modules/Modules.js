@@ -311,14 +311,14 @@ const Modules = () => {
         <section className={styles.section}>
             {/* 🌟 Heading Section */}
             <div className={styles.moduleHeadingSection}>
-                <motion.h2
+                <motion.h1
                     className={styles.moduleHeading}
                     initial={{ opacity: 0, y: -20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6 }}
                 >
                     PJSOFTTECH Valuable Modules
-                </motion.h2>
+                </motion.h1>
 
                 <div className={styles.headingUnderline}></div>
 

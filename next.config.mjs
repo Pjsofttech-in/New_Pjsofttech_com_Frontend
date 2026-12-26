@@ -6,6 +6,7 @@ const cspDirectives = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
   "img-src 'self' data: blob: https:",
+  "frame-src 'self' https://www.google.com https://maps.google.com",
   "connect-src 'self' https://pjsofttech.com https://pjsofttech.com:16443 https://pjsofttech.com:21443 https://pjsofttech.in",
   "frame-ancestors 'self'",
   "object-src 'none'",
@@ -89,6 +90,15 @@ const nextConfig = {
       },
       {
         source: "/logoPj.png",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=2592000, stale-while-revalidate=86400",
+          },
+        ],
+      },
+      {
+        source: "/logoPj.webp",
         headers: [
           {
             key: "Cache-Control",

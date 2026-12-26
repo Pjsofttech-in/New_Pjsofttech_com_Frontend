@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Track institutional income, daily expenses, ledgers, invoices, and financial analytics in real time with PJSoftTech.',
   alternates: {
     canonical: '/income-expenses-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/income-expenses-management-system',
+      en: 'https://www.pjsofttech.com/income-expenses-management-system',
+      "x-default": 'https://www.pjsofttech.com/income-expenses-management-system',
+    },
   },
   openGraph: {
     type: "website",

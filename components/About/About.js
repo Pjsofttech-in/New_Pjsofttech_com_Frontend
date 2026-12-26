@@ -198,7 +198,7 @@ const About = () => {
       {/* Centered About Header (matches provided image) */}
       <section className={styles.aboutHeader}>
         <div className="container">
-          <h1 className={styles.aboutTitle}>About PJSOFTTECH</h1>
+          <h2 className={styles.aboutTitle}>About PJSOFTTECH</h2>
           <p className={styles.aboutLead}>
             PJSofttech Pvt. Ltd. is a leading software company at the forefront of technological innovation. Established in 2020, our company is committed to delivering cutting-edge software solutions that empower businesses and individuals to thrive in the digital era. Welcome to PJSoftTech, where innovation meets excellence in technology solutions. At PJSoftTech, we're dedicated to providing cutting-edge IT services tailored to meet the unique needs of your business. Our team of experts specializes in developing innovative software solutions, implementing robust cybersecurity measures, and providing top-notch IT support to ensure your business stays ahead in today's digital landscape. With a focus on quality, reliability, and customer satisfaction, we strive to be your trusted partner in achieving your technology goals.
           </p>

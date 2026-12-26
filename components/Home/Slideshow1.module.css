@@ -1,4 +1,10 @@
 
+  .slideshow {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
   .heading{
     text-align: center;
     color: #0083B9;
@@ -28,17 +34,19 @@
     white-space: nowrap;
     position: relative;
     border: 0px;
-    
+    width: 100%;
+    max-width: 100%;
   }
   
   .logos:before,
   .logos:after {
     position: absolute;
     top: 0;
-    width: 250px;
+    width: min(180px, 20vw);
     height: 100%;
     content: "";
     z-index: 2;
+    pointer-events: none;
   }
   
   .logos:before {

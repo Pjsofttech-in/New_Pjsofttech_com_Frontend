@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Enable paperless online admission forms, merit list generation, document uploads, and fee payments from any device.',
   alternates: {
     canonical: '/online-admission-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/online-admission-system',
+      en: 'https://www.pjsofttech.com/online-admission-system',
+      "x-default": 'https://www.pjsofttech.com/online-admission-system',
+    },
   },
   openGraph: {
     type: "website",

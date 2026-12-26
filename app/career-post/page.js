@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Browse open developer, designer, marketing, and support positions and placement updates at PJSoftTech Pvt. Ltd. in Pune.',
   alternates: {
     canonical: '/career-post',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/career-post',
+      en: 'https://www.pjsofttech.com/career-post',
+      "x-default": 'https://www.pjsofttech.com/career-post',
+    },
   },
   openGraph: {
     type: "website",

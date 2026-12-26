@@ -39,7 +39,7 @@ const CreateAccount = () => {
           
           ))}
         </div>
-        <h2><b>Select plan To Continue</b></h2>
+        <h1><b>Select plan To Continue</b></h1>
 
         {/* Conditionally render sections based on activeTab */}
         {activeTab === "School / College" && (

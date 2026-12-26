@@ -78,6 +78,10 @@ function FAQ() {
         <img
           src="https://img.freepik.com/free-vector/tiny-people-sitting-standing-near-giant-faq_74855-7879.jpg"
           alt="Frequently Asked Questions illustration"
+          width={500}
+          height={350}
+          loading="lazy"
+          decoding="async"
           className={styles.faq_img}
         />
       </div>

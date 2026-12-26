@@ -1,5 +1,5 @@
 "use client";
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import {
   Container,
   Grid,
@@ -88,15 +88,8 @@ const teamMembers = [
 ];
 
 const Team = () => {
-  const [showPage, setShowPage] = useState(false);
+  const [showPage] = useState(true);
   const isMobile = useMediaQuery("(max-width:600px)");
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setShowPage(true);
-    }, 300);
-    return () => clearTimeout(timer);
-  }, []);
 
   if (!showPage) return null;
 
@@ -111,6 +104,7 @@ const Team = () => {
       <Container>
         <Typography
           variant="h3"
+          component="h1"
           align="center"
           gutterBottom
           sx={{

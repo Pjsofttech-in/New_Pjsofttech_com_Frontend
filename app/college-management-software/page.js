@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Automate college admissions, student records, timetables, examinations, fees, library, and NAAC reporting with PJSoftTech College ERP.',
   alternates: {
     canonical: '/college-management-software',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/college-management-software',
+      en: 'https://www.pjsofttech.com/college-management-software',
+      "x-default": 'https://www.pjsofttech.com/college-management-software',
+    },
   },
   openGraph: {
     type: "website",

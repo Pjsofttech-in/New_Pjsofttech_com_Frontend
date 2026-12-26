@@ -613,21 +613,6 @@ const Career = () => {
     });
   };
 
-  if (jobs.length === 0)
-    return (
-      <Box sx={{ textAlign: "center", mt: 8 }}>
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.7 }}
-        >
-          <Typography variant="h5" color="error">
-            No jobs available
-          </Typography>
-        </motion.div>
-      </Box>
-    );
-
   return (
     <Box sx={{ minHeight: "100vh", pb: 1 }}>
       {/* Header Section */}
@@ -648,6 +633,7 @@ const Career = () => {
           >
             <Typography
               variant="h3"
+              component="h1"
               sx={{
                 color: "#fff",
                 fontWeight: "bold",

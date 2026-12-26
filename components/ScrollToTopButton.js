@@ -23,7 +23,7 @@ function ScrollToTopButton() {
 
   // OPEN WHATSAPP CHAT
   const openWhatsApp = () => {
-    window.open("https://wa.me/7020615206", "_blank");
+    window.open("https://wa.me/917020615206", "_blank", "noopener,noreferrer");
   };
 
   useEffect(() => {
@@ -46,6 +46,10 @@ function ScrollToTopButton() {
             <img
               src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
               alt="WhatsApp"
+              width={28}
+              height={28}
+              loading="lazy"
+              decoding="async"
               className="whatsapp-icon"
             />
           </button>

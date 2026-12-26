@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Manage reading halls, study point seat reservations, shifts, subscriptions, and student attendance effortlessly.',
   alternates: {
     canonical: '/study-point-management-system',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/study-point-management-system',
+      en: 'https://www.pjsofttech.com/study-point-management-system',
+      "x-default": 'https://www.pjsofttech.com/study-point-management-system',
+    },
   },
   openGraph: {
     type: "website",

@@ -71,7 +71,7 @@ const OrganizationValues = () => {
       </Container>
       
       <div className={styles['culture-section']}>
-        <h1><span className={styles.span}>O</span>ur Culture</h1>
+        <h2><span className={styles.span}>O</span>ur Culture</h2>
         <h3 className="mt-4">Dedication, Creativity, and Integrity.</h3>
       </div>
       

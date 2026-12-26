@@ -111,6 +111,7 @@ const CreateAccountForm = () => {
         >
           <Typography
             variant="h6"
+            component="h1"
             textAlign="center"
             color="purple"
             // className="title"

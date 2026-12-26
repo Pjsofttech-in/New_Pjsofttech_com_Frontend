@@ -17,6 +17,8 @@
   background: linear-gradient(135deg, #eef2f3, #ffffff);
   padding: 80px 20px;
   text-align: center;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 .container {
@@ -121,6 +123,8 @@
   opacity: 0;
   transform: translateY(50px);
   transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  max-width: 100%;
+  overflow-x: clip;
 }
 
 .visible {
@@ -167,11 +171,59 @@
 }
 
 .span {
+  display: inline-block;
   background: #fff;
   margin-bottom: 2%;
   font-family: "Poppins", sans-serif;
   font-weight: 700;
   font-size: 2.5rem;
+}
+
+.highlightsSection {
+  background: #f8fbfd;
+  padding: 50px 20px;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.highlightsList {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  text-align: left;
+  padding-left: 24px;
+  color: #333;
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+.comparisonTableWrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow-x: auto;
+}
+
+.comparisonTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: left;
+}
+
+.comparisonTable th,
+.comparisonTable td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e6eef4;
+  font-size: 0.95rem;
+  color: #222;
+}
+
+.comparisonTable th {
+  background: #0083b9;
+  color: #fff;
+  font-weight: 600;
 }
 
 .whatsappButton {

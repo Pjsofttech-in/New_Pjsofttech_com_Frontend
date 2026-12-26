@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Automate order dispatch, courier tracking, labels, delivery status, and logistics reports with PJSoftTech Shipment ERP.',
   alternates: {
     canonical: '/Shippment-management-software',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/Shippment-management-software',
+      en: 'https://www.pjsofttech.com/Shippment-management-software',
+      "x-default": 'https://www.pjsofttech.com/Shippment-management-software',
+    },
   },
   openGraph: {
     type: "website",

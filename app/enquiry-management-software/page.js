@@ -7,6 +7,11 @@ export const metadata = {
   description: 'Capture, assign, track, and convert student and business enquiries faster with automated follow-ups in PJSoftTech Lead CRM.',
   alternates: {
     canonical: '/enquiry-management-software',
+    languages: {
+      "en-IN": 'https://www.pjsofttech.com/enquiry-management-software',
+      en: 'https://www.pjsofttech.com/enquiry-management-software',
+      "x-default": 'https://www.pjsofttech.com/enquiry-management-software',
+    },
   },
   openGraph: {
     type: "website",

@@ -482,7 +482,7 @@ function LoginPage({ onLogin }) {
                           ? Math.random() * 0.5 + index * 0.1
                           : 0
                       }
-                      onClick={() => window.open(link, "_blank")}
+                      onClick={() => window.open(link, "_blank", "noopener,noreferrer")}
                     >
                       <div>{icon}</div>
                       <Typography
@@ -504,7 +504,7 @@ function LoginPage({ onLogin }) {
               <LoginContainer>
                 <LoginPaper elevation={6}>
                   <Logo src={logo.src || logo} alt="Logo" />
-                  <LoginHeader variant="h5">PJSOFTTECH LOGIN</LoginHeader>
+                  <LoginHeader variant="h5" component="h1">PJSOFTTECH LOGIN</LoginHeader>
                   <CustomForm onSubmit={handleSubmit}>
                     <FormGroup>
                       <FormControl
@@ -609,7 +609,7 @@ function LoginPage({ onLogin }) {
                           ? Math.random() * 0.5 + index * 0.1
                           : 0
                       }
-                      onClick={() => window.open(link, "_blank")}
+                      onClick={() => window.open(link, "_blank", "noopener,noreferrer")}
                     >
                       <div>{icon}</div>
                       <Typography
@@ -632,7 +632,7 @@ function LoginPage({ onLogin }) {
               <LoginContainer>
                 <LoginPaper elevation={6}>
                   <Logo src={logo.src || logo} alt="Logo" />
-                  <LoginHeader variant="h5">PJSOFTTECH LOGIN</LoginHeader>
+                  <LoginHeader variant="h5" component="h1">PJSOFTTECH LOGIN</LoginHeader>
                   <CustomForm onSubmit={handleSubmit}>
                     <FormGroup>
                       <FormControl
