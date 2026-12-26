@@ -5,7 +5,7 @@ const imageEntries = [
     page: "/",
     images: [
       {
-        loc: "/images/hero-banner.webp",
+        loc: "/images/hero-dashboard.webp",
         title: "PJSoftTech ERP and CRM Software Banner",
       },
       {

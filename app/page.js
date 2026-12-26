@@ -25,7 +25,7 @@ const homeSchema = {
       applicationCategory: "BusinessApplication",
       operatingSystem: "Web, Android, iOS",
       url: "https://www.pjsofttech.com/",
-      screenshot: "https://www.pjsofttech.com/images/hero-banner.webp",
+      screenshot: "https://www.pjsofttech.com/images/hero-dashboard.webp",
       dateModified: "2026-12-24",
       publisher: {
         "@type": "Organization",

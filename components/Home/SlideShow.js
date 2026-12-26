@@ -11,7 +11,9 @@ const Slideshow = () => {
   };
 
   const slide = {
-    src: "/images/hero-banner.webp",
+    src: "/images/hero-dashboard.webp",
+    srcSet: "/images/hero-dashboard-mobile.webp 800w, /images/hero-dashboard.webp 1600w",
+    sizes: "100vw",
     alt: "PJSoftTech ERP and CRM Software Pune",
     url: "/income-expenses-management-system",
   };
@@ -21,11 +23,14 @@ const Slideshow = () => {
       <div className={styles.slideContent}>
         <img
           src={slide.src}
+          srcSet={slide.srcSet}
+          sizes={slide.sizes}
           alt={slide.alt}
-          width={642}
-          height={350}
+          width={1600}
+          height={1200}
           className={styles.size}
           loading="eager"
+          decoding="async"
           fetchPriority="high"
         />
         <div className={styles.gradientOverlay}></div>
