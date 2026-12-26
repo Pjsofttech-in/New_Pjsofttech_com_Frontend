@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "zip": "bestzip --no-follow-sym-links next-app.zip .next public package.json package-lock.json",
+    "zip": "bestzip --no-follow-sym-links pjsofttech-frontend.zip app components Navbar assets public package.json package-lock.json next.config.mjs netlify.toml eslint.config.mjs jsconfig.json router-compat.js styles.css Navbar.css demo.css .gitignore README.md",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
