@@ -823,9 +823,9 @@ const Footer = () => {
 
       <div
         className="container-fluid d-block d-md-block d-lg-none text-center p-1"
-        style={{ backgroundColor: "#269DD7" }}
+        style={{ backgroundColor: "#269DD7", maxWidth: "100%", overflowX: "hidden" }}
       >
-        <div className="row text-center p-1">
+        <div className="row mx-0 text-center p-1">
           <div className="col-md-4">
             <div className="text-center mb-3">
               <img

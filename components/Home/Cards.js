@@ -219,9 +219,11 @@ const Cards = () => {
             <Button
               component={Link}
               href={card.link}
+              aria-label={`Read More about ${card.title}`}
               className={styles.readMore}
             >
               Read More
+              <span className="visually-hidden"> about {card.title}</span>
             </Button>
           </div>
         </div>

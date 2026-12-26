@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import EmotionRegistry from "./EmotionRegistry";
 import Navbar from "../Navbar/Navbar";
 import Footer from "./Footer/Footer";
 import ScrollToTop from "./ScrollToTop";
@@ -11,7 +12,7 @@ export default function SiteShell({ children }) {
 	const hideChrome = pathname === "/login-page";
 
 	return (
-		<>
+		<EmotionRegistry>
 			<a href="#main" className="skip-link">
 				Skip to content
 			</a>
@@ -22,6 +23,6 @@ export default function SiteShell({ children }) {
 			</main>
 			{!hideChrome && <Footer />}
 			<ScrollToTopButton />
-		</>
+		</EmotionRegistry>
 	);
 }

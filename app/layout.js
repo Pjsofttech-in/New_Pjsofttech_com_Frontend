@@ -1,7 +1,5 @@
 import { Poppins, Raleway } from "next/font/google";
 import "bootstrap/dist/css/bootstrap.min.css";
-import "slick-carousel/slick/slick.css";
-import "slick-carousel/slick/slick-theme.css";
 import "swiper/css";
 import "swiper/css/navigation";
 import "aos/dist/aos.css";
@@ -138,6 +136,11 @@ const organizationSchema = {
         postalCode: "411002",
         addressCountry: "IN",
       },
+      geo: {
+        "@type": "GeoCoordinates",
+        latitude: 18.5042529,
+        longitude: 73.8547188,
+      },
       sameAs: [
         "https://www.linkedin.com/company/pjsofttech/",
         "https://www.facebook.com/profile.php?id=61552852447856",
@@ -174,16 +177,13 @@ const organizationSchema = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${poppins.variable} ${raleway.variable}`}>
-      <head>
-        <link rel="dns-prefetch" href="https://pjsofttech.com" />
+      <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(organizationSchema),
           }}
         />
-      </head>
-      <body>
         <SiteShell>{children}</SiteShell>
       </body>
     </html>
