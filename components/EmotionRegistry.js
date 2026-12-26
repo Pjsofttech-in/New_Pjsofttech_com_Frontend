@@ -4,6 +4,18 @@ import React, { useState } from "react";
 import { useServerInsertedHTML } from "next/navigation";
 import createCache from "@emotion/cache";
 import { CacheProvider } from "@emotion/react";
+import { ThemeProvider, createTheme } from "@mui/material/styles";
+
+const brandTheme = createTheme({
+  palette: {
+    primary: { main: "#269DD7" },
+    secondary: { main: "#FFBF00" },
+  },
+  typography: {
+    fontFamily: 'var(--font-poppins), "Poppins", sans-serif',
+    button: { textTransform: "none" },
+  },
+});
 
 export default function EmotionRegistry({ children }) {
   const [{ cache, flush }] = useState(() => {
@@ -42,5 +54,9 @@ export default function EmotionRegistry({ children }) {
     );
   });
 
-  return <CacheProvider value={cache}>{children}</CacheProvider>;
+  return (
+    <CacheProvider value={cache}>
+      <ThemeProvider theme={brandTheme}>{children}</ThemeProvider>
+    </CacheProvider>
+  );
 }

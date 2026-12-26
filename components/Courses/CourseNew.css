@@ -293,7 +293,7 @@
   
   .partner-keyfeatures {
       padding: 60px 0;
-      font-family: Arial, sans-serif;
+      font-family: var(--font-poppins), "Poppins", sans-serif;
     }
     
     .section-title h2 {

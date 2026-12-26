@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import AOS from "aos";
@@ -45,7 +45,7 @@ const theme = createTheme({
     secondary: { main: "#FFBF00" },
   },
   typography: {
-    fontFamily: "'Inter', sans-serif",
+    fontFamily: "var(--font-poppins), Poppins, sans-serif",
     button: { textTransform: "none" },
   },
 });

@@ -1,8 +1,8 @@
 .section {
   padding: 56px 0;
   background: #ffffff;
-  font-family: "Poppins", "Inter", sans-serif;
-  color: #0b1220;
+  font-family: var(--font-poppins), "Poppins", sans-serif;
+  color: #334155;
 }
 
 .title {
@@ -85,9 +85,9 @@
 
 .section {
   padding: 64px 0;
-  background: #fafafa;
-  font-family: "Poppins", "Inter", sans-serif;
-  color: #0b1220;
+  background: #f8fbfd;
+  font-family: var(--font-poppins), "Poppins", sans-serif;
+  color: #334155;
 }
 
 .inner {
@@ -99,9 +99,9 @@
 .heading {
   text-align: center;
   font-size: 34px;
-  font-weight: 500;
+  font-weight: 700;
   margin-top: 60px;
-  color: #0b1220;
+  color: #0083B9;
 }
 
 /* grid: 5 columns on wide screens like your reference */
@@ -214,7 +214,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(120deg, #007bff, #00c6ff, #007bff);
+  background: linear-gradient(120deg, #0083B9, #269DD7, #0083B9);
   opacity: 0;
   transition: opacity 0.35s ease;
   border-radius: 40px;
@@ -236,7 +236,7 @@
 }
 
 .active {
-  background: linear-gradient(120deg, #007bff, #00c6ff, #007bff);
+  background: linear-gradient(120deg, #0083B9, #269DD7, #0083B9);
   color: white;
   transform: scale(1.05);
 }
@@ -248,7 +248,7 @@
 }
 
 .moduleHeading {
-  color: #007bff;
+  color: #0083B9;
   font-size: 2.3rem;
   font-weight: 700;
 }
@@ -256,7 +256,7 @@
 .headingUnderline {
   width: 80px;
   height: 3px;
-  background-color: #007bff;
+  background-color: #269DD7;
   border-radius: 3px;
   margin: 0 auto 25px;
 }

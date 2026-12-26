@@ -48,7 +48,7 @@
   }
   
   .blog-card-content {
-    font-family: "Verdana", sans-serif;
+    font-family: var(--font-raleway), "Raleway", sans-serif;
     color: #333;
     line-height: 1.6;
     text-align: justify;

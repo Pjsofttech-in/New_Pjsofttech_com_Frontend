@@ -4,7 +4,7 @@
   background: linear-gradient(180deg,#f7fbff 0%, #ffffff 40%);
   min-height: 100vh;
   box-sizing: border-box;
-  font-family: "Poppins", "Inter", sans-serif;
+  font-family: var(--font-poppins), "Poppins", sans-serif;
 }
 
 .card {
@@ -20,8 +20,8 @@
 .title {
   margin: 0 0 6px;
   font-size: 22px;
-  font-weight: 800;
-  color: #0b1630;
+  font-weight: 700;
+  color: #0083B9;
 }
 
 .subtitle {
