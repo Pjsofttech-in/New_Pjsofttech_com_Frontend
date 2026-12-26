@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "zip": "bestzip --no-follow-sym-links next-app.zip .next public package.json package-lock.json",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -26,11 +27,11 @@
     "framer-motion": "^12.43.0",
     "html2canvas": "^1.4.1",
     "jquery": "^3.7.1",
-    "jspdf": "^2.5.2",
+    "jspdf": "^4.2.1",
     "ldrs": "^1.1.9",
     "lucide-react": "^0.548.0",
     "mdb-react-ui-kit": "^8.0.0",
-    "next": "16.3.3",
+    "next": "^16.5.3",
     "num-to-words": "^0.2.1",
     "react": "^18.3.1",
     "react-bootstrap": "^2.10.10",
@@ -43,12 +44,14 @@
     "react-toastify": "^11.1.0",
     "slick-carousel": "^1.8.1",
     "sweetalert2": "^11.26.25",
-    "swiper": "^11.2.10",
+    "swiper": "^14.5.0",
     "wowjs": "^1.1.3",
     "yup": "^1.7.1"
   },
   "devDependencies": {
+    "bestzip": "^3.0.0",
     "eslint": "^9",
-    "eslint-config-next": "16.3.3"
+    "eslint-config-next": "16.3.3",
+    "npm-build-zip": "^1.0.4"
   }
 }
