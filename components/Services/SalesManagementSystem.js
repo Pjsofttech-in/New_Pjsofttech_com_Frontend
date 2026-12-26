@@ -104,7 +104,7 @@ const blogs = [
     id: 6,
     title: <span style={{ fontSize: "16px" }}>Sales Analytics</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6k3BqyH3v9RH6OYngmQRCR3XLPwEwCHqgvg&s",
+      "/images/services/enquiry.webp",
     group: "Reports",
   },
   {
@@ -129,7 +129,7 @@ const blogs = [
     id: 10,
     title: <span style={{ fontSize: "16px" }}>Invoice Management</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPJi8W16NqQlA9udvKtKcOhdwyIYln3VXuxw&s",
+      "/images/services/enquiry.webp",
     group: "Sales",
   },
   {

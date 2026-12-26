@@ -61,7 +61,7 @@
 //         id: 1,
 //         title: <span>School Management </span>,
 //         image:
-//             "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvuMHQrO7Cr9oHuth7Bd8D3GZNSEe-CsUbxQDvYTKmP1DXJLSeCydMhyWozVr_g44rQdU&usqp=CAU",
+//             "/images/services/school.webp",
 //         group: "Managements",
 //     },
 //     {
@@ -159,7 +159,7 @@
 //         id: 15,
 //         title: <span>Online Registration</span>,
 //         image:
-//             "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSurWCxVgOvi_pgm0fKUm4ObWAdFMt9Cj1bjw&s",
+//             "/images/services/school.webp",
 //         group: "Communications",
 //     },
 
@@ -167,7 +167,7 @@
 //         id: 16,
 //         title: <span>Fee Management</span>,
 //         image:
-//             "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVnJqnk5yfcc_WRfjKIRBIrs00fCJdnqphLA&s",
+//             "/images/services/school.webp",
 //         group: "Managements",
 //     },
 //     {
@@ -210,7 +210,7 @@
 //         id: 22,
 //         title: <span> ID Card Creator</span>,
 //         image:
-//             "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOGDvsaBAwJ8HMsl4s8KmuzKJ0ZCQk_fxSB2tLYJiCwcBq0mqTsjcI-z5uLFOTSyollRk&usqp=CAU",
+//             "/images/services/school.webp",
 //         group: "Managements",
 //     },
 
@@ -442,7 +442,7 @@
 //     {
 //         id: 55,
 //         title: <span>Conduct Management</span>,
-//         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLhMdELN5QfNCvU3XorN9jUbAKXJFsCCJdzw&s",
+//         image: "/images/services/school.webp",
 //         group: "Admissions",
 //     },
 //     {
@@ -2077,7 +2077,7 @@ const blogs = [
         id: 1,
         title: <span>School Management </span>,
         image:
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvuMHQrO7Cr9oHuth7Bd8D3GZNSEe-CsUbxQDvYTKmP1DXJLSeCydMhyWozVr_g44rQdU&usqp=CAU",
+            "/images/services/school.webp",
         group: "Managements",
     },
     {
@@ -2175,7 +2175,7 @@ const blogs = [
         id: 15,
         title: <span>Online Registration</span>,
         image:
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSurWCxVgOvi_pgm0fKUm4ObWAdFMt9Cj1bjw&s",
+            "/images/services/school.webp",
         group: "Communications",
     },
 
@@ -2183,7 +2183,7 @@ const blogs = [
         id: 16,
         title: <span>Fee Management</span>,
         image:
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVnJqnk5yfcc_WRfjKIRBIrs00fCJdnqphLA&s",
+            "/images/services/school.webp",
         group: "Managements",
     },
     {
@@ -2226,7 +2226,7 @@ const blogs = [
         id: 22,
         title: <span> ID Card Creator</span>,
         image:
-            "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOGDvsaBAwJ8HMsl4s8KmuzKJ0ZCQk_fxSB2tLYJiCwcBq0mqTsjcI-z5uLFOTSyollRk&usqp=CAU",
+            "/images/services/school.webp",
         group: "Managements",
     },
 
@@ -2458,7 +2458,7 @@ const blogs = [
     {
         id: 55,
         title: <span>Conduct Management</span>,
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLhMdELN5QfNCvU3XorN9jUbAKXJFsCCJdzw&s",
+        image: "/images/services/school.webp",
         group: "Admissions",
     },
     {

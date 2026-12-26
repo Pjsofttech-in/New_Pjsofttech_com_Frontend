@@ -145,7 +145,7 @@ const blogs = [
     group: "Test Management",
     title: <span style={{ fontSize: "16px" }}>Question Bank Management</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEcNXG_k6Z_Y9v13OTF9UpwCj1I79vxJKiOU5qUJQHvs1rfGfYdcAHOZdRoLpIiln-6-g&usqp=CAU",
+      "/images/services/exam.webp",
   },
   {
     id: 13,
@@ -159,7 +159,7 @@ const blogs = [
     group: "Analytics",
     title: <span style={{ fontSize: "16px" }}>Result Analysis</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6k3BqyH3v9RH6OYngmQRCR3XLPwEwCHqgvg&s",
+      "/images/services/exam.webp",
   },
   {
     id: 15,
@@ -245,7 +245,7 @@ const blogs = [
     group: "Test Management",
     title: <span style={{ fontSize: "16px" }}>Question Import/Export</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsGDRYcRzqqs2z3dQvLhexXOeqrliewQiu1Q&s",
+      "/images/services/exam.webp",
   },
   {
     id: 27,
@@ -266,7 +266,7 @@ const blogs = [
     group: "Support",
     title: <span style={{ fontSize: "16px" }}>Audit Trail</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq6TI6W8pA4-_9yO3ACIH7mTua8gQFpg3Enw&s",
+      "/images/services/exam.webp",
   },
 ];
 const dashboardData = [

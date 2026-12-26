@@ -202,7 +202,7 @@ const blogs = [
   {
     id: 21,
     title: "Document Management",
-    image: "https://i.pinimg.com/736x/43/4b/6a/434b6aa63bc993d6afa1c9a7f012b78a.jpg",
+    image: "/images/services/studypoint.webp",
     group: "Managements",
   },
   {
@@ -335,7 +335,7 @@ const blogs = [
   {
     id: 43,
     title: "StudyPoint Feedback Reporting Analytics",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfsJ058P7MPoAdMN-nF3vj46nFUo35dwwo7Q&s",
+    image: "/images/services/studypoint.webp",
     group: "Report & Analytics",
   },
   {
@@ -1061,7 +1061,7 @@ const StudyPointManagementSystem = () => {
           >
             <Grid item xs={12} md={6} order={{ xs: 2, md: 1 }}>
               <motion.img
-                src="https://topwebpro.co.uk/wp-content/uploads/2023/02/inventory-management.gif"
+                src="/images/services/studypoint.webp"
                 alt="Study Point Information System"
                 style={{
                   width: "100%",

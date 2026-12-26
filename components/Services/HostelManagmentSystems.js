@@ -494,7 +494,7 @@ const blogs = [
   {
     id: 64,
     title: "Hostel Feedback Reporting Analytics",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfsJ058P7MPoAdMN-nF3vj46nFUo35dwwo7Q&s",
+    image: "/images/services/hostel.webp",
     group: "Report & Analytics",
   },
   {

@@ -167,7 +167,7 @@ const blogs = [
       <span style={{ fontSize: "16px" }}> Real-Time Payment Tracking</span>
     ),
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcFwQohKB4mneDtGnVtzuPkN-0iczxDTc5hg&s",
+      "/images/services/fees.webp",
     group: "Payments",
   },
   {

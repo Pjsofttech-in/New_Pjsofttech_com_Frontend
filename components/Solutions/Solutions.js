@@ -31,7 +31,6 @@ export const servicesData = [
 
         content:
           "Yashoda Publication is a publisher of books for various recruitment exams, including BMC, Railway NTPC, Police, Vanrakshak, Talathi, and more. Their books are available in Marathi and English. ",
-        link: "https://yashodapublication.com/",
       },
 
       {
@@ -65,8 +64,6 @@ export const servicesData = [
           "https://media.licdn.com/dms/image/v2/D4D12AQGMagqHytV0LA/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1678788381212?e=2147483647&v=beta&t=gysjYEM2aMmC-ZELvUsyK1jscXlxp3DHRzFYMjadAPM",
         content:
           "Yashoda Publication is a publisher of books for various recruitment exams, including BMC, Railway NTPC, Police, Vanrakshak, Talathi, and more. Their books are available in Marathi and English.",
-        email: "admin@gmail.com",
-        password: "admin@123",
       },
 
       {
@@ -75,8 +72,6 @@ export const servicesData = [
           "https://exatosoftware.com/wp-content/uploads/2024/11/make-app.jpg",
         content:
           "An ebook (short for electronic book), also spelled as e-book or eBook, is a book publication made available in electronic form, consisting of text, images, or both, readable on the flat-panel display of computers or other electronic devices.",
-        email: " urmilashinde6472@gmail.com ",
-        password: "Urmila123",
       },
 
       {
@@ -85,8 +80,6 @@ export const servicesData = [
           "https://img.freepik.com/free-vector/human-hand-holding-mobile-phone-with-text-messages_74855-6531.jpg?w=360",
         content:
           "A 'Shipping System' is a computerized system that provides information about due date commitments, schedules carriers, generates packing slips and shipping labels, tracks shipping information, estimates shipment cube and weight, and automates customs and dangerous goods documents.",
-        email: " mahajanpadam@gmail.com ",
-        password: "Padam@1212",
       },
     ],
   },
@@ -123,8 +116,7 @@ export const servicesData = [
 
   {
     title: "CRM Development",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLmGdYUTGKDqUMjBES35qT9v7ac1sxAxdhow&s",
+    image: "/images/services/crm.webp",
     content:
       "At PJSoftTech, we offer comprehensive web development services to bring your digital vision to life. Our team combines cutting-edge technologies, industry best practices, and creative innovation to deliver exceptional websites and web applications tailored to your needs.  Our front-end developers specialize in crafting engaging user interfaces and seamless user experiences using HTML, CSS, and JavaScript. With a keen eye for design and usability, we ensure that your website or web application not only looks stunning but also delivers intuitive navigation and interaction.",
 
@@ -160,8 +152,7 @@ export const servicesData = [
 
   {
     title: "ERP Development",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROHG5xqOenO9hJ8jnNDe9MXvP6IJR5-EGWJw&s",
+    image: "/images/services/dashboard.webp",
     content:
       "At PJSoftTech, we offer comprehensive web development services to bring your digital vision to life. Our team combines cutting-edge technologies, industry best practices, and creative innovation to deliver exceptional websites and web applications tailored to your needs. Our front-end developers specialize in crafting engaging user interfaces and seamless user experiences using HTML, CSS, and JavaScript. With a keen eye for design and usability, we ensure that your website or web application not only looks stunning but also delivers intuitive navigation and interaction.",
 

@@ -291,14 +291,14 @@ const blogs = [
     id: 35,
     title: <span>Online Registration</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSurWCxVgOvi_pgm0fKUm4ObWAdFMt9Cj1bjw&s",
+      "/images/services/income.webp",
     group: "Admissions",
   },
   {
     id: 36,
     title: <span>Fee Reminder</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVnJqnk5yfcc_WRfjKIRBIrs00fCJdnqphLA&s",
+      "/images/services/income.webp",
     group: "Admissions",
   },
   {
@@ -312,7 +312,7 @@ const blogs = [
     id: 38,
     title: <span> ID Card Creator</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOGDvsaBAwJ8HMsl4s8KmuzKJ0ZCQk_fxSB2tLYJiCwcBq0mqTsjcI-z5uLFOTSyollRk&usqp=CAU",
+      "/images/services/income.webp",
     group: "Admissions",
   },
   {
@@ -527,7 +527,7 @@ const blogs = [
   {
     id: 44,
     title: "Inventory Feedback Reporting Analytics",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfsJ058P7MPoAdMN-nF3vj46nFUo35dwwo7Q&s",
+    image: "/images/services/income.webp",
     group: "Report & Analytics",
   },
   {

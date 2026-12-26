@@ -4,12 +4,6 @@ import LockIcon from "@mui/icons-material/Lock";
 import SpeedIcon from "@mui/icons-material/Speed";
 import CreditCardIcon from "@mui/icons-material/CreditCard";
 
-const paymentIcons = [
-  { src: "https://upload.wikimedia.org/wikipedia/commons/4/41/Visa_Logo.png", alt: "Visa" },
-  { src: "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg", alt: "Mastercard" },
-  
-];
-
 const features = [
   {
     icon: <LockIcon fontSize="large" />,
@@ -21,7 +15,7 @@ const features = [
     icon: <SpeedIcon fontSize="large" />,
     bgColor: "#FFF3CF",
     title: "Blazing Fast",
-    description: "Turbo-charged performance to boost your conversions",
+    description: "Turbo-charged performance to simplify your institutional workflows.",
   },
   {
     icon: <CreditCardIcon fontSize="large" />,
@@ -32,8 +26,8 @@ const features = [
   {
     icon: <CreditCardIcon fontSize="large" />,
     bgColor: "#D8F3DC",
-    title: "Aws Cloud",
-    description: "Turbo-charged performance to boost your conversions",
+    title: "Cloud Infrastructure",
+    description: "High-availability hosting for uninterrupted campus and business operations.",
   },
 ];
 
@@ -63,10 +57,16 @@ const Payments = () => {
                 </Typography>
               )}
               {index === 2 && (
-                <Box sx={{ display: "flex", mt: 1 }}>
-                  {paymentIcons.map((icon, idx) => (
-                    <img key={idx} src={icon.src} alt={icon.alt} style={{ width: 40, marginRight: 8 }} />
-                  ))}
+                <Box sx={{ display: "flex", alignItems: "center", gap: 1, mt: 1 }}>
+                  <svg width="46" height="28" viewBox="0 0 46 28" role="img" aria-label="Visa">
+                    <rect width="46" height="28" rx="4" fill="#1A1F71" />
+                    <text x="23" y="19" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="700" fontFamily="Arial, sans-serif">VISA</text>
+                  </svg>
+                  <svg width="46" height="28" viewBox="0 0 46 28" role="img" aria-label="Mastercard">
+                    <rect width="46" height="28" rx="4" fill="#F8FAFC" stroke="#E2E8F0" />
+                    <circle cx="18" cy="14" r="8" fill="#EB001B" />
+                    <circle cx="28" cy="14" r="8" fill="#F79E1B" fillOpacity="0.88" />
+                  </svg>
                 </Box>
               )}
             </Box>

@@ -1,5 +1,6 @@
 "use client";
 import React, { useEffect, useState, useRef } from "react";
+import Link from "next/link";
 import {
   Card,
   CardContent,
@@ -672,13 +673,11 @@ const Career = () => {
               />
               <Box sx={{ display: "flex", justifyContent: "center", mt: 3 }}>
                 <Button
+                  component={Link}
+                  href="/career-post"
                   variant="contained"
                   color="secondary"
-                  borderRadius={4}
-                  href="https://fasthire.in/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  sx={{ fontWeight: "bold", fontSize: "1rem", px: 4 }}
+                  sx={{ fontWeight: "bold", fontSize: "1rem", px: 4, borderRadius: 4 }}
                 >
                   Explore Jobs
                 </Button>

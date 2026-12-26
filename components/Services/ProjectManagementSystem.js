@@ -155,7 +155,7 @@ const blogs = [
     id: 14,
     title: "Leader Dashboards",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRus8a2kPzeOdzXSX229B8mwFThQ-_i5k2zGHn22_4AOfAgUXhrTOWXlJiprSOQM76SIQs&usqp=CAU",
+      "/images/services/project.webp",
     group: "Dashboard",
   },
   {
@@ -218,13 +218,13 @@ const blogs = [
     id: 23,
     title: "Communication Tools",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRplDMeuuwehEL7vIYGmrr3FrGqzzxNraxF1Q&s",
+      "/images/services/project.webp",
     group: "Communications",
   },
   {
     id: 24,
     title: "Document Management",
-    image: "https://i.pinimg.com/736x/43/4b/6a/434b6aa63bc993d6afa1c9a7f012b78a.jpg",
+    image: "/images/services/project.webp",
     group: "Support",
   },
   {
@@ -336,7 +336,7 @@ const blogs = [
   {
     id: 41,
     title: "Project Feedback Reporting Analytics",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfsJ058P7MPoAdMN-nF3vj46nFUo35dwwo7Q&s",
+    image: "/images/services/project.webp",
     group: "Report & Analytics",
   },
   {
@@ -414,7 +414,7 @@ const subfeatures = [
     title: "Document Management",
     detail:
       "Store, organize, and share project documents securely within the system.",
-    image: "https://i.pinimg.com/736x/43/4b/6a/434b6aa63bc993d6afa1c9a7f012b78a.jpg",
+    image: "/images/services/project.webp",
   },
   {
     title: "Mobile Accessibility",
@@ -956,7 +956,7 @@ const ProjectManagementSystem = () => {
           >
             <Grid item xs={12} md={6} order={{ xs: 2, md: 1 }}>
               <motion.img
-                src="https://myblog.compuzoft.com/wp-content/uploads/2018/07/Gif-for-Blog-PrjMgmtgif.gif"
+                src="/images/services/project.webp"
                 alt="Project Information System"
                 style={{
                   width: "100%",

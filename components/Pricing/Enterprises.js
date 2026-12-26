@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import {
   Box,
   Typography,
@@ -55,6 +56,8 @@ const Enterprises = () => {
           custom-built features.
         </Typography>
         <Button
+          component={Link}
+          href="/contact-us"
           variant="contained"
           sx={{
             backgroundColor: "black",
@@ -70,8 +73,8 @@ const Enterprises = () => {
           Get in touch
         </Button>
         <Typography
-          component="a"
-          href="#"
+          component={Link}
+          href="/solutions"
           sx={{
             ml: 2,
             textDecoration: "underline",

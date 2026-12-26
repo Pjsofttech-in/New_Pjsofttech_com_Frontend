@@ -210,14 +210,14 @@ const blogs = [
     id: 26,
     title: "Order Management",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmox_93TWFXvJwPgeW2_GsoZVwpgN4NoBlLQ&s",
+      "/images/services/shipment.webp",
     group: "Managements",
   },
   {
     id: 27,
     title: "Transport Management",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjXi2C1K9-JOhH3Zv7bouPKJQJqvpUYUcQig&s",
+      "/images/services/shipment.webp",
     group: "Managements",
   },
   {
@@ -328,7 +328,7 @@ const blogs = [
   {
     id: 44,
     title: "Shipment Feedback Reporting Analytics",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfsJ058P7MPoAdMN-nF3vj46nFUo35dwwo7Q&s",
+    image: "/images/services/shipment.webp",
     group: "Report & Analytics",
   },
   {
@@ -391,7 +391,7 @@ export const subfeatures = [
   {
     title: "Invoice Generation",
     detail: "Automatically generate invoices for each shipment and integrate with accounting systems.",
-    image: "https://cdn-icons-png.flaticon.com/512/2886/2886661.png"
+    image: "/images/services/income.webp"
   },
   {
     title: "Return Management",
@@ -905,7 +905,7 @@ const ShippmentManagementSystem = () => {
             </Grid>
             <Grid item xs={12} md={6}>
               <motion.img
-                src="https://www.lpcloudlabs.com/assets/images/bg/logistics.gif"
+                src="/images/services/shipment.webp"
                 alt="Shipment Management"
                 style={{
                   width: "100%",
@@ -939,7 +939,7 @@ const ShippmentManagementSystem = () => {
             <Grid item xs={12} md={6} order={{ xs: 2, md: 1 }}>
               <motion.img
                 // src="https://assets-v2.lottiefiles.com/a/2681c568-1188-11ee-b933-53168cfaa024/ednXx8k3Un.gif"
-                src="https://www.poweredbyasl.com/s/HomePage_V3.gif"
+                src="/images/services/shipment.webp"
                 alt="Shipment Information System"
                 style={{
                   width: "100%",

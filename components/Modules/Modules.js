@@ -37,62 +37,62 @@ const modules = [
     { title: "Employee Portal", icon: "employee", link: "https://pjsofttech.in/layringemployeeuser/", category: "Web Portal" },
     { title: "Academy Teacher Portal", icon: "academy", link: "https://pjsofttech.in/admission-teacher/", category: "Web Portal" },
     { title: "Academy Student Portal", icon: "student", link: "https://pjsofttech.in/admissionuser/", category: "Web Portal" },
-    { title: "Academy Parent Portal", icon: "school", link: "", category: "Web Portal" },
+    { title: "Academy Parent Portal", icon: "school", link: "/login-page", category: "Web Portal" },
     { title: "School Teacher Portal", icon: "school", link: "https://pjsofttech.in/studentteacher/", category: "Web Portal" },
     { title: "School Student Portal", icon: "school", link: "https://pjsofttech.in/layringstudentuser/", category: "Web Portal" },
-    { title: "School Parent Portal", icon: "school", link: "", category: "Web Portal" },
+    { title: "School Parent Portal", icon: "school", link: "/login-page", category: "Web Portal" },
     { title: "Studypoint User Portal", icon: "studypoint", link: "https://pjsofttech.in/studypointuser/", category: "Web Portal" },
-    { title: "Project Member Portal", icon: "project", link: "", category: "Web Portal" },
+    { title: "Project Member Portal", icon: "project", link: "https://pjsofttech.in/projectuser", category: "Web Portal" },
     { title: "Project Leader Portal", icon: "project", link: "https://pjsofttech.in/layringprojectmember/", category: "Web Portal" },
-    { title: "Hostel User Portal", icon: "hostel", link: "", category: "Web Portal" },
+    { title: "Hostel User Portal", icon: "hostel", link: "/hostel-managment-system", category: "Web Portal" },
 
 
     // Mobile apps
-    { title: "SuperAdmin App", icon: "admin", link: "", category: "Android App" },
-    { title: "Attendance App", icon: "attendance", link: "", category: "Android App" },
-    { title: "Employee App", icon: "employee", link: "", category: "Android App" },
-    { title: "Admission App", icon: "admission", link: "", category: "Android App" },
-    { title: "Academy Teacher App", icon: "teacher", link: "", category: "Android App" },
-    { title: "Academy Student App", icon: "Student", link: "", category: "Android App" },
-    { title: "Academy Parent App", icon: "parent", link: "", category: "Android App" },
-    { title: "School Teacher App", icon: "school", link: "", category: "Android App" },
-    { title: "School Student App", icon: "student", link: "", category: "Android App" },
-    { title: "School Parent App", icon: "school", link: "", category: "Android App" },
-    { title: "Project Admin App", icon: "admin", link: "", category: "Android App" },
-    { title: "Project Leader App", icon: "project", link: "", category: "Android App" },
-    { title: "Project Member App", icon: "admin", link: "", category: "Android App" },
-    { title: "Study Point Admin App", icon: "admin", link: "", category: "Android App" },
-    { title: "Study Point User App", icon: "user", link: "", category: "Android App" },
-    { title: "Hostel Admin App", icon: "hostel", link: "", category: "Android App" },
-    { title: "Hostel User App", icon: "hostel", link: "", category: "Android App" },
-    { title: "Sales Super Manager App", icon: "sales", link: "", category: "Android App" },
-    { title: "Sales Manager App", icon: "manager", link: "", category: "Android App" },
-    { title: "Sales Excutive App", icon: "sales", link: "", category: "Android App" },
-    { title: "Visitor Management App", icon: "admin", link: "", category: "Android App" },
+    { title: "SuperAdmin App", icon: "admin", link: "https://pjsofttech.in/admin-app/", category: "Android App" },
+    { title: "Attendance App", icon: "attendance", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Employee App", icon: "employee", link: "https://pjsofttech.in/employee-app/", category: "Android App" },
+    { title: "Admission App", icon: "admission", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Academy Teacher App", icon: "teacher", link: "https://pjsofttech.in/Academy-Teacher-App/", category: "Android App" },
+    { title: "Academy Student App", icon: "Student", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Academy Parent App", icon: "parent", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "School Teacher App", icon: "school", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "School Student App", icon: "student", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "School Parent App", icon: "school", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Project Admin App", icon: "admin", link: "https://pjsofttech.in/project/app/", category: "Android App" },
+    { title: "Project Leader App", icon: "project", link: "https://pjsofttech.in/project/app/", category: "Android App" },
+    { title: "Project Member App", icon: "admin", link: "https://pjsofttech.in/project/app/", category: "Android App" },
+    { title: "Study Point Admin App", icon: "admin", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Study Point User App", icon: "user", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Hostel Admin App", icon: "hostel", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Hostel User App", icon: "hostel", link: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN", category: "Android App" },
+    { title: "Sales Super Manager App", icon: "sales", link: "https://pjsofttech.in/esales/app/", category: "Android App" },
+    { title: "Sales Manager App", icon: "manager", link: "https://pjsofttech.in/esales/app/", category: "Android App" },
+    { title: "Sales Excutive App", icon: "sales", link: "https://pjsofttech.in/esales/app/", category: "Android App" },
+    { title: "Visitor Management App", icon: "admin", link: "/contact-us", category: "Android App" },
 
 
 //IOS APP
-    { title: "SuperAdmin App", icon: "admin", link: "#", category: "iOS App" },
-    { title: "Attendance App", icon: "attendance", link: "", category: "iOS App" },
-    { title: "Employee App", icon: "employee", link: "", category: "iOS App" },
-    { title: "Admission App", icon: "admission", link: "", category: "iOS App" },
-    { title: "Academy Teacher App", icon: "academy", link: "#", category: "iOS App" },
-    { title: "Academy Student App", icon: "Student", link: "", category: "iOS App" },
-    { title: "Academy Parent App", icon: "parent", link: "", category: "iOS App" },
-    { title: "School Teacher App", icon: "school", link: "", category: "iOS App" },
-    { title: "School Student App", icon: "student", link: "", category: "iOS App" },
-    { title: "School Parent App", icon: "school", link: "", category: "iOS App" },
-    { title: "Project Admin App", icon: "admin", link: "", category: "iOS App" },
-    { title: "Project Leader App", icon: "project", link: "", category: "iOS App" },
-    { title: "Project Member App", icon: "admin", link: "", category: "iOS App" },
-    { title: "Study Point Admin App", icon: "admin", link: "", category: "iOS App" },
-    { title: "Study Point User App", icon: "user", link: "", category: "iOS App" },
-    { title: "Hostel Admin App", icon: "hostel", link: "", category: "iOS App" },
-    { title: "Hostel User App", icon: "hostel", link: "", category: "iOS App" },
-    { title: "Sales Super Manager App", icon: "sales", link: "", category: "iOS App" },
-    { title: "Sales Manager App", icon: "manager", link: "", category: "iOS App" },
-    { title: "Sales Excutive App", icon: "sales", link: "", category: "iOS App" },
-    { title: "Visitor Management App", icon: "admin", link: "", category: "iOS App" },
+    { title: "SuperAdmin App", icon: "admin", link: "/contact-us", category: "iOS App" },
+    { title: "Attendance App", icon: "attendance", link: "/contact-us", category: "iOS App" },
+    { title: "Employee App", icon: "employee", link: "/contact-us", category: "iOS App" },
+    { title: "Admission App", icon: "admission", link: "/contact-us", category: "iOS App" },
+    { title: "Academy Teacher App", icon: "academy", link: "/contact-us", category: "iOS App" },
+    { title: "Academy Student App", icon: "Student", link: "/contact-us", category: "iOS App" },
+    { title: "Academy Parent App", icon: "parent", link: "/contact-us", category: "iOS App" },
+    { title: "School Teacher App", icon: "school", link: "/contact-us", category: "iOS App" },
+    { title: "School Student App", icon: "student", link: "/contact-us", category: "iOS App" },
+    { title: "School Parent App", icon: "school", link: "/contact-us", category: "iOS App" },
+    { title: "Project Admin App", icon: "admin", link: "/contact-us", category: "iOS App" },
+    { title: "Project Leader App", icon: "project", link: "/contact-us", category: "iOS App" },
+    { title: "Project Member App", icon: "admin", link: "/contact-us", category: "iOS App" },
+    { title: "Study Point Admin App", icon: "admin", link: "/contact-us", category: "iOS App" },
+    { title: "Study Point User App", icon: "user", link: "/contact-us", category: "iOS App" },
+    { title: "Hostel Admin App", icon: "hostel", link: "/contact-us", category: "iOS App" },
+    { title: "Hostel User App", icon: "hostel", link: "/contact-us", category: "iOS App" },
+    { title: "Sales Super Manager App", icon: "sales", link: "/contact-us", category: "iOS App" },
+    { title: "Sales Manager App", icon: "manager", link: "/contact-us", category: "iOS App" },
+    { title: "Sales Excutive App", icon: "sales", link: "/contact-us", category: "iOS App" },
+    { title: "Visitor Management App", icon: "admin", link: "/contact-us", category: "iOS App" },
 
 ];
 
@@ -360,7 +360,7 @@ const Modules = () => {
                 >
                     {filteredModules.map((m) => (
                         <motion.div
-                            key={m.title}
+                            key={`${m.category}-${m.title}`}
                             className={styles.moduleCardGrid}
                             whileHover={{ scale: 1.03 }}
                             transition={{ type: "spring", stiffness: 200, damping: 18 }}
@@ -369,12 +369,26 @@ const Modules = () => {
                             <div className={styles.middleTitle}>{m.title}</div>
                             <div
                                 className={styles.rightIcon}
+                                role="button"
+                                tabIndex={0}
+                                aria-label={`Open ${m.title}`}
                                 onClick={() => {
                                     if (!m.link || m.link === "#") return;
                                     if (m.link.startsWith("http")) {
                                         window.open(m.link, "_blank", "noopener,noreferrer");
                                     } else {
                                         router.push(m.link);
+                                    }
+                                }}
+                                onKeyDown={(e) => {
+                                    if (e.key === "Enter" || e.key === " ") {
+                                        e.preventDefault();
+                                        if (!m.link || m.link === "#") return;
+                                        if (m.link.startsWith("http")) {
+                                            window.open(m.link, "_blank", "noopener,noreferrer");
+                                        } else {
+                                            router.push(m.link);
+                                        }
                                     }
                                 }}
                             >

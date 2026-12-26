@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { Box, Typography, Button, Container } from "@mui/material";
 import LocalMallIcon from "@mui/icons-material/LocalMall";
 
@@ -52,6 +53,8 @@ const HeroSection = () => {
           in 30 seconds.
         </Typography>
         <Button
+          component={Link}
+          href="/plan"
           variant="contained"
           sx={{
             backgroundColor: "#000",

@@ -10,14 +10,14 @@ import style from "./Solutions.module.css"
 export const blogPosts = [
     {
       title: "Software Development",
-      image: "https://i.pinimg.com/originals/2a/53/65/2a53651a35816f499270d8275fd5318f.gif",
+      image: "/images/services/dashboard.webp",
       content: "At PJSoftTech, we offer comprehensive web development services to bring your digital vision to life. Our team combines cutting-edge technologies, industry best practices, and creative innovation to deliver exceptional websites and web applications tailored to your needs. Our front-end developers specialize in crafting engaging user interfaces and seamless user experiences using HTML, CSS, and JavaScript. With a keen eye for design and usability, we ensure that your website or web application not only looks stunning but also delivers intuitive navigation and interaction.",
     
     },
 
     {
       title: "App Development",
-      image: "https://www.chawtechsolutions.com/wp-content/uploads/2019/03/senior-front-end-developer-openings-1.gif",
+      image: "/images/services/academy.webp",
       content: "At PJSoftTech, we offer comprehensive web development services to bring your digital vision to life. Our team combines cutting-edge technologies, industry best practices, and creative innovation to deliver exceptional websites and web applications tailored to your needs. Our front-end developers specialize in crafting engaging user interfaces and seamless user experiences using HTML, CSS, and JavaScript. With a keen eye for design and usability, we ensure that your website or web application not only looks stunning but also delivers intuitive navigation and interaction.",
     
     },
@@ -61,7 +61,7 @@ export const blogPosts = [
 
     {
       title: "ERP Development",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROHG5xqOenO9hJ8jnNDe9MXvP6IJR5-EGWJw&s",
+      image: "/images/services/dashboard.webp",
       content: "At PJSoftTech, we offer comprehensive web development services to bring your digital vision to life. Our team combines cutting-edge technologies, industry best practices, and creative innovation to deliver exceptional websites and web applications tailored to your needs. Our front-end developers specialize in crafting engaging user interfaces and seamless user experiences using HTML, CSS, and JavaScript. With a keen eye for design and usability, we ensure that your website or web application not only looks stunning but also delivers intuitive navigation and interaction.",
     },
     {
@@ -107,7 +107,7 @@ export const blogPosts = [
   export const blogPosts2 = [
     {
       title: "new  Development",
-      image: "https://www.chawtechsolutions.com/wp-content/uploads/2019/03/senior-front-end-developer-openings-1.gif",
+      image: "/images/services/crm.webp",
       content: "At PJSoftTech, we offer comprehensive web development services to bring your digital vision to life. Our team combines cutting-edge technologies, industry best practices, and creative innovation to deliver exceptional websites and web applications tailored to your needs. Our front-end developers specialize in crafting engaging user interfaces and seamless user experiences using HTML, CSS, and JavaScript. With a keen eye for design and usability, we ensure that your website or web application not only looks stunning but also delivers intuitive navigation and interaction.",
     },
     

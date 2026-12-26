@@ -239,7 +239,7 @@ const OnlineAdmissionSystem = () => {
               </div>
               <div className="col">
                 <h2 className="pt-4 pb-2 text-center fw-bold"><span className={styles.span}> Automating</span> the Admission Workflow</h2>
-                <img className={styles.Img1} data-aos="flip-left" src="https://www.paatham.in/assets/images/img/adm.png" alt="img"></img>
+                <img className={styles.Img1} data-aos="flip-left" src="/images/services/admission.webp" alt="img"></img>
               </div>
             </div>
           </div>

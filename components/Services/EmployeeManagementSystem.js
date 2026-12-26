@@ -404,7 +404,7 @@ const blogs = [
     id: 56,
     title: <span>Employee Department </span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDf6QJT1fboD8TLxjLyJesM4tjHPmx0mOLMA&s",
+      "/images/services/employee.webp",
     group: "Employee",
   },
   {
@@ -425,7 +425,7 @@ const blogs = [
     id: 59,
     title: <span>Employee Settlement Letter </span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4zOA67FjF8pk0kEFVonyZUWjRRtfMVHN4Rg&s",
+      "/images/services/employee.webp",
     group: "Employee",
   },
   {
@@ -656,7 +656,7 @@ const blogs = [
     id: 92,
     title: "Empluyee Leave Management",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDf6QJT1fboD8TLxjLyJesM4tjHPmx0mOLMA&s",
+      "/images/services/employee.webp",
     group: "Leave",
   },
   {
@@ -694,7 +694,7 @@ const blogs = [
   {
     id: 98,
     title: "Employee Feedback Reporting Analytics",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfsJ058P7MPoAdMN-nF3vj46nFUo35dwwo7Q&s",
+    image: "/images/services/employee.webp",
     group: "Report & Analytics",
   },
   {

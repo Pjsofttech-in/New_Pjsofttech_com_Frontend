@@ -58,7 +58,7 @@ const blogs = [
   {
     id: 2,
     title: "Project Tracking",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/project-management-3d-icon-png-download-10850633.png",
+    image: "/images/services/project.webp",
     group: "Projects",
   },
   {
@@ -88,13 +88,13 @@ const blogs = [
   {
     id: 7,
     title: "CRM Dashboard",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/crm-3d-icon-png-download-11791849.png",
+    image: "/images/services/crm.webp",
     group: "CRM",
   },
   {
     id: 8,
     title: "Automated Invoicing",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/invoice-3d-icon-png-download-10213025.png",
+    image: "/images/services/income.webp",
     group: "Payroll",
   },
 ];
@@ -121,22 +121,22 @@ const subfeatures = [
   {
     title: "Task Automation",
     detail: "Eliminate repetitive tasks with workflow automation and smart triggers.",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/automation-3d-icon-download-in-png-blend-fbx-gltf-file-formats--workflow-process-business-system-pack-icons-10498962.png",
+    image: "/images/services/dashboard.webp",
   },
   {
     title: "Centralized Communication",
     detail: "Collaborate across teams using built-in messaging and announcements.",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/chat-3d-icon-download-in-png-blend-fbx-gltf-file-formats--message-communication-technology-pack-icons-11041662.png",
+    image: "/images/services/whatsapp.webp",
   },
   {
     title: "Document Management",
     detail: "Securely store, share, and version-control company documents and files.",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/document-folder-3d-icon-png-download-9321997.png",
+    image: "/images/services/analytics.webp",
   },
   {
     title: "Real-time Notifications",
     detail: "Receive instant alerts for project updates, approvals, and deadlines.",
-    image: "https://cdn3d.iconscout.com/3d/premium/thumb/notification-3d-icon-png-download-10087807.png",
+    image: "/images/services/dashboard.webp",
   },
 ];
 

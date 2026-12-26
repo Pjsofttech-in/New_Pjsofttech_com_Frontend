@@ -132,7 +132,7 @@ const Privacy = () => {
         Email:{" "}
         <a href="mailto:info@pjsofttech.com">info@pjsofttech.com</a>  
         <br />
-        Phone: [+919923570901]
+        Phone: <a href="tel:+919923570901">(+91) 99235 70901</a>
       </address>
     </div>
   );

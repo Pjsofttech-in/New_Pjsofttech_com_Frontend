@@ -430,23 +430,25 @@ const PricingPlans = () => {
                     </Typography>
                   ))}
                 <Link
-                  href="#"
+                  component="button"
+                  type="button"
                   underline="hover"
                   sx={{
                     display: "block",
-                    mt: 1,
-                    fontWeight: "bold",
                     mt: "auto",
+                    fontWeight: "bold",
                     fontFamily: "Poppins, sans-serif",
+                    background: "none",
+                    border: "none",
+                    cursor: "pointer",
+                    textAlign: "left",
+                    p: 0,
                   }}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    handleShowMoreClick(plan.name);
-                  }}
+                  onClick={() => handleShowMoreClick(plan.name)}
                 >
                   {expandedPlan === plan.name
                     ? "Show less features â†"
-                    : "Show more features â†’"}
+                    : "Show more features →"}
                 </Link>
               </Paper>
             </Grid>

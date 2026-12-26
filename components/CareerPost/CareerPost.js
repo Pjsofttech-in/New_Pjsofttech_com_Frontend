@@ -257,8 +257,15 @@ const JobsPage = () => {
             </div>
             <h1>We Are Hiring Top Talent In Pjsofttech </h1>
             <div className={styles.heroButtons}>
-              <button className={styles.btnPrimary}>
-                Apply a Job – It's Free
+              <button
+                type="button"
+                className={styles.btnPrimary}
+                onClick={() => {
+                  const target = document.getElementById("open-positions");
+                  if (target) target.scrollIntoView({ behavior: "smooth" });
+                }}
+              >
+                Apply a Job – It&apos;s Free
               </button>
               <button
                 className={styles.btnOutline}
@@ -275,7 +282,7 @@ const JobsPage = () => {
       </section>
 
       {/* ===== JOB LISTINGS ===== */}
-      <section className={styles.jobListings}>
+      <section id="open-positions" className={styles.jobListings}>
         <h3>{jobs.length} Jobs Found</h3>
         {jobs.map((job) => (
           <div key={job.id} className={styles.jobCard}>

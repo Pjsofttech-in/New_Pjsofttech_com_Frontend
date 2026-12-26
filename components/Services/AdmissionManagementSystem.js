@@ -197,7 +197,7 @@ const blogs = [
     title: "Add Conduct",
     group: "Admission",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgwbFQ6VBlWXkxW3O8Dm2gMv-225TKrYBtNg&s",
+      "/images/services/admission.webp",
   },
   {
     id: 20,

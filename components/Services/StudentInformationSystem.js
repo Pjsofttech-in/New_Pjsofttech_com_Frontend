@@ -71,7 +71,7 @@ const blogs = [
     id: 1,
     title: <span>School Manager</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvuMHQrO7Cr9oHuth7Bd8D3GZNSEe-CsUbxQDvYTKmP1DXJLSeCydMhyWozVr_g44rQdU&usqp=CAU",
+      "/images/services/student.webp",
     group: "Managements",
   },
   {
@@ -169,7 +169,7 @@ const blogs = [
     id: 15,
     title: <span>Online Registration</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSurWCxVgOvi_pgm0fKUm4ObWAdFMt9Cj1bjw&s",
+      "/images/services/student.webp",
     group: "Admissions",
   },
   {
@@ -182,7 +182,7 @@ const blogs = [
     id: 17,
     title: <span>Fee Reminder</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVnJqnk5yfcc_WRfjKIRBIrs00fCJdnqphLA&s",
+      "/images/services/student.webp",
     group: "Admissions",
   },
   {
@@ -225,7 +225,7 @@ const blogs = [
     id: 23,
     title: <span> ID Card Creator</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOGDvsaBAwJ8HMsl4s8KmuzKJ0ZCQk_fxSB2tLYJiCwcBq0mqTsjcI-z5uLFOTSyollRk&usqp=CAU",
+      "/images/services/student.webp",
     group: "Admissions",
   },
 
@@ -283,7 +283,7 @@ const blogs = [
     id: 31,
     title: <span>Homework and Assignment Management</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRspkN7SNV4MmKcT3Bxp0IBjRtpdiQ5s8pdVQ&s",
+      "/images/services/student.webp",
     group: "Managements",
   },
   {
@@ -452,7 +452,7 @@ const blogs = [
     id: 57,
     title: <span>WhatsApp Message</span>,
     image:
-      "https://thumbs.dreamstime.com/b/whatsapp-d-icon-whatsapp-d-icon-instant-messaging-voice-calls-high-quality-visual-representation-359290495.jpg",
+      "/images/services/whatsapp.webp",
     group: "Communications",
   },
   {
@@ -675,7 +675,7 @@ const blogs = [
     id: 89,
     title: <span>Communication Tools</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRplDMeuuwehEL7vIYGmrr3FrGqzzxNraxF1Q&s",
+      "/images/services/student.webp",
     group: "Communications",
   },
   {

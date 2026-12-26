@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from "react";
+import Link from "next/link";
 import styles from "./apps.module.css";
 import {
   FaUserGraduate,
@@ -25,6 +26,7 @@ const webApps = [
     desc:
       "Complete student management portal for academic tracking, assignments, and performance monitoring.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/student/",
     color: "green",
   },
   {
@@ -33,6 +35,7 @@ const webApps = [
     desc:
       "Comprehensive employee management system with HR functions, attendance, and payroll.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/employee/",
     color: "blue",
   },
   {
@@ -41,6 +44,7 @@ const webApps = [
     desc:
       "Specialized portal for academy teachers with lesson planning and student progress tracking.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/Academy-Teacher-App/",
     color: "orange",
   },
   {
@@ -49,6 +53,7 @@ const webApps = [
     desc:
       "Dedicated portal for academy students to access courses, tests, and performance reports.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/admissionuser/",
     color: "green",
   },
   {
@@ -57,6 +62,7 @@ const webApps = [
     desc:
       "Parent portal for monitoring student progress, attendance, and communication.",
     btn: "Access Portal",
+    href: "/login-page",
     color: "blue",
   },
   {
@@ -65,6 +71,7 @@ const webApps = [
     desc:
       "School teacher portal for lesson management, attendance, and academic reports.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/studentteacher/",
     color: "orange",
   },
   {
@@ -73,6 +80,7 @@ const webApps = [
     desc:
       "Student portal for school academics, homework, results, and announcements.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/layringstudentuser/",
     color: "green",
   },
   {
@@ -81,6 +89,7 @@ const webApps = [
     desc:
       "Parent access portal for tracking student academics and school communications.",
     btn: "Access Portal",
+    href: "/login-page",
     color: "blue",
   },
   {
@@ -89,6 +98,7 @@ const webApps = [
     desc:
       "User portal for managing study points, progress, and personalized learning data.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/studypointuser/",
     color: "orange",
   },
   {
@@ -97,6 +107,7 @@ const webApps = [
     desc:
       "Portal for project members to track tasks, updates, and collaboration.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/projectuser",
     color: "green",
   },
   {
@@ -105,6 +116,7 @@ const webApps = [
     desc:
       "Leadership portal for managing projects, teams, deadlines, and reporting.",
     btn: "Access Portal",
+    href: "https://pjsofttech.in/layringprojectmember/",
     color: "blue",
   },
   {
@@ -113,6 +125,7 @@ const webApps = [
     desc:
       "Hostel management portal for residents, room allocation, and services.",
     btn: "Access Portal",
+    href: "/hostel-managment-system",
     color: "orange",
   },
 ];
@@ -124,6 +137,7 @@ const androidApps = [
         desc:
             "Android based school ERP application for management and communication.",
         btn: "View App",
+        href: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN",
     },
     {
         icon: <FaMobileAlt />,
@@ -131,6 +145,7 @@ const androidApps = [
         desc:
             "Learning app for students with courses, tests and progress tracking.",
         btn: "View App",
+        href: "https://play.google.com/store/apps/details?id=com.ooacademy.pune&hl=en_IN",
     },
     {
         icon: <FaMobileAlt />,
@@ -138,6 +153,7 @@ const androidApps = [
         desc:
             "Quick and easy attendance management Android application.",
         btn: "View App",
+        href: "https://pjsofttech.in/employee-app/",
     },
 ];
 
@@ -147,21 +163,24 @@ const iosApps = [
         title: "iOS School ERP",
         desc:
             "iOS based school ERP app for administrators and staff.",
-        btn: "View App",
+        btn: "Request Access",
+        href: "/contact-us",
     },
     {
         icon: <FaApple />,
         title: "Teacher iOS App",
         desc:
             "Teacher focused iOS app for academic planning and reports.",
-        btn: "View App",
+        btn: "Request Access",
+        href: "/contact-us",
     },
     {
         icon: <FaApple />,
         title: "Parent iOS App",
         desc:
             "Parent communication and student progress tracking app.",
-        btn: "View App",
+        btn: "Request Access",
+        href: "/contact-us",
     },
 ];
 
@@ -188,9 +207,20 @@ export default function Apps() {
                 <p className={styles.cardDesc}>{item.desc}</p>
 
                 {/* button */}
-                <button className={styles.cardBtn}>
-                    {item.btn}
-                </button>
+                {item.href.startsWith("http") ? (
+                    <a
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.cardBtn}
+                    >
+                        {item.btn}
+                    </a>
+                ) : (
+                    <Link href={item.href} className={styles.cardBtn}>
+                        {item.btn}
+                    </Link>
+                )}
             </div>
         ));
 

@@ -101,7 +101,7 @@ const blogs = [
       <span style={{ fontSize: "16px" }}>Comprehensive Payroll Reports</span>
     ),
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkg-yvIOpdllrdebpzDNT8KRmiS2Bw6-rQGOd1D4jTzkWBzaME-06KHIWRks04oT5FHvI&usqp=CAU",
+      "/images/services/payroll.webp",
     group: "Reports & Analytics",
   },
   {
@@ -959,7 +959,7 @@ const PayrollManagementSystem = () => {
               </Grid>
               <Grid item xs={12} md={6}>
                 <motion.img
-                  src="https://proeffico.com/wp-content/uploads/2023/09/digital-marketing-php-developer-jobs-meerut-delhi-ncr-ghaziabad-muzaffarnagar.gif"
+                  src="/images/services/payroll.webp"
                   alt="Payroll Management"
                   style={{
                     width: "100%",

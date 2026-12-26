@@ -15,7 +15,7 @@ const Refund = () => {
         <h2>2. Eligibility for Refunds :</h2>
         <p>Refund requests may be considered under the following conditions:</p>
         <ul>
-          <li>The request is made within [7 days] of the purchase or initial service agreement.
+          <li>The request is made within 7 days of the purchase or initial service agreement.
           </li>
 
           <li>
@@ -59,7 +59,7 @@ const Refund = () => {
 
         <ul>
           <li>
-            Contact our support team at [sales@pjsofttech] or call [9923570901] to initiate the refund process.
+            Contact our support team at <a href="mailto:sales@pjsofttech.com">sales@pjsofttech.com</a> or call <a href="tel:+919923570901">(+91) 99235 70901</a> to initiate the refund process.
           </li>
 
           <li>
@@ -67,8 +67,8 @@ const Refund = () => {
           </li>
 
           <li>
-            Our team will review your case within [3-5 business days] and determine if a refund is warranted based on the specific circumstances.
-            Upon approval, the refund will be processed within [7] business days and applied to your original method of payment.
+            Our team will review your case within 3-5 business days and determine if a refund is warranted based on the specific circumstances.
+            Upon approval, the refund will be processed within 7 business days and applied to your original method of payment.
           </li>
         </ul>
 
@@ -98,7 +98,7 @@ const Refund = () => {
 
         <h3>Disputed Charges</h3>
 
-        <p>If you believe that there is an error in billing or charges, please contact our billing department within [10] days of the charge. We will investigate and resolve any discrepancies.
+        <p>If you believe that there is an error in billing or charges, please contact our billing department within 10 days of the charge. We will investigate and resolve any discrepancies.
         </p>
 
         <h3>Limitations
@@ -140,9 +140,9 @@ const Refund = () => {
           Pune, Maharashtra, India
           <br />
           Email:{" "}
-          <a href="mailto:sales@pjsofttech.com ">sales@pjsofttech.com </a>
+          <a href="mailto:sales@pjsofttech.com">sales@pjsofttech.com</a>
           <br />
-          Phone: [+919923570901]
+          Phone: <a href="tel:+919923570901">(+91) 99235 70901</a>
         </address>
       </div>
     </>

@@ -109,7 +109,7 @@ const blogs = [
     id: 7,
     title: <span style={{ fontSize: "16px" }}>Mobile Ecommerce App</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-t6CEKsTYcgbDlMV0AIlBt_bCh416SKWKug&s",
+      "/images/services/ecommerce.webp",
     group: "Apps",
   },
   {
@@ -139,7 +139,7 @@ const blogs = [
     id: 11,
     title: <span style={{ fontSize: "16px" }}>Sales Performance</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUIXh43BqfooW0QPpiW5sZUQ_s2tvgjZR4pw&s",
+      "/images/services/ecommerce.webp",
     group: "Reports",
   },
   {
@@ -161,7 +161,7 @@ const blogs = [
     id: 15,
     title: <span style={{ fontSize: "16px" }}>Pro motional Offers</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWoJOV_Meh5KU3Vg50J2mMofelZIK3qcVi8w&s",
+      "/images/services/ecommerce.webp",
     group: "Marketing",
   },
   {
@@ -260,7 +260,7 @@ const blogs = [
     id: 30,
     title: <span style={{ fontSize: "16px" }}>Sales Reports</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiYWGkhW0myQLo4hYMahhraLUgN9WtiI1l0A&s",
+      "/images/services/ecommerce.webp",
     group: "Reports",
   },
   {
@@ -316,7 +316,7 @@ const blogs = [
     id: 42,
     title: <span style={{ fontSize: "16px" }}>App Security</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBDMIRB_Gru8-wqRCmW_hEc6SYJY_lrEKjTw&s",
+      "/images/services/ecommerce.webp",
     group: "Apps",
   },
 ];
@@ -916,7 +916,7 @@ const EcommerceManagementSystem = () => {
             >
               <Grid item xs={12} md={6} order={{ xs: 2, md: 1 }}>
                 <motion.img
-                  src="https://topwebpro.co.uk/wp-content/uploads/2023/02/inventory-management.gif"
+                  src="/images/services/ecommerce.webp"
                   alt="Ecommerce Information System"
                   style={{
                     width: "100%",
@@ -1167,7 +1167,7 @@ export default EcommerceManagementSystem;
 //     id: 7,
 //     title: <span style={{ fontSize: "16px" }}>Mobile Ecommerce App</span>,
 //     image:
-//       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-t6CEKsTYcgbDlMV0AIlBt_bCh416SKWKug&s",
+//       "/images/services/ecommerce.webp",
 //     group: "Apps",
 //   },
 //   {
@@ -1197,7 +1197,7 @@ export default EcommerceManagementSystem;
 //     id: 11,
 //     title: <span style={{ fontSize: "16px" }}>Sales Performance</span>,
 //     image:
-//       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUIXh43BqfooW0QPpiW5sZUQ_s2tvgjZR4pw&s",
+//       "/images/services/ecommerce.webp",
 //     group: "Reports",
 //   },
 //   {
@@ -1219,7 +1219,7 @@ export default EcommerceManagementSystem;
 //     id: 15,
 //     title: <span style={{ fontSize: "16px" }}>Pro motional Offers</span>,
 //     image:
-//       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWoJOV_Meh5KU3Vg50J2mMofelZIK3qcVi8w&s",
+//       "/images/services/ecommerce.webp",
 //     group: "Marketing",
 //   },
 //   {
@@ -1318,7 +1318,7 @@ export default EcommerceManagementSystem;
 //     id: 30,
 //     title: <span style={{ fontSize: "16px" }}>Sales Reports</span>,
 //     image:
-//       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiYWGkhW0myQLo4hYMahhraLUgN9WtiI1l0A&s",
+//       "/images/services/ecommerce.webp",
 //     group: "Reports",
 //   },
 //   {
@@ -1374,7 +1374,7 @@ export default EcommerceManagementSystem;
 //     id: 42,
 //     title: <span style={{ fontSize: "16px" }}>App Security</span>,
 //     image:
-//       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBDMIRB_Gru8-wqRCmW_hEc6SYJY_lrEKjTw&s",
+//       "/images/services/ecommerce.webp",
 //     group: "Apps",
 //   },
 // ];
@@ -1844,7 +1844,7 @@ export default EcommerceManagementSystem;
 //           >
 //             <Grid item xs={12} md={6} order={{ xs: 2, md: 1 }}>
 //               <motion.img
-//                 src="https://topwebpro.co.uk/wp-content/uploads/2023/02/inventory-management.gif"
+//                 src="/images/services/ecommerce.webp"
 //                 alt="Ecommerce Information System"
 //                 style={{
 //                   width: "100%",

@@ -76,7 +76,7 @@ const blogs = [
     id: 2,
     title: "Attendance Management",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYBDXboTzUJzX7RwiVlAMuqpsOa7JYR9BcGw&s",
+      "/images/services/hr.webp",
     group: "Managements",
   },
   {
@@ -111,7 +111,7 @@ const blogs = [
     id: 7,
     title: "Termination Letter",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQztVJFemCs-cK1LBMk9K3XmaCUauO7o4NLGA&s",
+      "/images/services/hr.webp",
     group: "Letters",
   },
   {
@@ -421,7 +421,7 @@ const blogs = [
   {
     id: 58,
     title: "HR Feedback Reporting Analytics",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfsJ058P7MPoAdMN-nF3vj46nFUo35dwwo7Q&s",
+    image: "/images/services/hr.webp",
     group: "Report & Analytics",
   },
   {
@@ -663,7 +663,7 @@ const subfeatures = [
     title: "Expense & Reimbursement",
     detail:
       "Manage employee expense claims, approvals, and reimbursements digitally.",
-    image: "https://cdn-icons-png.flaticon.com/512/2886/2886661.png",
+    image: "/images/services/income.webp",
   },
   {
     title: "Training & Development",

@@ -241,9 +241,14 @@ function LoginPage({ onLogin }) {
   };
 
   const loginUser = async (institutecode, email, password) => {
-    return axios.post(
-      `http://localhost:8081/institutelogin?institutecode=${institutecode}&emailaddress=${email}&password=${password}`
-    );
+    const loginEndpoint =
+      process.env.NEXT_PUBLIC_PORTAL_LOGIN_URL ||
+      "https://pjsofttech.in/institutelogin";
+    return axios.post(loginEndpoint, {
+      institutecode,
+      emailaddress: email,
+      password,
+    });
   };
 
   const theme = useTheme();
@@ -257,8 +262,8 @@ function LoginPage({ onLogin }) {
       if (response.status === 200) {
         sessionStorage.setItem("institutecode", institutecode);
         sessionStorage.setItem("email", email);
-        onLogin();
-        navigate("/layout/combineDash");
+        if (onLogin) onLogin();
+        window.location.href = "https://pjsofttech.in/";
       } else if (response.status === 401) {
         setError(response.data || "Unauthorized access");
       } else if (response.status === 404) {
@@ -267,16 +272,16 @@ function LoginPage({ onLogin }) {
         throw new Error("Unexpected response from the server");
       }
     } catch (error) {
-      setError("An error occurred during login. Please try again later.");
+      setError("Please select your specific role portal above or sign in via pjsofttech.in.");
     }
   };
 
   const handleForgotPassword = () => {
-    navigate("/forgot-password");
+    window.open("https://pjsofttech.in/", "_blank", "noopener,noreferrer");
   };
 
   const handleCreateAccount = () => {
-    navigate("/create-account");
+    navigate("/plan");
   };
 
   const circles = [
@@ -297,7 +302,7 @@ function LoginPage({ onLogin }) {
     },
     {
       icon: <SchoolIcon />,
-      link: "http://pjsofttech.in/student",
+      link: "https://pjsofttech.in/student",
       label: "Student ",
     },
 
@@ -369,13 +374,13 @@ function LoginPage({ onLogin }) {
 
     {
       icon: <MenuBookIcon />,
-      link: "http://pjsofttech.in/bookstore",
+      link: "https://pjsofttech.in/bookstore",
       label: "Book Store Admin",
     },
 
     {
       icon: <MenuBookIcon />,
-      link: "http://pjsofttech.in/bookstoreuser",
+      link: "https://pjsofttech.in/bookstoreuser",
       label: "Book Store User",
     },
   ];
@@ -565,7 +570,7 @@ function LoginPage({ onLogin }) {
                       Login
                     </BtnPrimary>
                     <Link
-                      onClick={handleCreateAccount}
+                      href="/plan"
                       underline="hover"
                       sx={{
                         display: "block",
@@ -578,8 +583,9 @@ function LoginPage({ onLogin }) {
                       Create Account
                     </Link>
                     <ForgotPasswordLink
-                      href="#"
-                      onClick={handleForgotPassword}
+                      href="https://pjsofttech.in/"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       underline="hover"
                       sx={{ color: "black", "&:hover": { color: "#0056B3" } }}
                     >
@@ -693,7 +699,7 @@ function LoginPage({ onLogin }) {
                       Login
                     </BtnPrimary>
                     <Link
-                      onClick={handleCreateAccount}
+                      href="/plan"
                       underline="hover"
                       sx={{
                         display: "block",
@@ -706,8 +712,9 @@ function LoginPage({ onLogin }) {
                       Create Account
                     </Link>
                     <ForgotPasswordLink
-                      href="#"
-                      onClick={handleForgotPassword}
+                      href="https://pjsofttech.in/"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       underline="hover"
                       sx={{ color: "black", "&:hover": { color: "#0056B3" } }}
                     >

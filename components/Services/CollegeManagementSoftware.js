@@ -79,32 +79,32 @@ const needdata = [
   {
     title: "Online Admissions & Enquiry",
     desc: "Manage new admissions with digital forms and tracking.",
-    img: "https://schoollog.in/assets/images/school-managment-software/online-payment.png"
+    img: "/images/services/fees.webp"
   },
   {
     title: "Attendance & Timetable Management",
     desc: "Automate daily attendance & customise timetables per class.",
-    img: "https://schoollog.in/assets/images/school-managment-software/attendance.png"
+    img: "/images/services/attendance.webp"
   },
   {
     title: "Fees, Billing & Online Payments",
     desc: "Generate invoices, and accept online payments securely.",
-    img: "https://schoollog.in/assets/images/school-managment-software/fees.png"
+    img: "/images/services/fees.webp"
   },
   {
     title: "Exams, Grading & Report Cards",
     desc: "Create exam schedules, auto-calculate grades & deliver downloadable report cards.",
-    img: "https://schoollog.in/assets/images/school-managment-software/examgrading.png"
+    img: "/images/services/exam.webp"
   },
   {
     title: "Library, Transport & Inventory",
     desc: "Track books, buses, and school assets centrally.",
-    img: "https://schoollog.in/assets/images/school-managment-software/van.png"
+    img: "/images/services/college.webp"
   },
   {
     title: "Parent-Teacher Portal + Mobile App",
     desc: "Real-time updates, communication, homework, and announcements on Android & iOS.",
-    img: "https://schoollog.in/assets/images/school-managment-software/meeting.png"
+    img: "/images/services/college.webp"
   }
 ];
 
@@ -223,7 +223,7 @@ const blogs = [
     id: 15,
     title: <span>Attendance Management</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF15VWSiTybKStQQLpquau1se9MUDkas7AlA&s",
+      "/images/services/college.webp",
     group: "Management",
   },
   {
@@ -237,7 +237,7 @@ const blogs = [
     id: 17,
     title: <span>Communication Tools</span>,
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRplDMeuuwehEL7vIYGmrr3FrGqzzxNraxF1Q&s",
+      "/images/services/college.webp",
     group: "Support",
   },
   {
@@ -878,7 +878,7 @@ const Subfeatures = [
     detail:
       "Monitor student and faculty attendance in real-time with automated alerts and comprehensive reports.",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF15VWSiTybKStQQLpquau1se9MUDkas7AlA&s",
+      "/images/services/college.webp",
   },
   {
     title: "Fee & Finance Management",
@@ -926,7 +926,7 @@ const Subfeatures = [
     detail:
       "Send instant notifications, circulars, and updates to students, faculty, and parents.",
     image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRplDMeuuwehEL7vIYGmrr3FrGqzzxNraxF1Q&s",
+      "/images/services/college.webp",
   },
   {
     title: "Advanced Reporting & Analytics",
