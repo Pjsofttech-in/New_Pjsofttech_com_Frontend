@@ -85,13 +85,7 @@
   
   
   
-  /* Scroll-timeline for animations */
-  @scroll-timeline element-move {
-    source: auto;
-    scroll-offsets: (start 0px, end 100%);
-  }
-  
-  /* Apply animations using the scroll-timeline */
+/* Apply animations using the scroll-timeline */
   .h1 {
     position: absolute;
     top: 45%;
@@ -111,9 +105,7 @@
     margin-top: 20px;
     margin-left: 20%;
     animation: move-element 1s linear both;
-    animation-timeline: element-move;
-    
-  }
+}
   
   @keyframes move-element {
     0% {

@@ -44,7 +44,7 @@ import logo39 from "../images/Client Logo/Shri Neminath Jain Bramcharya Nashik.j
 import logo40 from "../images/Client Logo/New Logo.jpeg";
 import logo41 from "../images/Client Logo/SR International school.jpeg"
 import logo42 from "../images/Client Logo/percentage school.png"
-import logo43 from "../images/Client Logo/sri vani school.avif"
+import logo43 from "../images/Client Logo/sri vani school.webp"
 import logo44 from "../images/Client Logo/arjuna school.webp"
 
 const clientsData = [

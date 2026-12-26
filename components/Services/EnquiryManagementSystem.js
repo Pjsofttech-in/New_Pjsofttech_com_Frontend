@@ -26,7 +26,7 @@ import phone from "../images/student-info-detail.png";
 import dashboard1 from "../images/leadimage1.png";
 import dashboard2 from "../images/leadimage2.png";
 import dashboard3 from "../images/leadimage3.png";
-import heroBg from "../images/blue.avif"; // <-- add your background image here
+import heroBg from "../images/blue.webp"; // <-- add your background image here
 import styles from "./EnquiryManagementSystem.module.css"
 
 const sliderSettings = {
