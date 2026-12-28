@@ -2007,49 +2007,59 @@ const theme = createTheme({
 
 const needdata = [
     {
-        title: "Events & Programs Management",
-        desc: "Plan and manage school events, annual functions, and programs with scheduling and notifications.",
-        img: schoolFeatureImage.src
+        title: "Digital Admission Form",
+        desc: "Capture student info, address & contact, parent/guardian details, academic/program choice, and document uploads.",
+        img: "/images/school-tiles/digital-admission-form.webp"
+    },
+    {
+        title: "Student Records & Admissions",
+        desc: "Keep one accurate roster of classes, sections, documents, and transfers (Office).",
+        img: "/images/school-tiles/student-records.webp"
+    },
+    {
+        title: "Timetables & Attendance",
+        desc: "Track who teaches what, prevent clashes, mark attendance daily, and flag patterns early (Coordinator).",
+        img: "/images/school-tiles/timetables-attendance.webp"
+    },
+    {
+        title: "Fees & Receipts",
+        desc: "Track installments, dues, and waivers on a monthly cycle—and never delete a wrong receipt (Accounts/Office).",
+        img: "/images/school-tiles/fees-receipts.webp"
+    },
+    {
+        title: "Exams & Grading",
+        desc: "Publish schedules, collect marks, and generate report cards each term (Exam Lead).",
+        img: "/images/school-tiles/exams-grading.webp"
+    },
+    {
+        title: "Communication",
+        desc: "Send structured weekly updates to parents and staff—plus short morning memos when schedules shift—so nothing turns into last-minute chaos.",
+        img: "/images/school-tiles/communication.webp"
     },
     {
         title: "ID Card & Visitor Pass Generator",
         desc: "Generate student/staff ID cards and visitor passes with secure entry tracking.",
-        img: studentImage.src
+        img: "/images/school-tiles/id-card-visitor-pass.webp"
     },
     {
-        title: "Sales & Project Management",
-        desc: "Track school-related projects, sales activities, and project progress efficiently.",
-        img: feesImage.src
+        title: "Events & Programs Management",
+        desc: "Plan and manage school events, annual functions, and programs with scheduling and notifications.",
+        img: "/images/school-tiles/events-programs.webp"
     },
     {
         title: "Test Series & E-Book Classroom",
         desc: "Create test series, upload e-books, and manage digital learning content for students.",
-        img: attendanceImage.src
+        img: "/images/school-tiles/test-series-ebook.webp"
     },
     {
-        title: "Study Point Management",
-        desc: "Manage coaching classes, study centers, batches, and student progress.",
-        img: examinationImage.src
-    },
-    {
-        title: "Dynamic Website Management",
-        desc: "Manage school website content, announcements, and updates easily.",
-        img: schoolFeatureImage.src
-    },
-    {
-        title: "Library, Asset & Hostel",
-        desc: "Manage library books, transport routes, and hostel student records.",
-        img: transportImage.src
-    },
-    {
-        title: "Fees & Online Payment , Inventory Management",
-        desc: "Collect fees online, generate receipts, and track payment history securely.",
-        img: feesImage.src
+        title: "Hostel, Library & Asset Management",
+        desc: "Manage hostel student records, library books, and institutional asset tracking centrally.",
+        img: "/images/school-tiles/hostel-library-asset.webp"
     },
     {
         title: "Employee & Staff Management",
         desc: "Manage staff records, attendance, payroll, and performance tracking.",
-        img: staffImage.src
+        img: "/images/school-tiles/employee-staff.webp"
     }
 ];
 
@@ -4252,9 +4262,9 @@ const SchoolManagementSystem = () => {
                         Everything You Need to Manage Your School
                     </Typography>
 
-                    <Grid container spacing={4} justifyContent="center">
-                        {needdata.map((item, index) => (
-                            <Grid item xs={12} sm={6} md={4} key={index}>
+                    <Grid container spacing={3} justifyContent="center">
+                        {needdata.map((item) => (
+                            <Grid item xs={12} sm={6} md={3} key={item.title}>
                                 <Card
                                     sx={{
                                         height: "100%",
@@ -4268,14 +4278,21 @@ const SchoolManagementSystem = () => {
                                         }
                                     }}
                                 >
-                                    <CardContent sx={{ textAlign: "center", p: 4 }}>
+                                    <CardContent sx={{ textAlign: "center", p: { xs: 3, md: 3 } }}>
                                         {/* IMAGE */}
                                         <Box
                                             component="img"
                                             src={item.img.src || item.img}
-                                            alt={item.title}
+                                            alt={`${item.title} - School Management System`}
+                                            loading="lazy"
+                                            decoding="async"
+                                            width={100}
+                                            height={90}
                                             sx={{
                                                 height: 90,
+                                                width: "auto",
+                                                maxWidth: "100%",
+                                                borderRadius: "10px",
                                                 mb: 2,
                                                 objectFit: "contain"
                                             }}
